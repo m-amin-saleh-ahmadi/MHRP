@@ -3,6 +3,10 @@ name: Deploy MHRP to GitHub Pages
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - "scripts/refresh-feeds.mjs"
+      - ".github/workflows/daily-refresh.yml"
+      - "data/latest.json"
   workflow_dispatch:
 
 permissions:
