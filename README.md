@@ -40,6 +40,10 @@ Build:
 npm run build
 ```
 
+## Social Intelligence
+
+The dedicated `/social-intelligence/` page documents the current state of social-channel references, LinkedIn archive intake, data classification and privacy review. The current LinkedIn developer app is not an active OAuth integration: no redirect URI or approved scopes have been configured. The larger LinkedIn data archive request is pending; import begins only after the account holder downloads and supplies the ZIP. Existing Buffer-derived LinkedIn content is a manually curated snapshot, not a live feed. Private messages, contacts and sensitive account records must not be published. The separate M.A.S.A.QC quality-control channel is not part of MHRP disaster-risk content.
+
 ## Daily intelligence refresh
 
 The workflow at `.github/workflows/daily-refresh.yml` runs daily at 05:17 UTC and can also be started manually. It collects public GDACS disaster alerts and relevant arXiv research preprints into `data/latest.json`, builds the static site, and publishes the refreshed artifact to GitHub Pages in a dependent deployment job.
