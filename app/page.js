@@ -1,6 +1,7 @@
 'use client';
 
 import { useMemo, useState } from "react";
+import latestData from "../data/latest.json";
 
 const sections = [
   { id: "news", icon: "◉", title: "News & Events", fa: "اخبار و رویدادها", desc: "Disasters, climate extremes, global policy, institutional developments and emerging risks.", tags: ["Disaster updates", "Climate", "Policy"], count: "Live sources" },
@@ -103,8 +104,8 @@ export default function Home() {
 
       <section id="news" className="section wrap">
         <div className="section-head"><div><div className="eyebrow">03 — SIGNALS & UPDATES</div><h2>{isFa ? "جریان دانش و به‌روزرسانی‌ها" : "Signals worth following"}</h2><p>{isFa ? "پیوند به جریان‌های رسمی اخبار، هشدارها و پژوهش‌های جدید." : "A source-led starting point for disaster alerts, scientific updates and emerging evidence."}</p></div><a className="text-link" href="https://www.gdacs.org/" target="_blank" rel="noreferrer">Open global alerts ↗</a></div>
-        <div className="feed-grid">{feedItems.map((f, i) => <a className="feed-card" href={f.url} target="_blank" rel="noreferrer" key={f.title}><div className="feed-meta"><span>{f.category}</span><span>0{i + 1}</span></div><h3>{f.title}</h3><p>{f.detail}</p><div className="feed-source">SOURCE: {f.source} <b>↗</b></div></a>)}</div>
-        <p className="editorial-note"><b>Editorial integrity:</b> These are verified source gateways, not fabricated breaking-news headlines. Live items will be displayed only after source ingestion, timestamp checks and deduplication are enabled.</p>
+        <div className="feed-grid">{(latestData.items?.length ? latestData.items.slice(0, 3).map((item) => ({ category: item.category, title: item.title, detail: item.summary || "Open the original source for the full update.", source: item.source, url: item.url })) : feedItems).map((f, i) => <a className="feed-card" href={f.url} target="_blank" rel="noreferrer" key={f.title}><div className="feed-meta"><span>{f.category}</span><span>0{i + 1}</span></div><h3>{f.title}</h3><p>{f.detail}</p><div className="feed-source">SOURCE: {f.source} <b>↗</b></div></a>)}</div>
+        <p className="editorial-note"><b>Editorial integrity:</b> Items from configured feeds are refreshed by the scheduled workflow. Until the first successful run, the cards above are source gateways rather than claims of breaking news.</p>
       </section>
 
       <section id="impact" className="impact-section"><div className="wrap"><div className="eyebrow light">04 — KNOWLEDGE TO IMPACT</div><h2>{isFa ? "از دانش تا اثرگذاری قابل سنجش" : "From knowledge to measurable impact."}</h2><p className="impact-intro">{isFa ? "هدف نهایی، تبدیل شواهد علمی به تصمیم‌های بهتر و کاهش قابل سنجش خطرپذیری است." : "The platform connects scientific understanding to decisions, implementation and measurable outcomes."}</p><div className="impact-flow">{pillars.map((p, i) => <div className="impact-step" key={p[0]}><span>0{i + 1}</span><b>{isFa ? ["دانش","علم و فناوری","سیستم‌ها و برنامه‌ریزی","اثرگذاری"][i] : p[0]}</b><small>{p[1]}</small>{i < pillars.length - 1 && <i>→</i>}</div>)}</div></div></section>
