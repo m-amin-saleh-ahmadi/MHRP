@@ -1,7 +1,63 @@
 {
-  "generatedAt": "2026-12-23T21:00:01.739Z",
-  "itemCount": 66,
+  "generatedAt": "2026-12-23T21:02:21.934Z",
+  "itemCount": 86,
   "items": [
+    {
+      "title": "Green forest fire notification in Australia",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034682",
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "publishedAt": "Wed, 23 Dec 2026 20:01:05 GMT",
+      "summary": "On 19/12/2026, a forest fire started in Australia, until 21/12/2026."
+    },
+    {
+      "title": "Green forest fire notification in Central African Republic",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034726",
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "publishedAt": "Wed, 23 Dec 2026 16:00:57 GMT",
+      "summary": "On 20/12/2026, a forest fire started in Central African Republic, until 23/12/2026."
+    },
+    {
+      "title": "Green forest fire notification in Central African Republic",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034725",
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "publishedAt": "Wed, 23 Dec 2026 16:00:47 GMT",
+      "summary": "On 20/12/2026, a forest fire started in Central African Republic, until 23/12/2026."
+    },
+    {
+      "title": "Green forest fire notification in South Sudan, Central African Republic",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034724",
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "publishedAt": "Wed, 23 Dec 2026 16:00:38 GMT",
+      "summary": "On 20/12/2026, a forest fire started in South Sudan, Central African Republic, until 23/12/2026."
+    },
+    {
+      "title": "Green forest fire notification in Central African Republic, Chad",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034717",
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "publishedAt": "Wed, 23 Dec 2026 12:01:26 GMT",
+      "summary": "On 19/12/2026, a forest fire started in Central African Republic, Chad, until 23/12/2026."
+    },
+    {
+      "title": "Green forest fire notification in Argentina",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034721",
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "publishedAt": "Wed, 23 Dec 2026 00:00:28 GMT",
+      "summary": "On 22/12/2026, a forest fire started in Argentina, until 23/12/2026."
+    },
+    {
+      "title": "Green forest fire notification in Central African Republic",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034703",
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "publishedAt": "Tue, 22 Dec 2026 16:00:15 GMT",
+      "summary": "On 20/12/2026, a forest fire started in Central African Republic, until 23/12/2026."
+    },
     {
       "title": "A Heterogeneous Graph Neural Network for Nonergodic Ground-Motion Prediction: Resolving Station Response and Its Deep-Basin Signature",
       "url": "https://arxiv.org/abs/2612.36921v1",
@@ -9,6 +65,22 @@
       "category": "Research preprint",
       "publishedAt": "2026-12-22T12:33:41Z",
       "summary": "Nonergodic ground-motion models (GMMs) resolve the repeatable source, path and site effects that ergodic models average away, and underpin regional seismic hazard assessment. Graph neural networks (GNNs) have been used to build nonergodic GMMs from CyberShake simulations, but the contribution of the graph itself to recording-based prediction remains unclear. We propose HGNN-GMM, a heterogeneous graph neural network for ground-motion prediction. Earthquake sources and stations form two node types with separate encoders; source-site edges carry path attributes, and inter-station edges pass spatial information. The model predicts peak ground acceleration (PGA), peak ground velocity (PGV) and spectral acceleration (SA) at 31 periods from 0.01 to 10s. We use 54,619 records from 2,171 earthquakes at 83 KiK-net surface stations in and around the Kanto basin, Japan. HGNN-GMM is compared with an artificial neural network (ANN) and the empirical GMM of Zhao et al. (2016) through median-prediction accuracy, residual decomposition, standard-deviation analysis and case studies. HGNN-GMM achieves higher coefficients of determination (R2), lower root-mean-square errors (RMSE) and smaller residual standard deviations than both models. Case studies show that it reproduces station-scale spatial patterns. At stations with training recordings, the period-dependent inter-station response differences captured by the model correspond to regional deep sedimentary structure. A comparison with a homogeneous graph, with stations as the only node type and source and path information as input features, shows that the heterogeneous architecture better characterizes variations in station response across earthquakes. This framework provides a regionally high-resolution GMM, which can be further incorporated into regional seismic hazard and risk analysis."
+    },
+    {
+      "title": "Green forest fire notification in Central African Republic",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034688",
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "publishedAt": "Tue, 22 Dec 2026 12:00:29 GMT",
+      "summary": "On 19/12/2026, a forest fire started in Central African Republic, until 22/12/2026."
+    },
+    {
+      "title": "Green forest fire notification in South Sudan",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034687",
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "publishedAt": "Tue, 22 Dec 2026 12:00:15 GMT",
+      "summary": "On 20/12/2026, a forest fire started in South Sudan, until 23/12/2026."
     },
     {
       "title": "When Geographic Priors Become Bias: Causal Steering in Remote-Sensing VLMs",
@@ -35,6 +107,14 @@
       "summary": "Scientific imaging increasingly relies on foundation models pretrained on domain-specific data. Yet such datasets are costly to assemble, and since channels vary in number and meaning even within a field, the resulting models do not always transfer across datasets. We revisit the question of whether domain-specific pretraining is necessary at all by adapting a single foundation model pretrained on natural images, which are far more abundant. Such models expect three color channels, and we find that the fusion depth, i.e. where in the backbone the channels of a scientific image are combined, decides whether the adaptation works. In controlled experiments, early fusion breaks down as channels are added, and late fusion as tasks require reasoning across channels. We therefore propose multichannel DINO (mcDINO), which adapts DINOv3 through mid fusion: the first blocks process each channel separately, the remaining blocks process them jointly. Channel representations are most aligned near the best fusion depth, which gives a label-free starting point for choosing it on new datasets. Without any domain-specific pretraining, mcDINO is best or within one point of the best specialized model on 14 of 16 multichannel benchmarks across microscopy, remote sensing and radiology. In radiology, it also outperforms the best entries with published methods on the hidden test sets of the PI-CAI and MAMA-MIA challenges. The exception is H&E histopathology, where millions of slides share one standardized stain and pathology foundation models stay ahead. These findings suggest that domain-specific pretraining pays off where very large pretraining corpora share the channels of the downstream task. Elsewhere, adapting a natural-image model is the far cheaper alternative. Code is available at https://github.com/virdx/mcdino."
     },
     {
+      "title": "Green flood alert in Democratic Republic of Congo",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104329",
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "publishedAt": "Tue, 22 Dec 2026 10:04:30 GMT",
+      "summary": "On 20/12/2026, a flood started in Democratic Republic of Congo, lasting until 22/12/2026 (last update). The flood caused 21 deaths and 0 displaced ."
+    },
+    {
       "title": "Can We Merge Multiple MLLMs for Comprehensive Earth Observation? A Benchmark of Model Merging in Remote Sensing",
       "url": "https://arxiv.org/abs/2612.36568v1",
       "source": "arXiv",
@@ -57,6 +137,14 @@
       "category": "Research preprint",
       "publishedAt": "2026-12-22T08:32:06Z",
       "summary": "Multi-domain autonomous systems, in which heterogeneous agents, such as unmanned aerial vehicles, ground vehicles, and ships operate together, are becoming central in many critical domains, including disaster response, environmental monitoring, and logistics. Scenario-based testing in simulation environments provides a safe and efficient means of validating these systems across diverse operational situations. However, existing scenario-based testing frameworks predominantly target individual domains and lack support for specifying and executing multi-domain scenarios involving heterogeneous autonomous systems. We bridge this gap by introducing CommanDSL, a declarative multi-domain scenario specification language and Command, a framework for automatically translating CommanDSL scenario descriptions into high-fidelity simulations. CommanDSL enables the specification of cooperative scenarios in three-dimensional environments by providing typed agents, domain-specific actions, and heading-relative spatial relations to express mission objectives and constraints. Command concretizes CommanDSL scenarios by generating motion plans, executing them through trajectory tracking in physically accurate simulations, and validating the resulting executions using runtime monitoring. We illustrate CommanDSL and Command by generating seven multi-domain scenarios across five environments. Our experiments demonstrate Command's ability to efficiently instantiate and execute valid multi-domain scenarios across different environments and planner configurations, enabling systematic evaluation of heterogeneous multi-agent autonomous systems without modifying the underlying scenario specifications."
+    },
+    {
+      "title": "Green notification for tropical cyclone ZITA-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0 (0 in Tropical Storm).",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001357",
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "publishedAt": "Tue, 22 Dec 2026 08:20:34 GMT",
+      "summary": "From 22/12/2026 to 23/12/2026, a Hurricane/Typhoon > 74 mph (maximum wind speed of 120 km/h) ZITA-26 was active in SEPacific. The cyclone affects these countries: French Polynesia (vulnerability High). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 0 (0 in tropical storm)."
     },
     {
       "title": "TRACE: Adaptive Multi-Track Verification for Zero-Tuning Open-Vocabulary Remote Sensing Change Detection",
@@ -99,6 +187,14 @@
       "summary": "GNSS and AIS messages are prone to spoofing, man-in-the-middle, or replay attacks. Protection against rogue vessels flooding AIS messages remains a challenge. Furthermore, vessels currently lack an accountability mechanism for their reported coordinates. Consequently, a vessel with malicious intent or one that has been compromised may potentially provide false positional information, thereby disrupting maritime operations. Solutions such as Galileo OSNMA provide signal authentication but fail to assure the signal origin. To address this issue, the Signal Authentication Service (SAS) is introduced, which assures the origin of the signal is a Galileo satellite. However, for the SAS to work, it requires certain artifacts to be made available in advance before verification can begin. These artifacts are time-bound and their generation beyond a certain timeframe is considered to be insecure. The delivery of these artifacts to vessels operating offshore is a challenge. At the same time, direct dependency on the Galileo GSC server is a privacy risk. Thus, a secure decentralized data delivery system is required. In this work, we propose an AIS-based data delivery system. We use a decentralized identity (DID) to authenticate AIS messages, provide replay protection, and the delivery of SAS artifacts. This work relies on LEO constellations for data delivery and falls back to peer-to-peer data sharing when needed."
     },
     {
+      "title": "Green earthquake (Magnitude 5.5M, Depth:118.503km) in United States 21/12/2026 20:47 UTC, Few people affected in MMI III.",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583745",
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "publishedAt": "Mon, 21 Dec 2026 20:53:31 GMT",
+      "summary": "On 12/21/2026 8:47:04 PM, an earthquake occurred in United States potentially affecting Few people affected in MMI III. The earthquake had Magnitude 5.5M, Depth:118.503km."
+    },
+    {
       "title": "Optimizing the Restoration of Stranded Electric Vehicles Using Mobile Energy Storage Systems and Vehicle-to-Vehicle Charging",
       "url": "https://arxiv.org/abs/2612.35828v1",
       "source": "arXiv",
@@ -129,6 +225,22 @@
       "category": "Research preprint",
       "publishedAt": "2026-12-21T17:28:33Z",
       "summary": "Light-absorbing carbon materials (LAC) are major components of fires, soils, atmospheric haze, lakes, and oceans. Their light absorption can heat the atmosphere, melt snow, and be exploited in remote sensing to map the carbon burden of atmospheres, oceans, and even interstellar dust. This light absorption is commonly observed to be broadband at visible/near-infrared wavelengths, with a wavelength dependence, $w$, that results in brown or black colours. Empirical correlations have consistently shown that browner LAC (with higher $w$) are less light absorbing than black LAC (with low $w$). Here, we propose a physically based theory based on the Tauc model that explains this correlation. We modify Tauc theory from a two-parameter model to a single-parameter model (optical bandgap, $λ_g$) by anchoring the second Tauc parameter to a reference LAC material, chosen here as mature soot. The resulting model shows excellent agreement with a compilation of literature data spanning flame soot, biomass-burning and wildfire smoke, secondary organic aerosols, and soluble carbon in soils and rivers (humic and fulvic acids). The proposed theory provides a physics-based, fully differentiable formulation of LAC optical properties that can be directly implemented into Earth system models, field-data interpretation, and remote sensing retrieval algorithms."
+    },
+    {
+      "title": "Green forest fire notification in South Sudan",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034681",
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "publishedAt": "Mon, 21 Dec 2026 16:00:48 GMT",
+      "summary": "On 20/12/2026, a forest fire started in South Sudan, until 21/12/2026."
+    },
+    {
+      "title": "Green forest fire notification in South Sudan",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034667",
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "publishedAt": "Mon, 21 Dec 2026 12:00:53 GMT",
+      "summary": "On 19/12/2026, a forest fire started in South Sudan, until 20/12/2026."
     },
     {
       "title": "FGSC-RSCIR: Fine-Grained Semantic Composition for Remote Sensing Composed Image Retrieval",
@@ -203,6 +315,14 @@
       "summary": "Post-disaster distribution system restoration (DSR) requires coordinated repair crew (RC) dispatch, mobile power source (MPS) deployment, and network switching. Multi-period mixed-integer linear programming (MILP) captures these coupled decisions, but its computational cost limits timely dispatch on larger feeders. To address this challenge, SwiftDSR, an optimization-guided large language model (LLM) policy for multi-resource restoration, is proposed in this paper. Dispatch actions are generated through a unified structured command language. The policy is initialized by supervised fine-tuning (SFT) on offline MILP demonstrations and refined through closed-loop reinforcement learning (RL) with physical simulation feedback. At deployment, commands can be generated and validated at each decision period without solving an online mathematical program. Test results on the IEEE 13-, 33-, and 123-node feeders show that the proposed SwiftDSR can generate dispatch decisions within seconds to minutes, much faster than an MILP which often cannot find an optimal solution within hours. In addition, it is also shown that the SwiftDSR finds more effective restoration strategies than time-limited MILP and existing multi-agent reinforcement learning (MARL) frameworks, while maintaining a low voltage violation rate."
     },
     {
+      "title": "Green earthquake (Magnitude 5.8M, Depth:10km) in South Sandwich Islands Region 20/12/2026 01:00 UTC, [unknown].",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583448",
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "publishedAt": "Sun, 20 Dec 2026 01:17:39 GMT",
+      "summary": "On 12/20/2026 1:00:18 AM, an earthquake occurred in South Sandwich Islands Region potentially affecting [unknown]. The earthquake had Magnitude 5.8M, Depth:10km."
+    },
+    {
       "title": "Reconstruction of non-linear long tsunami waves from offshore measurements",
       "url": "https://arxiv.org/abs/2612.32685v1",
       "source": "arXiv",
@@ -227,12 +347,52 @@
       "summary": "Seasonal-to-multiyear wind forecasts could inform maintenance, reserve procurement and hedging, but their skill has been assessed in limited regions and rarely beyond twelve months. We evaluate hindcasts of seasonal-mean 10 m wind speed from the CESM2 Seasonal-to-Multiyear Large Ensemble (SMYLE) against two atmospheric reanalyses. Focusing on hindcasts initialized in 1958-2017, we compare the hindcasts with an uninitialized large ensemble to separate the contribution of initialization from that of external forcing. Initialization adds significant skill at seasonal range in seven of the ten regions. Forecasts are skillful throughout the first year in northeast Brazil and India, with correlations up to 0.77, and in winter along the coast of China. This skill comes mostly from tropical modes that SMYLE predicts well, particularly the El Nino-Southern Oscillation (ENSO). Beyond twelve months, detrended skill persists up to 13-16 months in northeast Brazil and 22 months in India's April-June season. However, more than half of regional capacity lies where the wind is modulated by extratropical modes such as the North Atlantic Oscillation (NAO). SMYLE represents the NAO realistically but does not predict it well. In the ten analysis regions, about two thirds of capacity sit where SMYLE's margin over persistence is too small to detect. A second system, E3SMv2.1-SMYLE, predicts the winter NAO better and is more skillful where most capacity lies. Therefore, part of CESM2-SMYLE's skill shortfall reflects a particular prediction system rather than a limit of predictability. Our analyses also suggest that seasonal counts of wind-drought days are predicted about as well as mean wind, and that detrended skill is insensitive to the reanalysis except in India and southeastern Australia."
     },
     {
+      "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "publishedAt": "Sat, 19 Dec 2026 21:57:25 GMT",
+      "summary": "On 12/19/2026 9:36:22 PM, an earthquake occurred in Turkey potentially affecting 50 thousand (in MMI>=VII). The earthquake had Magnitude 5.8M, Depth:10km."
+    },
+    {
+      "title": "Green forest fire notification in Australia",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034640",
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "publishedAt": "Sat, 19 Dec 2026 16:00:43 GMT",
+      "summary": "On 19/12/2026, a forest fire started in Australia, until 20/12/2026."
+    },
+    {
+      "title": "Green forest fire notification in South Sudan",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034642",
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "publishedAt": "Sat, 19 Dec 2026 16:00:26 GMT",
+      "summary": "On 19/12/2026, a forest fire started in South Sudan, until 23/12/2026."
+    },
+    {
       "title": "ORBIT-Mamba: Objective-Specific Temporal Representations and Training-Only Boundary Supervision for Remote Sensing Change Detection",
       "url": "https://arxiv.org/abs/2612.32018v1",
       "source": "arXiv",
       "category": "Research preprint",
       "publishedAt": "2026-12-19T06:47:24Z",
       "summary": "Accurate remote sensing change detection requires coherent recognition of changed regions and precise localization of their boundaries. These objectives emphasize different spatial characteristics and may benefit from different temporal representations. This paper presents ORBIT-Mamba, a binary change detection framework that independently configures temporal representations for region recognition and boundary localization using a shared visual state-space encoder. We introduce Differential Region Boundary Modulation (D-RBM), which combines residual region modulation with edge-informed boundary modulation, and a Weighted Adaptive Receptive Field Feature Pyramid Network (WARF-FPN), which integrates input-adaptive receptive fields with weighted multiscale feature fusion. An auxiliary boundary stream supervises the shared encoder during training and is removed at inference. We characterize projection equivalences among temporal operators and systematically evaluate 49 region--boundary operator combinations on DSIFN-CD. The region operator accounts for 66.41% of the observed variation in test F1. Controlled experiments across three matched seeds demonstrate that propagating boundary gradients to the encoder improves mean changed-class F1 and boundary F1 by 1.39 and 2.08 percentage points, respectively, over detached supervision. ORBIT-Mamba achieves the highest image-averaged boundary F1 across four benchmarks among the evaluated methods. On WHU-CD, it achieves 85.14% object-level F1 and reduces mean absolute changed-area error per tile by 40.9% relative to the best competing result. These findings demonstrate the value of objective-specific temporal modeling and training-only structural supervision for geometrically accurate change detection."
+    },
+    {
+      "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Indonesia 19/12/2026 06:03 UTC, 20 thousand in MMI IV.",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583318",
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "publishedAt": "Sat, 19 Dec 2026 06:19:00 GMT",
+      "summary": "On 12/19/2026 6:03:01 AM, an earthquake occurred in Indonesia potentially affecting 20 thousand in MMI IV. The earthquake had Magnitude 5.7M, Depth:10km."
+    },
+    {
+      "title": "Green earthquake (Magnitude 5.5M, Depth:35km) in Guatemala 19/12/2026 04:56 UTC, 950 thousand in MMI IV.",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583313",
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "publishedAt": "Sat, 19 Dec 2026 05:16:58 GMT",
+      "summary": "On 12/19/2026 4:56:46 AM, an earthquake occurred in Guatemala potentially affecting 950 thousand in MMI IV. The earthquake had Magnitude 5.5M, Depth:35km."
     },
     {
       "title": "Grey Swan Tropical Cyclone Risk in an AI Climate Emulator",
@@ -531,11 +691,6 @@
       "summary": "Bundle adjustment is commonly used to refine Rational Polynomial Coefficients (RPCs) in optical satellite imagery. However, the large size of modern satellite products makes exhaustive correspondence extraction across the full image footprint computationally expensive, particularly when using modern learned matchers. Processing products as a dense collection of smaller crops makes individual matching problems tractable, but still requires correspondence extraction throughout the image footprint. Moreover, inaccurate initial RPCs and challenging viewing geometries can result in poor overlap between corresponding crops, further complicating local matching. In this work, we propose a spatially sparse RPC refinement framework that recovers a single corrected RPC model for each satellite product without requiring exhaustive correspondence extraction. We first estimate a global shift-and-scale correction to improve cross-product alignment and ensure sufficient overlap between local regions. Bundle adjustment is then performed independently at a sparse set of spatial locations. We reconcile the gauge ambiguity between the resulting local solutions to obtain spatially consistent geometric corrections, providing a single refined RPC model for each product. Experiments demonstrate that our method handles inaccurate initial RPCs and challenging viewing geometries while achieving accuracy comparable to dense crop-based refinement with a $2.5\\times$ reduction in runtime. Our code is available at \\textcolor{blue}{\\hyperlink{https://github.com/AMIAD-Research/sat-bundleadjust/} {https://github.com/AMIAD-Research/sat-bundleadjust/}}."
     }
   ],
-  "sourceErrors": [
-    {
-      "source": "GDACS",
-      "error": "fetch failed"
-    }
-  ],
+  "sourceErrors": [],
   "retainedPreviousItems": false
 }
