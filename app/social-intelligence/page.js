@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from "react";
+import socialData from "../../data/social.json";
 
 const channels = [
   ["LinkedIn", "Professional profile, research commentary and career updates", "https://www.linkedin.com/in/mohammad-amin-saleh-ahmadi-681a10a7/"],
@@ -11,6 +12,7 @@ const channels = [
   ["YouTube", "Video and educational content", "https://www.youtube.com/@mohammad.amin.saleh.ahmadi"],
   ["TikTok", "Short-form science communication", "https://www.tiktok.com/@Disasters_Engineering"],
   ["Mastodon", "Federated professional and science updates", "https://techhub.social/@Disasters"],
+  ["Bluesky", "Connected through Metricool; public science and disaster-risk updates", "https://bsky.app/profile/disasters-engineer.bsky.social"],
   ["Substack", "Long-form writing and research commentary", "https://substack.com/profile/121726981"],
   ["ResearchGate", "Research profile and scholarly outputs", "https://www.researchgate.net/profile/Mohammad_Amin_Saleh_Ahmadi"],
   ["Academia.edu", "Academic profile and shared research", "https://tehran.academia.edu/aminsalehahmadiutacir"],
@@ -51,10 +53,13 @@ export default function SocialIntelligencePage() {
         <div className="si-section-title"><span>02 / {t("DATA GOVERNANCE", "حاکمیت داده")}</span><h2>{t("A safe pipeline from archive to knowledge", "مسیر امن از آرشیو تا دانش")}</h2><p>{t("The repository separates private account records from content that may be considered for public knowledge sharing.", "مخزن، سوابق خصوصی حساب را از محتوایی که می‌تواند برای اشتراک عمومی دانش بررسی شود جدا می‌کند.")}</p></div>
         <div className="si-stage-grid">{stages.map(([n, title, detail]) => <article className="si-stage" key={n}><span>{n}</span><h3>{t(title, ["منبع و مجوز اتصال","دریافت امن","استخراج و یکسان‌سازی","طبقه‌بندی موضوعی","بازبینی حریم خصوصی و علمی","تأیید و انتشار"][Number(n)-1])}</h3><p>{t(detail, ["API رسمی، خروجی مجاز حساب یا پیوندهای عمومی ارائه‌شده توسط مالک حساب.","نگهداری خصوصی آرشیو، فهرست‌برداری فایل‌ها و کنترل دسترسی.","ثبت پلتفرم، نویسنده، تاریخ انتشار، نشانی اصلی، متن و فراداده رسانه.","موضوعاتی مانند کاهش خطر چندمخاطره‌ای، تغییر اقلیم، تاب‌آوری، GIS/سنجش‌ازدور و پژوهش.","جداسازی سوابق خصوصی؛ حذف پیام‌ها، فهرست مخاطبان و داده‌های حساس از انتشار عمومی.","تأیید انسانی پیش از نمایش عمومی، همراه با منبع اصلی و امکان اصلاح یا حذف."][Number(n)-1])}</p></article>)}</div>
 
-        <div className="si-section-title"><span>03 / {t("CONTENT TAXONOMY", "رده‌بندی محتوا")}</span><h2>{t("MHRP knowledge mapping", "نگاشت به حوزه‌های دانشی MHRP")}</h2></div>
+        <div className="si-section-title"><span>03 / {t("CONNECTED SOCIAL CONTENT", "محتوای شبکه‌های متصل")}</span><h2>{t("Published content retrieved from connected accounts", "محتوای منتشرشده دریافت‌شده از حساب‌های متصل")}</h2><p>{t("Only posts returned with published status are shown here. Drafts, private messages, contacts and unpublished material are not included.", "فقط پست‌هایی نمایش داده می‌شوند که وضعیت انتشار آن‌ها از اتصال رسمی تأیید شده است. پیش‌نویس‌ها، پیام‌های خصوصی، مخاطبان و محتوای منتشرنشده وارد این بخش نمی‌شوند.")}</p></div>
+        <div className="si-post-grid">{(socialData.items || []).map((item) => <article className="si-post" key={item.id}><div className="si-post-meta"><b>{item.platform}</b><span>{new Date(item.publishedAt).toLocaleDateString()}</span></div><h3>{item.title}</h3><p>{item.summary}</p><div className="si-tags">{(item.topics || []).map((topic) => <span key={topic}>{topic}</span>)}</div><a href={item.url} target="_blank" rel="noreferrer">{t("Open original post", "مشاهده پست اصلی")} ↗</a><small>{item.verification}</small></article>)}{(!socialData.items || socialData.items.length === 0) && <article className="si-post"><p>{t("No published posts were returned by the connected providers during the latest inventory.", "در آخرین بررسی، محتوای منتشرشده‌ای از ارائه‌دهندگان متصل دریافت نشد.")}</p></article>}</div>
+
+        <div className="si-section-title"><span>04 / {t("CONTENT TAXONOMY", "رده‌بندی محتوا")}</span><h2>{t("MHRP knowledge mapping", "نگاشت به حوزه‌های دانشی MHRP")}</h2></div>
         <div className="si-tags">{["Multi-hazard risk reduction","Disaster risk governance","Climate & compound extremes","Resilience & recovery","GIS & Earth observation","AI / ML & physics-informed learning","Systems thinking & foresight","Early warning & monitoring","Research & publications","Courses & professional development"].map(x => <span key={x}>{x}</span>)}</div>
 
-        <div className="si-section-title"><span>04 / {t("CHANNEL DIRECTORY", "فهرست کانال‌ها")}</span><h2>{t("Your professional channels", "کانال‌های حرفه‌ای شما")}</h2><p>{t("Buffer: LinkedIn, Mastodon and Substack are connected. Metricool: Bluesky is connected for analytics. Only published content returned by the connectors is eligible for the public feed; drafts and private account data are excluded. The M.A.S.A.QC quality-control channel remains separate from MHRP disaster-risk content.", "این موارد پیوند منابع هستند و به معنی اتصال API احرازشده نیستند. کانال کنترل کیفیت M.A.S.A.QC مستقل از محتوای کاهش خطر MHRP باقی می‌ماند.")}</p></div>
+        <div className="si-section-title"><span>05 / {t("CHANNEL DIRECTORY", "فهرست کانال‌ها")}</span><h2>{t("Your professional channels", "کانال‌های حرفه‌ای شما")}</h2><p>{t("Buffer: LinkedIn, Mastodon and Substack are connected. Metricool: Bluesky is connected for analytics. Only published content returned by the connectors is eligible for the public feed; drafts and private account data are excluded. The M.A.S.A.QC quality-control channel remains separate from MHRP disaster-risk content.", "این موارد پیوند منابع هستند و به معنی اتصال API احرازشده نیستند. کانال کنترل کیفیت M.A.S.A.QC مستقل از محتوای کاهش خطر MHRP باقی می‌ماند.")}</p></div>
         <div className="si-channel-grid">{channels.map(([name, description, url]) => <a className="si-channel" href={url} target="_blank" rel="noreferrer" key={name}><span><b>{name}</b><small>{description}</small></span><i>↗</i></a>)}</div>
 
         <section className="si-next">
