@@ -33,14 +33,15 @@ function NetworkFooter() {
     ["TikTok", "https://www.tiktok.com/@Disasters_Engineering", "tiktok"],
     ["Mastodon", "https://techhub.social/@Disasters", "mastodon"],
     ["Substack", "https://substack.com/profile/121726981", "substack"],
+    ["Bluesky", "https://bsky.app/", "bluesky"],
     ["Academia.edu", "https://tehran.academia.edu/aminsalehahmadiutacir", "academiaedu"],
     ["SlideShare", "https://es.slideshare.net/aminsalehahmadi", "slideshare"]
   ];
   return (
     <footer className="mhrp-network-footer">
       <div className="mhrp-network-head"><a href="https://m-amin-saleh-ahmadi.github.io/" className="mhrp-network-brand">M.A.S.A.<small>ENGINEERING · RESEARCH · DIGITAL PLATFORMS</small></a><a href="https://m-amin-saleh-ahmadi.github.io/sites.html">All websites ↗</a></div>
-      <section><div className="mhrp-network-title"><b>Websites & platforms</b><span>One connected network</span></div><div className="mhrp-network-sites">{websites.map(([name,url,icon])=><a href={url} key={name}><i aria-hidden="true">{icon}</i><span>{name}</span><em>↗</em></a>)}</div></section>
-      <section><div className="mhrp-network-title"><b>Social & professional profiles</b><span>Official public channels</span></div><div className="mhrp-network-social">{socials.map(([name,url,icon])=><a href={url} key={name} target="_blank" rel="noopener noreferrer"><img src={"https://cdn.simpleicons.org/"+icon+"/dce9f2"} alt="" loading="lazy"/><span>{name}</span></a>)}</div></section>
+      <section><div className="mhrp-network-title"><b>Websites & platforms · وب‌سایت‌ها و سکوها</b><span>One connected network · شبکه یکپارچه</span></div><div className="mhrp-network-sites">{websites.map(([name,url,icon])=><a href={url} key={name}><i aria-hidden="true">{icon}</i><span>{name}</span><em>↗</em></a>)}</div></section>
+      <section><div className="mhrp-network-title"><b>Social & professional profiles · شبکه‌های اجتماعی و حرفه‌ای</b><span>Official public channels · کانال‌های عمومی</span></div><div className="mhrp-network-social">{socials.map(([name,url,icon])=><a href={url} key={name} target="_blank" rel="noopener noreferrer"><img src={"https://cdn.simpleicons.org/"+icon+"/dce9f2"} alt="" loading="lazy"/><span>{name}</span></a>)}</div></section>
       <div className="mhrp-network-bottom"><span>© M.A.S.A. · Mohammad Amin Saleh Ahmadi</span><span>MHRP · Multi-Hazard Risk Planning</span></div>
     </footer>
   );
