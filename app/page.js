@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import latestData from "../data/latest.json";
+import socialData from "../data/social.json";
 
 const sections = [
   { id: "news", icon: "◉", title: "News & Events", fa: "اخبار و رویدادها", desc: "Disasters, climate extremes, global policy, institutional developments and emerging risks.", tags: ["Disaster updates", "Climate", "Policy"], count: "Live sources" },
@@ -206,6 +207,18 @@ export default function Home() {
       <ResourceSection id="frontiers" number="07" title="Edges of science & frontier research" description="Emerging directions and open research areas at the intersection of hazards, climate, AI and complex systems." resources={domainResources.frontiers} />
       <ResourceSection id="articles" number="08" title="Articles, papers & scholarly discovery" description="Research discovery services, preprint repositories, open-access journals and reusable research outputs." resources={domainResources.articles} />
       <ResourceSection id="social" number="09" title="Science & professional communities" description="Institutional channels and communities for following scientific discussions, announcements and knowledge exchange." resources={domainResources.social} />
+
+      <section id="social-feed" className="section wrap">
+        <div className="section-head"><div><div className="eyebrow">SOCIAL INTELLIGENCE · CONNECTED CHANNELS</div><h2>{isFa ? "جریان تخصصی شبکه‌های اجتماعی" : "Your research voice — connected social feed"}</h2><p>{isFa ? "گزیده‌ای از مطالب منتشرشده در کانال‌های متصل، با پیوند مستقیم به منبع اصلی." : "Curated posts from your connected professional channels, with original-source links and transparent provenance."}</p></div><span className="source-count">{socialData.items.length} CONNECTED POSTS</span></div>
+        <div className="feed-grid">{socialData.items.map((item) => <a className="feed-card" href={item.url} target="_blank" rel="noreferrer" key={item.id}>
+          {item.media?.thumbnail && <img src={item.media.thumbnail} alt="" style={{width:"100%",aspectRatio:"16 / 9",objectFit:"cover",borderRadius:"12px",marginBottom:"14px"}} loading="lazy"/>}
+          <div className="feed-meta"><span>{item.platform} · {item.author}</span><span>{new Date(item.publishedAt).toLocaleDateString(isFa ? "fa-IR" : "en-GB")}</span></div>
+          <h3>{item.title}</h3><p>{item.summary}</p>
+          <div className="tag-row">{item.topics.map((tag)=><span key={tag}>{tag}</span>)}</div>
+          <div className="feed-source">ORIGINAL POST · {item.source} <b>↗</b></div>
+        </a>)}</div>
+        <p className="editorial-note"><b>Feed provenance:</b> {socialData.note} Posts are summarized for discovery; the original publication remains authoritative. {socialData.items.map((item)=><span key={item.id}> {item.verification}</span>)}</p>
+      </section>
 
       <section id="news" className="section wrap">
         <div className="section-head"><div><div className="eyebrow">03 — SIGNALS & UPDATES</div><h2>{isFa ? "جریان دانش و به‌روزرسانی‌ها" : "Signals worth following"}</h2><p>{isFa ? "پیوند به جریان‌های رسمی اخبار، هشدارها و پژوهش‌های جدید." : "A source-led starting point for disaster alerts, scientific updates and emerging evidence."}</p></div><a className="text-link" href="https://www.gdacs.org/" target="_blank" rel="noreferrer">Open global alerts ↗</a></div>
