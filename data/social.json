@@ -1,0 +1,30 @@
+{
+  "updatedAt": "2026-12-23T21:16:05.369Z",
+  "provider": "Buffer connected account",
+  "note": "Snapshot of accessible published posts. Automated recurring synchronization requires a server-side authorized API credential.",
+  "items": [
+    {
+      "id": "6b24e1abd9d613d2a4f3b976",
+      "platform": "LinkedIn",
+      "author": "Mohammad Amin Saleh Ahmadi",
+      "publishedAt": "2026-02-23T23:14:06.409Z",
+      "title": "Foresight-based multi-hazard disaster risk reduction: shifting system attractors",
+      "summary": "A conceptual reflection connecting non-equilibrium systems, stochastic and probabilistic modelling, non-stationarity, fractal and chaos theory, resilience, and anticipatory multi-hazard risk reduction. It discusses engineering, nature-based and hybrid interventions, relocation, and the consequences of non-intervention.",
+      "topics": [
+        "Multi-hazard DRR",
+        "Systems thinking",
+        "Probabilistic modelling",
+        "Complexity science",
+        "Resilience",
+        "Foresight"
+      ],
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7431838718283378688",
+      "media": {
+        "type": "video",
+        "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b24df343b45a156de016cca/6b24e1a9b77058c0400b76fa/6b24e1abd9d613d2a4f3b976_thumbnail.jpg"
+      },
+      "source": "User's connected LinkedIn profile via Buffer",
+      "verification": "Original post link and media metadata returned by connected Buffer account; scientific claims are presented as the author's perspective, not independently peer-reviewed conclusions."
+    }
+  ]
+}
