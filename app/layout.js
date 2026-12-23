@@ -19,7 +19,8 @@ function NetworkFooter() {
     ["QC", "https://m-amin-saleh-ahmadi.github.io/QC/", "✓"],
     ["CEE", "https://m-amin-saleh-ahmadi.github.io/CEE/", "▤"],
     ["MHRP", "https://m-amin-saleh-ahmadi.github.io/MHRP/", "◎"],
-    ["Data Hub", "https://m-amin-saleh-ahmadi.github.io/data-hub.html", "⌗"]
+    ["Data Hub", "https://m-amin-saleh-ahmadi.github.io/data-hub.html", "⌗"],
+    ["MHRP Calculation Tools", "https://m-amin-saleh-ahmadi.github.io/MHRP/tools/", "∑"]
   ];
   const socials = [
     ["LinkedIn", "https://ir.linkedin.com/in/mohammad-amin-saleh-ahmadi-681a10a7", "linkedin"],
