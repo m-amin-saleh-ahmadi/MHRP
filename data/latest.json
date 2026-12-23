@@ -1,7 +1,199 @@
 {
-  "generatedAt": null,
-  "itemCount": 0,
-  "items": [],
-  "sourceErrors": [],
-  "note": "The scheduled GitHub Actions workflow populates this file from configured public feeds."
+  "generatedAt": "2026-12-23T20:55:38.275Z",
+  "itemCount": 24,
+  "items": [
+    {
+      "title": "DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin",
+      "url": "http://arxiv.org/abs/2612.37718v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-22T18:53:32Z",
+      "summary": "Dynamic prediction in longitudinal studies often conditions on age or disease duration measured from an estimated rather than observed origin, leading to systematic timing errors. We propose distributional registration (DReg), a modular approach that constructs a calibrated age from pre-landmark biomarker histories before modeling residual event risk. The method aligns individual biomarker histories with age-indexed population templates through a weighted maximum mean discrepancy criterion between kernel mean embeddings, allowing timing information to arise from changes in the biomarker distribution rather than only from mean trajectories. We establish identification and consistency results, characterize the prediction information gap created by an unknown origin, and derive finite-history bounds showing how biomarker timing information, template accuracy, within-subject dependence, and optimization error affect origin recovery and prediction. DReg avoids specifying a parametric longitudinal biomarker model. In simulations, it outperforms mixed-model landmarking, joint-model and machine-learning competitors in most settings, and nearly always when the mixed and joint models use misspecified longitudinal working models. In the Multicenter AIDS Cohort Study, calibrated landmarking substantially improves discrimination relative to landmarking on the recorded clock. The approach is most useful when origin-time error affects prediction and the biomarker history contains information about biological progression."
+    },
+    {
+      "title": "Automatic Continuity and Reference Measures for Law-Invariant Functionals on $C_b$",
+      "url": "http://arxiv.org/abs/2612.37664v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-22T18:31:01Z",
+      "summary": "We study monotonic $μ$-law-invariant functionals on ${\\rm C}_{\\rm b}(Ω)$, where $μ$ is an atomless Radon probability measure on a completely regular Hausdorff space $Ω$. We show that, under quasiconvexity, the Fatou property is equivalent to continuity from below and to lower semicontinuity with respect to the supremum norm, the $L^1(μ)$-seminorm or the mixed topology. Convex functionals satisfy all five conditions automatically and admit a dual representation over finite positive Radon measures. Even without quasiconvexity, the Fatou property holds if and only if there exists a monotonic $μ$-law-invariant extension to $L^\\infty(μ)$ that is continuous from below. Such an extension is unique and preserves convexity and quasiconvexity. In a second step, we prove that a norm lower semicontinuous functional admits a second atomless Radon reference probability precisely when it depends only on the $μ$-essential infimum and supremum of its argument. Under the Fatou property, this criterion reduces to dependence on the essential supremum alone. Finally, normalising the supremum of the lower supporting set or the infimum of the upper supporting set recovers the reference measure $μ$ whenever the corresponding bound exists and is nonzero."
+    },
+    {
+      "title": "About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents",
+      "url": "http://arxiv.org/abs/2612.37647v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-22T18:20:12Z",
+      "summary": "Interactions with conversational agents (CAs) built on large language models often reference people who did not submit the request and may not know the interaction took place. We call these people conversational third parties (CTPs). To enable the systematic study of how and why CTPs are referenced in messages to CAs, we introduce DRIP, a taxonomy that categorises CTP-related messages along four dimensions: Domain (the social context of the request, e.g., legal or financial), Referent (the kind of CTP discussed, e.g., named other), Identifiability (how readily the CTP can be identified, e.g., directly identifiable), and Purpose (what the CA is asked to do, e.g., edit or transform material). We develop a pipeline that screens messages for CTPs and annotates them along these dimensions. Applied to WildChat-4.8M, the pipeline classified 65% of screened messages (200,829 of 308,962) as involving CTPs and found more than 370,000 directly identifiable CTP referent annotations. DRIP subcategories co-varied: how and why CTPs are discussed often depends on the referent type (e.g., fictional character vs. named other). This co-variation points to cross-sections of DRIP that may pose a greater risk of privacy violations and other harms. To illustrate, we examine real WildChat messages from these cross-sections and show how targeted harm assessments could be conducted. Ultimately, we argue that evaluating and governing CAs requires looking beyond the user to the people who are discussed but absent, and that risk is concentrated in particular kinds of CTP references rather than spread evenly across them. DRIP offers a shared vocabulary for identifying those cases and directing safeguards toward them."
+    },
+    {
+      "title": "Architecture-Driven Medical Device Threat Modeling Using the Ten-Layer Rubric",
+      "url": "http://arxiv.org/abs/2612.37489v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-22T17:03:46Z",
+      "summary": "The Ten-Layer Rubric (10LR) provides a systems engineering methodology for decomposing complex information systems spanning multiple enterprise boundaries. This paper extends the 10LR to architecture-driven threat modeling for connected medical device ecosystems. Building upon published research, the proposed approach addresses all four fundamental threat-modeling questions while complementing established threat-modeling methodologies. A structured workflow links architectural decomposition, threat identification, dependency analysis, mitigation allocation, and verification planning. Two hypothetical physiological monitoring use cases illustrate the approach across wearable devices, personal area networks, edge computing, exercise equipment control, and cloud services. A directed dependency model quantifies the fraction of six modeled operational activities potentially affected by loss of selected components. Under the stated single-session assumptions, the worked example distinguishes shared dependencies affecting five or six activities from localized dependencies affecting two. Weighted dependency analysis further demonstrates how components with equivalent operational exposure can differ in modeled mission importance. A threat-to-mission traceability matrix connects selected threats and failures to proposed security requirements, responsible parties, and verification criteria. An artificial intelligence and machine learning (AI/ML) extension illustrates how the methodology can accommodate emerging architectures. The proposed approach provides a structured foundation for connecting cybersecurity analysis to operational capabilities and mission objectives across enterprise boundaries. The results demonstrate internal feasibility and traceability within the illustrative model; they are not evidence of clinical performance, measured risk, or superiority over alternative methods."
+    },
+    {
+      "title": "Multimodal Unstructured Drive (MUDrive)",
+      "url": "http://arxiv.org/abs/2612.37446v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-22T16:43:53Z",
+      "summary": "Research in autonomous driving has largely focused on structured, on-road environments in densely populated urban areas, leaving off-road autonomy comparatively underexplored despite its importance for applications such as search and rescue, agriculture, and defense. Progress in developing solutions for off-road autonomy is heavily constrained by the high cost, safety risks, and limited coverage of real-world off-road data collection, particularly for rare terrain-induced failure cases. To address these challenges, we introduce MUDrive, a large-scale synthetic multimodal dataset for off-road autonomous driving generated in the Unity3D engine. MUDrive provides synchronized data from multiple RGB cameras, LiDAR, GPS, and IMU sensors across hundreds of long-horizon driving sequences spanning seven distinct off-road biomes, including forests, deserts, snow, and savannah environments. Each sequence features continuous changes in weather and lighting, enabling the study of temporal distribution shift and delayed terrain-induced failures. In addition to environmental diversity, MUDrive includes sequence-level annotations for collision events, terrain-induced immobilization, and weather-associated sensor blockages, supporting research in risk-aware planning and robustness evaluation. By combining long-duration temporal coverage, multimodal sensing, and procedurally generated terrain diversity, MUDrive provides a benchmark designed for systematic evaluation of learning-based autonomous driving models in unstructured, safety-critical environments. MUDrive is available at https://doi.org/10.21227/6vyn-cg61."
+    },
+    {
+      "title": "This Decision Could Have Gone Either Way: Communicating Decision Stability in AI-Assisted Decision-Making",
+      "url": "http://arxiv.org/abs/2612.37433v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-22T16:35:05Z",
+      "summary": "Model multiplicity states that predictive models with similar performance can disagree on individual cases, meaning predictions depend on the selected model. To address this in AI-assisted decision-making, we evaluated three decision-support interfaces in a between-subjects study with 53 participants completing 16 simulated credit-risk assessments: a single-model baseline, an interface that adds decision stability, and one that additionally adds decision-path-stability. Decision stability summarizes agreement between a deployed model and similarly performing alternatives, while decision-path-stability captures variation in the case-specific decision processes behind their predictions. We found no clear evidence that stability information changed decision accuracy, but it increased resistance to the single model and made switching more responsive to agreement across similar models. This information increased perceived workload, although usability did not differ significantly. We argue that communicating decision stability is important for distinguishing robust decisions across similar alternative models from decisions that remain uncertain due to model selection."
+    },
+    {
+      "title": "Beyond the Smoothness-Recall Paradox: Dual-Regime Composable NTK Memory for Long-Context Transformers",
+      "url": "http://arxiv.org/abs/2612.37426v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-22T16:31:31Z",
+      "summary": "Compressing long prefix key-value (KV) caches into compact parametric operators promises $O(1)$-memory inference, as recently formulated by NTK-Attention (Liang et al., 2025). However, scaling static Neural Tangent Kernel (NTK) prefix operators to factual retrieval and multi-hop reasoning exposes a fundamental Smoothness---Recall Paradox: a rank-$D_{\\mathrm{eff}}$ static operator achieves $1 - O(1/M)$ output cosine similarity on diffuse queries as prefix length $M$ grows, yet incurs an irreducible $Ω((1 - D_{\\mathrm{eff}}/M)\\mathrm{Var}(V))$ mean-squared error on sharp verbatim lookup, collapsing passkey recall to 0%. Further, under Rotary Position Embeddings (RoPE), token pooling fails to commute with $SO(2)^{d/2}$ rotations, inducing query-position covariate shift and high-frequency Dirichlet kernel cancellation across pooled keys. We resolve these pathologies by deriving Duo-NTK, a training-free, closed-form dual-regime composable memory over the exact partitioned Log-Sum-Exp (LSE) monoid that admits six major KV compression paradigms as boundary degenerations. Minimizing post-prefix reconstruction risk under a fixed memory budget bifurcates heads by spectral concentration: diffuse streaming heads (~65% of KV heads) compile into zero-KV-slot Cholesky NTK operators with closed-form holdout Wiener shrinkage at post-prefix Target-RoPE positions, freeing budget to concentrate un-averaged ridge-leverage span anchors with Top-$k$ chunk LSE routing onto sparse retrieval heads (~35%). We prove a chunk-count-independent partitioned error bound and closed-form Wiener optimality. Across Qwen2.5 (1.5B, 7B) and Llama-3.1-8B on LongBench and RULER (4K--16K) against 12 baselines (2023--2026), Duo-NTK (8.0x) ranks first on LongBench across both 7B/8B models (32.45 and 34.99) and reaches 75%--90% 16K RULER recall on Llama-3.1-8B at 3.6x--9.0x fewer active decode slots."
+    },
+    {
+      "title": "Digital Nudges for Secure Development: A Controlled Experiment on LLM-Assisted Coding",
+      "url": "http://arxiv.org/abs/2612.37424v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-22T16:31:21Z",
+      "summary": "CONTEXT: Large Language Models (LLMs) are rapidly changing the way software systems are developed thanks to their code generation and semantic reasoning capabilities. Yet, LLM-generated code may contain security weaknesses that require close scrutiny by software developers who often lack the expertise, motivation, or awareness to address them. OBJECTIVES: This work explores the use of \\textit{digital nudges} to guide developers' security behavior when interacting with LLM coding assistants. METHODS: We conducted a controlled between-subjects experiment with 97 software practitioners to compare two nudge variants (risk-framed vs. non-risk-framed) encouraging the use of a Static Analysis Tool (SAT) to identify security weaknesses in LLM-generated code. Using a custom web-based experimental interface, we recorded participants' interactions (e.g., SAT-mediated code changes) across three security-relevant coding tasks. These behavioral data were complemented by pre- and post-experiment questionnaires assessing psychological factors relevant to secure coding behavior, including motivation, risk tolerance, self-efficacy, trust, and behavioral intentions. RESULTS: Participants exposed to the risk-framed variant (Nudge 2) made significantly more scanner-mediated code changes than those exposed to the standard variant without explicit security-risk information (Nudge 1). Trust in LLM-based coding tools increased significantly after exposure to Nudge 2 but remained unchanged after Nudge~1. Path analysis found no association between scanner-mediated changes and changes in risk tolerance, self-efficacy, or trust. Increases in self-efficacy were nevertheless positively associated with increases in behavioral intention. CONCLUSION: Although risk-framed interventions can promote security-aware behavior in LLM-assisted coding, strengthening self-efficacy may help yield more enduring effects."
+    },
+    {
+      "title": "How Communication Shapes Convergence and Generalization in Decentralized Training: A Feature Learning Perspective",
+      "url": "http://arxiv.org/abs/2612.37375v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-22T16:12:07Z",
+      "summary": "As data, model, and client populations continue to grow, decentralized learning has emerged as an important paradigm for training without a central server. Despite its practical relevance, existing theory has largely focused on optimization and consensus, with generalization typically studied through algorithmic stability. It remains unclear how decentralized communication shapes feature learning in neural networks and, in turn, affects the generalization of individual client models. To fill this gap, we analyze decentralized gradient descent for two-layer convolutional neural networks from a feature learning perspective. The derived dynamics of signal and noise coefficients characterize how communication propagates predictive signals and sample-specific noise across clients. The corresponding topology-aware quantities yield early generalization bounds and reveal client-placement effects that graph spectra and feature similarity alone cannot capture. Our analysis further establishes training convergence and client-level risk guarantees at a common fitted iterate. An extension to periodic local updates identifies a sufficient local-update budget under which the early generalization guarantee retains the well-mixed scale. Experiments on synthetic and real-world datasets under IID and non-IID settings support the predicted effects of communication topology, client placement, and communication frequency."
+    },
+    {
+      "title": "European shortage risks in critical medicine supply chains",
+      "url": "http://arxiv.org/abs/2612.37369v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-22T16:05:56Z",
+      "summary": "Shortages of critical medicines in the European Union are often attributed to geographically concentrated production of active pharmaceutical ingredients (APIs). From four European regulatory databases, we built an open dataset of EU critical and WHO essential medicine manufacturers. We identify 34 critical and 59 essential medicines with only one European-registered API manufacturer and find US-registered alternatives for about half. Using Germany's shortage register, we find shortages associated with manufacturers' location rather than number. Including API-level sources, a 10-percentage-point higher share in China was associated with twofold higher odds of shortage among critical medicines (odds ratio 2.10, 95% CI 1.35--3.27); associations among essential medicines and with India were weaker. For antibiotics, the only category with customs data, a trade network model traces member states' direct and indirect exposure to China, offering a mechanism for this association. Supply-risk assessments should be validated against shortages and account for dependence on specific countries, including through intermediaries."
+    },
+    {
+      "title": "MERCUR: GNSS-denied UAV Network Simulator with Decentralized Time Synchronization & Doppler Effect",
+      "url": "http://arxiv.org/abs/2612.37316v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-22T15:38:51Z",
+      "summary": "Unmaned Aerial Vehicle (UAV) networks have numerous civil and military applications, but their wireless communication stacks pose challenges that often differ from conventional wireless networks such as long links, high mobility, and aerial propagation effects. In many Flying Ad-hoc NETwork (FANET) scenarios, the use of Time Division Multiple Access (TDMA) is well suited for reasons similar to those in cellular or satellite systems; however, some UAV networks face additional constraints, notably the need for fully decentralized operation with symmetric node roles and time synchronization without external references such as Global Navigation Satellite System (GNSS), especially in GNSS-denied scenarios. Designing such complex systems typically follows an iterative process in which protocols are specified, simulated, and then validated experimentally. Yet most existing simulators do not provide sufficient support for a suitable combination of TDMA framing, inter-node clock desynchronization, realistic Air-to-Air (A2A) and Air-to-Ground (A2G) channels, Doppler effects, or other related features. To address these limitations, we introduce the simulator MERCUR, Mobility-aware Environment for Resilient Cooperative UAV timing Reference, a network simulator for decentralized TDMA-based UAV networks. We compare its design and capabilities with respect to existing tools, and describe its main modules. We demonstrate its use through known time-synchronization protocols, which are highly sensitive to timing inaccuracies, in both static or mobility scenarios."
+    },
+    {
+      "title": "Robust3R: Degradation-Robust Feed-Forward 3D Reconstruction",
+      "url": "http://arxiv.org/abs/2612.37177v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-22T14:34:44Z",
+      "summary": "Feed-forward 3D reconstruction models can efficiently recover camera motion and dense scene geometry, but their predictions deteriorate substantially when videos undergo unknown compound degradations. Fine-tuning on degraded data can impair performance on clean inputs, whereas restoration-based pre-processing often introduces artifacts into multi-view geometric reasoning. We present Robust3R, a framework that integrates pretrained geometric foundation models with video restoration priors to achieve resilient reconstruction while preserving clean-scene performance. Robust3R operates through three progressive stages: (1) Cross-Quality Camera Distillation transfers camera representations and relative motion from a frozen clean teacher, restoring the cross-view consistency disrupted by degradations; (2) Restoration-Guided Depth Distillation further injects multi-level spatiotemporal restoration features into geometric decoding, complementing these global relations with fine-grained surface geometry; and (3) Geometry-Guided Appearance Restoration uses the recovered geometry and its confidence to refine restoration latents, providing geometry-consistent appearance for colored 3D reconstruction. Robust3R requires neither ground-truth camera poses nor depth annotations during training. At inference, it jointly recovers camera motion, dense scene geometry, and a restored video sequence from a degraded video in a single forward pass. Experiments across synthetic and real-world degradations demonstrate Robust3R's robust reconstruction performance under varying degradation severities. The code and model are available at https://polyu-vclab.github.io/Robust3R/."
+    },
+    {
+      "title": "Green notification for tropical cyclone ZITA-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0 (0 in Tropical Storm).",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001357",
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "publishedAt": "Tue, 22 Dec 2026 08:20:34 GMT",
+      "summary": "From 22/12/2026 to 23/12/2026, a Hurricane/Typhoon > 74 mph (maximum wind speed of 120 km/h) ZITA-26 was active in SEPacific. The cyclone affects these countries: French Polynesia (vulnerability High). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 0 (0 in tropical storm)."
+    },
+    {
+      "title": "Green forest fire notification in Argentina",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034721",
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "publishedAt": "Wed, 23 Dec 2026 00:00:28 GMT",
+      "summary": "On 22/12/2026, a forest fire started in Argentina, until 23/12/2026."
+    },
+    {
+      "title": "Green earthquake (Magnitude 5.5M, Depth:118.503km) in United States 21/12/2026 20:47 UTC, Few people affected in MMI III.",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583745",
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "publishedAt": "Mon, 21 Dec 2026 20:53:31 GMT",
+      "summary": "On 12/21/2026 8:47:04 PM, an earthquake occurred in United States potentially affecting Few people affected in MMI III. The earthquake had Magnitude 5.5M, Depth:118.503km."
+    },
+    {
+      "title": "Green earthquake (Magnitude 5.8M, Depth:10km) in South Sandwich Islands Region 20/12/2026 01:00 UTC, [unknown].",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583448",
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "publishedAt": "Sun, 20 Dec 2026 01:17:39 GMT",
+      "summary": "On 12/20/2026 1:00:18 AM, an earthquake occurred in South Sandwich Islands Region potentially affecting [unknown]. The earthquake had Magnitude 5.8M, Depth:10km."
+    },
+    {
+      "title": "Green flood alert in Democratic Republic of Congo",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104329",
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "publishedAt": "Tue, 22 Dec 2026 10:04:30 GMT",
+      "summary": "On 20/12/2026, a flood started in Democratic Republic of Congo, lasting until 22/12/2026 (last update). The flood caused 21 deaths and 0 displaced ."
+    },
+    {
+      "title": "Green forest fire notification in South Sudan",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034681",
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "publishedAt": "Mon, 21 Dec 2026 16:00:48 GMT",
+      "summary": "On 20/12/2026, a forest fire started in South Sudan, until 21/12/2026."
+    },
+    {
+      "title": "Green forest fire notification in South Sudan, Central African Republic",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034724",
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "publishedAt": "Wed, 23 Dec 2026 16:00:38 GMT",
+      "summary": "On 20/12/2026, a forest fire started in South Sudan, Central African Republic, until 23/12/2026."
+    },
+    {
+      "title": "Green forest fire notification in Central African Republic",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034725",
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "publishedAt": "Wed, 23 Dec 2026 16:00:47 GMT",
+      "summary": "On 20/12/2026, a forest fire started in Central African Republic, until 23/12/2026."
+    },
+    {
+      "title": "Green forest fire notification in Central African Republic",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034726",
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "publishedAt": "Wed, 23 Dec 2026 16:00:57 GMT",
+      "summary": "On 20/12/2026, a forest fire started in Central African Republic, until 23/12/2026."
+    },
+    {
+      "title": "Green forest fire notification in Central African Republic",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034703",
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "publishedAt": "Tue, 22 Dec 2026 16:00:15 GMT",
+      "summary": "On 20/12/2026, a forest fire started in Central African Republic, until 23/12/2026."
+    },
+    {
+      "title": "Green forest fire notification in South Sudan",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034687",
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "publishedAt": "Tue, 22 Dec 2026 12:00:15 GMT",
+      "summary": "On 20/12/2026, a forest fire started in South Sudan, until 23/12/2026."
+    },
+    {
+      "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "publishedAt": "Sat, 19 Dec 2026 21:57:25 GMT",
+      "summary": "On 12/19/2026 9:36:22 PM, an earthquake occurred in Turkey potentially affecting 50 thousand (in MMI>=VII). The earthquake had Magnitude 5.8M, Depth:10km."
+    }
+  ],
+  "sourceErrors": []
 }
