@@ -29,6 +29,82 @@ const software = [
   { group:"AI, uncertainty & scientific computing", items:[["PyTorch","Deep learning and scientific ML","https://pytorch.org/"],["DeepXDE","Physics-informed neural networks and operator learning","https://deepxde.readthedocs.io/"],["PyMC","Bayesian modelling and probabilistic inference","https://www.pymc.io/"],["SALib","Sensitivity and uncertainty analysis","https://salib.readthedocs.io/"],["xarray","N-dimensional labelled climate and Earth-science data","https://docs.xarray.dev/"],["Dask","Parallel and out-of-core scientific computing","https://www.dask.org/"],["NetworkX","Complex networks and cascading-system analysis","https://networkx.org/"]] }
 ];
 
+
+const geospatialEngineering = [
+  { group:"Rust GIS — language, libraries and applications", items:[
+    ["GeoRust","Rust geospatial ecosystem: geometry, projections, spatial indexes and data formats","https://georust.org/"],
+    ["RustGIS","Pure-Rust desktop and browser GIS; inspect project maturity and supported workflows","https://github.com/opengeos/rustgis"],
+    ["geo","Geometric primitives and algorithms for Rust","https://github.com/georust/geo"],
+    ["GeoZero","Zero-copy reading and writing of geospatial data formats","https://github.com/georust/geozero"],
+    ["PROJ bindings","Coordinate reference systems and projections from Rust","https://github.com/georust/proj"],
+    ["geoarrow-rs","GeoArrow implementation and columnar geospatial data in Rust","https://github.com/geoarrow/geoarrow-rs"],
+    ["FlatGeobuf","Efficient binary encoding for streaming geospatial features","https://flatgeobuf.org/"]
+  ]},
+  { group:"GeoLibre — cloud-native open GIS", items:[
+    ["GeoLibre Web","Browser-first GIS with local processing, desktop/mobile options and Jupyter workflows","https://geolibre.app/"],
+    ["GeoLibre GitHub","Source code, issues, releases and contribution guide","https://github.com/opengeos/GeoLibre"],
+    ["GeoLibre documentation","Supported data sources, formats, rendering engines and workflows","https://geolibre.app/getting-started/"],
+    ["MapLibre GL JS","Open-source vector-map rendering engine","https://maplibre.org/"],
+    ["deck.gl","Large-scale geospatial visualization and GPU-accelerated layers","https://deck.gl/"]
+  ]},
+  { group:"Cesium, 3D geospatial and globe engines", items:[
+    ["CesiumJS","Open-source 3D globe and geospatial visualization engine","https://github.com/CesiumGS/cesium"],
+    ["Cesium ion","3D geospatial tiling and hosted asset services; review service terms","https://cesium.com/ion/"],
+    ["OGC 3D Tiles","Open standard for streaming massive heterogeneous 3D geospatial content","https://www.ogc.org/standard/3dtiles/"],
+    ["3D Tiles specification","Specification, examples and implementation resources","https://github.com/CesiumGS/3d-tiles"],
+    ["OpenStreetMap","Collaborative open geographic data foundation","https://www.openstreetmap.org/"]
+  ]}
+];
+
+const nvidiaOpen = [
+  ["NVIDIA PhysicsNeMo","Open-source Physics-AI / scientific ML for surrogate models, PDEs and engineering digital twins","https://github.com/NVIDIA/physicsnemo"],
+  ["Earth2Studio","Open-source Python package for AI weather and climate workflows","https://github.com/NVIDIA/earth2studio"],
+  ["NVIDIA Warp","GPU-accelerated simulation and computational physics in Python","https://github.com/NVIDIA/warp"],
+  ["NVIDIA Modulus","Physics-ML framework; check current project status and migration guidance in NVIDIA documentation","https://github.com/NVIDIA/modulus"],
+  ["OpenUSD","Open, extensible framework for 3D scene description and interoperability","https://openusd.org/"],
+  ["Omniverse libraries","Simulation, rendering and scene libraries; distinguish open-source libraries from commercial platform components","https://developer.nvidia.com/omniverse"],
+  ["Isaac Lab","Open-source framework for robot learning and simulation","https://github.com/isaac-sim/IsaacLab"],
+  ["NVIDIA cuSpatial","GPU-accelerated spatial and trajectory analytics in RAPIDS","https://github.com/rapidsai/cuspatial"],
+  ["RAPIDS","GPU-accelerated data science and analytics libraries","https://rapids.ai/"]
+];
+
+const openCadBim = [
+  { group:"Open CAD, geometry kernels and engineering design", items:[
+    ["FreeCAD","Parametric 3D CAD, assemblies, engineering design and BIM workflows","https://www.freecad.org/"],
+    ["Open CASCADE Technology","Open-source C++ geometry kernel for B-rep, CAD exchange, visualization and CAE applications","https://occt3d.com/open-cascade-technology/"],
+    ["OpenSCAD","Script-based solid 3D CAD for reproducible parametric models","https://openscad.org/"],
+    ["SolveSpace","Parametric 2D/3D CAD and constraint-based modelling","https://solvespace.com/"],
+    ["LibreCAD","Open-source 2D CAD drafting","https://librecad.org/"],
+    ["Salome","Open-source pre/post-processing and multiphysics simulation platform","https://www.salome-platform.org/"]
+  ]},
+  { group:"Open BIM, IFC and built-asset data", items:[
+    ["Bonsai BIM","Blender-based native IFC authoring, review and coordination","https://bonsaibim.org/"],
+    ["IfcOpenShell","Open-source IFC library, geometry engine, APIs and conversion tools","https://ifcopenshell.org/"],
+    ["Blender","Open 3D creation suite for visualization, geometry and scene workflows","https://www.blender.org/"],
+    ["BIMserver","Open-source BIM server and IFC collaboration infrastructure","https://github.com/opensourceBIM/BIMserver"],
+    ["Speckle","Open-source AEC data collaboration and model exchange platform","https://speckle.systems/"],
+    ["buildingSMART IFC","Industry Foundation Classes open BIM data standard","https://www.buildingsmart.org/standards/bsi-standards/industry-foundation-classes/"]
+  ]}
+];
+
+const digitalTwinStack = [
+  { group:"Digital-twin platforms, data models and interoperability", items:[
+    ["Eclipse Ditto","Open-source IoT digital-twin framework for device state, APIs and access control","https://eclipse.dev/ditto/"],
+    ["FIWARE","Open-source smart-city and digital-twin components using NGSI-LD context data","https://www.fiware.org/"],
+    ["Eclipse BaSyx","Open-source Asset Administration Shell (AAS) infrastructure for Industry 4.0 digital twins","https://eclipse.dev/basyx/"],
+    ["NGSI-LD","Context-information API and linked-data model for smart applications","https://www.etsi.org/committee/cim"],
+    ["OpenUSD","Interchangeable 3D scene graph and asset-description foundation","https://openusd.org/"],
+    ["OGC SensorThings API","Open standard for interoperable sensor and observation data","https://www.ogc.org/standard/sensorthings/"],
+    ["OGC 3D Tiles","Streaming standard for city-scale 3D buildings, terrain and infrastructure","https://www.ogc.org/standard/3dtiles/"]
+  ]},
+  { group:"Digital twins for MHRP — practical application domains", items:[
+    ["Urban digital twins","Buildings, land use, population exposure, lifelines and urban growth scenarios","https://www.oecd.org/regional/"],
+    ["Critical-infrastructure twins","Transport, energy, water and communications assets with condition and service-state data","https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience"],
+    ["Environmental / Earth-system twins","Coupled atmosphere, hydrology, terrain, land cover and hazard processes","https://earth2studio.readthedocs.io/"],
+    ["Disaster-risk and resilience twins","Scenario simulation, cascading failures, exposure, vulnerability, early warning and recovery planning","https://www.undrr.org/"]
+  ]}
+];
+
 const courses = [
   { title:"UNDRR — DELTA Resilience: hazardous events, losses and damages", format:"Self-paced online · specialist", detail:"Data standards, governance, collection, interoperable disaster-loss records and decision applications.", url:"https://www.undrr.org/resource/training-course/tracking-hazardous-events-and-disaster-losses-and-damages-delta-resilience" },
   { title:"UNESCO — Landslide risk assessment, monitoring and forecasting", format:"Free · self-paced · certificate", detail:"Landslide typologies, risk assessment, monitoring, mitigation and early-warning methods.", url:"https://openlearning.unesco.org/courses/course-v1:UNESCO+BE-RESILIENT-01+2024/" },
@@ -74,13 +150,17 @@ export default function IntelligencePage(){
   const filtered=useMemo(()=>opportunities.filter(x=>(tab==="all"||x.title.toLowerCase().includes(tab))&&(x.title+" "+x.field+" "+x.place+" "+x.detail).toLowerCase().includes(q.toLowerCase())),[tab,q]);
   return <main className="intel-page">
     <div className="intel-top"><a href="../">← MHRP HOME</a><span>RESEARCH · FUNDING · TECHNOLOGY · OPEN SCIENCE</span><span>UPDATED 24 DEC 2026</span></div>
-    <header className="intel-hero"><div className="intel-kicker">MHRP / SCIENCE & OPPORTUNITY INTELLIGENCE</div><h1>Research, opportunities<br/><em>and tools that move risk science forward.</em></h1><p>A curated gateway to funded postgraduate research, new scientific publications, practical open-source software, remote-sensing systems, specialist training and trusted research infrastructure for multi-hazard risk reduction.</p><div className="intel-stats"><span><b>05</b> Funding leads</span><span><b>06</b> Recent papers</span><span><b>28+</b> Tools & platforms</span><span><b>07</b> Training routes</span></div></header>
+    <header className="intel-hero"><div className="intel-kicker">MHRP / SCIENCE & OPPORTUNITY INTELLIGENCE</div><h1>Research, opportunities<br/><em>and tools that move risk science forward.</em></h1><p>A curated gateway to funded postgraduate research, new scientific publications, practical open-source software, remote-sensing systems, specialist training and trusted research infrastructure for multi-hazard risk reduction.</p><div className="intel-stats"><span><b>08</b> Funding leads</span><span><b>06</b> Recent papers</span><span><b>60+</b> Tools & platforms</span><span><b>07</b> Training routes</span></div></header>
     <section className="intel-section"><div className="intel-heading"><span>01 / GRADUATE FUNDING</span><h2>Postgraduate opportunities</h2><p>Live or recently advertised opportunities selected for relevance to multi-hazard risk, climate resilience, geospatial science and computational environmental research. Funding and eligibility must be confirmed on the official vacancy page.</p></div>
       <div className="intel-controls"><input aria-label="Search opportunities" value={q} onChange={e=>setQ(e.target.value)} placeholder="Search discipline, institution or location…"/><div>{["all","phd","ai","remote sensing"].map(x=><button key={x} className={tab===x?"active":""} onClick={()=>setTab(x)}>{x==="all"?"All":x.toUpperCase()}</button>)}</div></div>
       <div className="intel-op-grid">{filtered.map((x,i)=><article className="intel-op" key={x.title}><div className="intel-op-meta"><span>{x.status}</span><b>{x.deadline}</b></div><h3>{x.title}</h3><div className="intel-place">{x.place}</div><p>{x.detail}</p><small className="intel-field">{x.field}</small><div className="intel-note">{x.note}</div><a href={x.url} target="_blank" rel="noreferrer">Official listing / details ↗</a></article>)}</div>
     </section>
     <section className="intel-dark"><div className="intel-section"><div className="intel-heading"><span>02 / FRONTIER RESEARCH</span><h2>Recent scientific publications</h2><p>Selected 2026 papers and reviews with direct relevance to multi-hazard intelligence, remote sensing, data assimilation, AI and early warning.</p></div><div className="intel-paper-grid">{papers.map(p=><article className="intel-paper" key={p.title}><div>{p.date} <span>· {p.journal}</span></div><h3>{p.title}</h3><p>{p.relevance}</p><a href={p.url} target="_blank" rel="noreferrer">Read publication ↗</a></article>)}</div></div></section>
     <section className="intel-section"><div className="intel-heading"><span>03 / COMPUTATIONAL TOOLBOX</span><h2>Open-source and free software</h2><p>Grouped by operational task. “Free” does not always mean “open source”; licensing and usage restrictions should be checked before deployment.</p></div>{software.map(g=><div className="intel-tool-group" key={g.group}><h3>{g.group}</h3><LinkGrid items={g.items}/></div>)}</section>
+    <section className="intel-dark"><div className="intel-section"><div className="intel-heading"><span>04 / NEXT-GENERATION GEOSPATIAL</span><h2>Rust GIS, GeoLibre and 3D geospatial</h2><p>Modern GIS foundations, Rust-native geospatial processing, browser/desktop GIS and interoperable 3D globe infrastructure. These are complementary layers, not interchangeable products.</p></div>{geospatialEngineering.map(g=><div className="intel-tool-group" key={g.group}><h3>{g.group}</h3><LinkGrid items={g.items}/></div>)}</div></section>
+    <section className="intel-section"><div className="intel-heading"><span>05 / GPU & PHYSICS AI</span><h2>NVIDIA open-source ecosystem</h2><p>Selected open repositories and frameworks relevant to accelerated geospatial analytics, physics-informed learning, weather/climate modelling and simulation. NVIDIA's wider ecosystem includes both open-source libraries and proprietary services; check each repository's licence and product terms.</p></div><LinkGrid items={nvidiaOpen}/></section>
+    <section className="intel-dark"><div className="intel-section"><div className="intel-heading"><span>06 / ENGINEERING MODEL AUTHORING</span><h2>Open CAD & Open BIM</h2><p>Open geometry kernels, parametric CAD, IFC-native BIM and model-exchange infrastructure for buildings, lifelines and engineered assets.</p></div>{openCadBim.map(g=><div className="intel-tool-group" key={g.group}><h3>{g.group}</h3><LinkGrid items={g.items}/></div>)}</div></section>
+    <section className="intel-section"><div className="intel-heading"><span>07 / CONNECTED PHYSICAL & DIGITAL SYSTEMS</span><h2>Digital twins</h2><p>A digital twin is not merely a 3D model: it connects a physical asset or system to governed data, observations, state updates, models and decision workflows. For MHRP, the target is a multi-scale twin linking environment, hazards, exposed people, critical infrastructure and response operations.</p></div>{digitalTwinStack.map(g=><div className="intel-tool-group" key={g.group}><h3>{g.group}</h3><LinkGrid items={g.items}/></div>)}<div className="intel-note" style={{marginTop:24}}>MHRP reference architecture: Earth observation + GIS / BIM / asset registries + IoT and monitoring feeds → interoperable data layer (STAC, OGC APIs, SensorThings, IFC, NGSI-LD) → physics-based and AI models → uncertainty / scenario engine → Cesium or GeoLibre visualization → decision-support and early-warning services. Validate against historical events, field observations and expert review.</div></div></section>
     <section className="intel-dark"><div className="intel-section"><div className="intel-heading"><span>04 / PROFESSIONAL DEVELOPMENT</span><h2>Specialist courses and training</h2><p>Prioritise practical learning in disaster data, hazard mapping, remote sensing, early warning and climate adaptation.</p></div><div className="intel-course-grid">{courses.map(c=><article className="intel-course" key={c.title}><span>{c.format}</span><h3>{c.title}</h3><p>{c.detail}</p><a href={c.url} target="_blank" rel="noreferrer">Course / catalogue ↗</a></article>)}</div></div></section>
     <section className="intel-section"><div className="intel-heading"><span>05 / RESEARCH INFRASTRUCTURE</span><h2>Scientific databases, data portals and repositories</h2><p>For discoverability, reproducibility and traceable evidence. Check each provider's access, licensing and citation requirements.</p></div><LinkGrid items={repositories}/></section>
     <section className="intel-section intel-soft"><div className="intel-heading"><span>06 / ACADEMIC CAREER RADAR</span><h2>Where to monitor funded positions</h2><p>Institutional and discipline-specific vacancy portals to check regularly.</p></div><LinkGrid items={portals}/></section>
