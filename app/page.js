@@ -67,6 +67,23 @@ export default function Home() {
     return matchesText && matchesTab;
   }), [query, active]);
 
+  const currentFeed = latestData.items || [];
+  const selectedFeed = [
+    currentFeed.find((item) => item.category === "Disaster alert"),
+    ...currentFeed.filter((item) => item.category === "Research preprint").slice(0, 2)
+  ].filter(Boolean);
+  const displayFeed = (selectedFeed.length ? selectedFeed : currentFeed.slice(0, 3)).map((item) => {
+    const summary = item.summary || "Open the original source for the full update.";
+    return {
+      category: item.category,
+      title: item.title,
+      detail: summary.length > 185 ? summary.slice(0, 182) + "…" : summary,
+      source: item.source,
+      url: item.url
+    };
+  });
+  const feedCards = displayFeed.length ? displayFeed : feedItems;
+
   return (
     <main dir={isFa ? "rtl" : "ltr"} className={isFa ? "fa" : ""}>
       <div className="topline"><span>INDEPENDENT SCIENTIFIC KNOWLEDGE PLATFORM</span><span>GLOBAL · INTERDISCIPLINARY · EVIDENCE-LED</span></div>
@@ -104,8 +121,8 @@ export default function Home() {
 
       <section id="news" className="section wrap">
         <div className="section-head"><div><div className="eyebrow">03 — SIGNALS & UPDATES</div><h2>{isFa ? "جریان دانش و به‌روزرسانی‌ها" : "Signals worth following"}</h2><p>{isFa ? "پیوند به جریان‌های رسمی اخبار، هشدارها و پژوهش‌های جدید." : "A source-led starting point for disaster alerts, scientific updates and emerging evidence."}</p></div><a className="text-link" href="https://www.gdacs.org/" target="_blank" rel="noreferrer">Open global alerts ↗</a></div>
-        <div className="feed-grid">{(latestData.items?.length ? latestData.items.slice(0, 3).map((item) => ({ category: item.category, title: item.title, detail: item.summary || "Open the original source for the full update.", source: item.source, url: item.url })) : feedItems).map((f, i) => <a className="feed-card" href={f.url} target="_blank" rel="noreferrer" key={f.title}><div className="feed-meta"><span>{f.category}</span><span>0{i + 1}</span></div><h3>{f.title}</h3><p>{f.detail}</p><div className="feed-source">SOURCE: {f.source} <b>↗</b></div></a>)}</div>
-        <p className="editorial-note"><b>Editorial integrity:</b> Items from configured feeds are refreshed by the scheduled workflow. Until the first successful run, the cards above are source gateways rather than claims of breaking news.</p>
+        <div className="feed-grid">{feedCards.map((f, i) => <a className="feed-card" href={f.url} target="_blank" rel="noreferrer" key={f.title}><div className="feed-meta"><span>{f.category}</span><span>0{i + 1}</span></div><h3>{f.title}</h3><p>{f.detail}</p><div className="feed-source">SOURCE: {f.source} <b>↗</b></div></a>)}</div>
+        <p className="editorial-note"><b>Editorial integrity:</b> The scheduled workflow refreshes official disaster alerts and relevant research preprints. Each card links to its original source; preprints are not presented as peer-reviewed publications.</p>
       </section>
 
       <section id="impact" className="impact-section"><div className="wrap"><div className="eyebrow light">04 — KNOWLEDGE TO IMPACT</div><h2>{isFa ? "از دانش تا اثرگذاری قابل سنجش" : "From knowledge to measurable impact."}</h2><p className="impact-intro">{isFa ? "هدف نهایی، تبدیل شواهد علمی به تصمیم‌های بهتر و کاهش قابل سنجش خطرپذیری است." : "The platform connects scientific understanding to decisions, implementation and measurable outcomes."}</p><div className="impact-flow">{pillars.map((p, i) => <div className="impact-step" key={p[0]}><span>0{i + 1}</span><b>{isFa ? ["دانش","علم و فناوری","سیستم‌ها و برنامه‌ریزی","اثرگذاری"][i] : p[0]}</b><small>{p[1]}</small>{i < pillars.length - 1 && <i>→</i>}</div>)}</div></div></section>
