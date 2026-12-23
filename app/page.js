@@ -177,7 +177,7 @@ export default function Home() {
       <div className="topline"><span>INDEPENDENT SCIENTIFIC KNOWLEDGE PLATFORM</span><span>GLOBAL · INTERDISCIPLINARY · EVIDENCE-LED</span></div>
       <header className="header wrap">
         <a className="brand" href="#" aria-label="MHRP home"><span className="brand-mark">M</span><span><b>MHRP</b><small>MULTI-HAZARD RISK PLANNING</small></span></a>
-        <nav className="nav"><a href="#domains">{isFa ? "حوزه‌ها" : "Explore"}</a><a href="#opportunities">{isFa ? "فرصت‌ها" : "Opportunities"}</a><a href="./intelligence/">{isFa ? "علم و فناوری" : "Research & Tech"}</a><a href="./methodology-lab.html">{isFa ? "آزمایشگاه روش‌شناسی" : "Methodology Lab"}</a><a href="./library/">{isFa ? "کتابخانه علمی" : "Scientific Library"}</a><a href="#sources">{isFa ? "منابع" : "Sources"}</a><a href="./social-intelligence/">{isFa ? "هوشمندی اجتماعی" : "Social intelligence"}</a><a href="#impact">{isFa ? "اثرگذاری" : "Impacts"}</a></nav>
+        <nav className="nav"><a href="#domains">{isFa ? "حوزه‌ها" : "Explore"}</a><a href="#opportunities">{isFa ? "فرصت‌ها" : "Opportunities"}</a><a href="./intelligence/">{isFa ? "علم و فناوری" : "Research & Tech"}</a><a href="./methodology-lab.html">{isFa ? "آزمایشگاه روش‌شناسی و اثرگذاری" : "Methodology & Impact Lab"}</a><a href="./library/">{isFa ? "کتابخانه علمی" : "Scientific Library"}</a><a href="#sources">{isFa ? "منابع" : "Sources"}</a><a href="./social-intelligence/">{isFa ? "هوشمندی اجتماعی" : "Social intelligence"}</a><a href="#impact">{isFa ? "اثرگذاری" : "Impacts"}</a></nav>
         <button className="lang" onClick={() => setLanguage(isFa ? "en" : "fa")}>{isFa ? "EN" : "FA"} ↗</button>
       </header>
 
