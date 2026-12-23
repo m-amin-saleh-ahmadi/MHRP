@@ -11,7 +11,7 @@ export function setState(response,state) { response.cookies.set(STATE_COOKIE,sta
 export function consumeState(request) { return request.cookies.get(STATE_COOKIE)?.value; }
 export function clearState(response) { response.cookies.set(STATE_COOKIE,"",{httpOnly:true,secure:true,sameSite:"lax",path:"/",maxAge:0}); return response; }
 export function requiredEnv() { return ["LINKEDIN_CLIENT_ID","LINKEDIN_CLIENT_SECRET","LINKEDIN_REDIRECT_URI","LINKEDIN_SESSION_SECRET"].filter((name)=>!process.env[name]); }
-export function configuredScopes() { return (process.env.LINKEDIN_SCOPES||"openid profile email w_member_social").trim().split(/\\s+/).filter(Boolean); }
+export function configuredScopes() { return (process.env.LINKEDIN_SCOPES||"openid profile email w_member_social").trim().split(/\s+/).filter(Boolean); }
 export async function linkedinGet(path,accessToken) { const version=process.env.LINKEDIN_API_VERSION; if(!version)throw new Error("LINKEDIN_API_VERSION is not configured for versioned LinkedIn REST APIs."); const response=await fetch("https://api.linkedin.com"+path,{headers:{Authorization:"Bearer "+accessToken,"LinkedIn-Version":version,"X-Restli-Protocol-Version":"2.0.0"},cache:"no-store"}); const payload=await response.json().catch(()=>({})); if(!response.ok){const error=new Error(payload.message||"LinkedIn API request failed."); error.status=response.status; throw error;} return payload; }
 export function apiError(error) { return Response.json({error:error?.message||"Unexpected server error."},{status:Number(error?.status)||500}); }
 export { COOKIE, STATE_COOKIE };
