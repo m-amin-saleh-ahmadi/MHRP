@@ -215,7 +215,37 @@ export default function Home() {
             <span className="visual-card-caption"><b>03 / DIGITAL TWINS</b><strong>3D cities & critical infrastructure</strong><small>Cesium · 3D Tiles · geospatial systems</small></span>
           </a>
         </div>
-        <p className="image-credit">Visual sources: NASA Earth Observatory / DSCOVR-EPIC, Copernicus and Cesium. Images link to their original publishers.</p>
+        <div className="visual-card-grid visual-card-grid-extra">
+          <a className="visual-card" href="https://www.copernicus.eu/en/media/image-day-gallery/catastrophic-earthquake-turkiye-activities-copernicus-emergency-management" target="_blank" rel="noreferrer">
+            <img src="https://www.copernicus.eu/system/files/styles/image_of_the_day/private/2023-02/image_day/20230210_EMSR648_AoI04.png?itok=P-1Vhdr-" alt="Copernicus Emergency Management Service earthquake damage assessment map in Türkiye" loading="lazy"/>
+            <span className="visual-card-caption"><b>04 / SEISMIC RISK</b><strong>Earthquake impact & damage mapping</strong><small>Copernicus EMS · Rapid Mapping</small></span>
+          </a>
+          <a className="visual-card" href="https://science.data.nasa.gov/disasters/news-events-stories/tools-you-can-use-mapping-flood-impacts" target="_blank" rel="noreferrer">
+            <img src="https://d2pn8kiwq2w21t.cloudfront.net/original_images/Opera-Hero-Overview-Infographic-v6.jpg" alt="NASA OPERA remote sensing products for surface disturbance, vertical land motion and hazards" loading="lazy"/>
+            <span className="visual-card-caption"><b>05 / INSAR & SAR</b><strong>Surface change & ground deformation</strong><small>NASA JPL · OPERA · Sentinel-1</small></span>
+          </a>
+          <a className="visual-card" href="https://research.ibm.com/blog/prithvi2-geospatial" target="_blank" rel="noreferrer">
+            <img src="https://research.ibm.com/_next/image?q=75&url=https%3A%2F%2Fresearch-website-prod-cms-uploads.s3.us.cloud-object-storage.appdomain.cloud%2FValencia_Short_Smaller_2_3666552c1b.gif&w=640" alt="Geospatial flood modelling and satellite data visualization for Valencia" loading="lazy"/>
+            <span className="visual-card-caption"><b>06 / GEOAI & MODELLING</b><strong>AI-enabled flood intelligence</strong><small>Geospatial foundation models · Earth observation</small></span>
+          </a>
+        </div>
+        <p className="image-credit">Visual sources: NASA Earth Observatory / DSCOVR-EPIC, Copernicus EMS, NASA JPL / OPERA, IBM Research and Cesium. Images link to original publishers; imagery is illustrative and must not be interpreted as a live warning layer.</p>
+      </section>
+
+      <section className="science-framework wrap">
+        <div className="eyebrow">SCIENTIFIC FRAMEWORK · END-TO-END RISK INTELLIGENCE</div>
+        <h2>From hazard processes to risk-informed decisions</h2>
+        <p className="science-intro">MHRP organizes multi-hazard risk analysis as a traceable scientific workflow. Hazard intensity alone is not risk: exposure, vulnerability, coping capacity, cascading dependencies and uncertainty shape consequences.</p>
+        <div className="science-process">
+          <article><span>01</span><b>Earth-system observations</b><small>Satellite EO · radar · gauges · seismic networks · weather stations · citizen observations</small></article>
+          <article><span>02</span><b>Hazard characterization</b><small>Frequency · magnitude · duration · footprint · intensity measures · climate scenarios</small></article>
+          <article><span>03</span><b>Exposure & vulnerability</b><small>Population · buildings · lifelines · land use · social vulnerability · fragility functions</small></article>
+          <article><span>04</span><b>Multi-risk & cascading analysis</b><small>Compound events · conditional dependence · networks · domino effects · systemic failure</small></article>
+          <article><span>05</span><b>Uncertainty & validation</b><small>Bayesian inference · ensembles · sensitivity · hindcasts · independent validation</small></article>
+          <article><span>06</span><b>Decision support & learning</b><small>Early warning · land-use planning · resilient investment · recovery · monitoring</small></article>
+        </div>
+        <div className="science-footnote">Conceptual structure informed by UNDRR disaster-risk terminology, Copernicus Emergency Management Service workflows and NASA Earth-observation applications. MHRP is an independent knowledge platform, not an operational warning authority.</div>
+        <div className="science-links"><a href="https://www.undrr.org/terminology" target="_blank" rel="noreferrer">UNDRR terminology ↗</a><a href="https://mapping.emergency.copernicus.eu/about/" target="_blank" rel="noreferrer">Copernicus EMS methodology ↗</a><a href="https://disasters.nasa.gov/" target="_blank" rel="noreferrer">NASA Disasters Portal ↗</a></div>
       </section>
 
       <section id="domains" className="section wrap">
