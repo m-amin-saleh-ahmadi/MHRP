@@ -41,3 +41,15 @@
 .si-page.fa .si-kicker,.si-page.fa .si-top{letter-spacing:0}
 @media(max-width:760px){.si-grid,.si-stage-grid,.si-channel-grid{grid-template-columns:repeat(2,1fr)}.si-next{align-items:flex-start;flex-direction:column}.si-footer small{margin-inline-start:0}}
 @media(max-width:520px){.si-top{padding:0 16px}.si-hero{padding:24px 20px 42px}.si-back{margin-bottom:35px}.si-wrap{width:calc(100% - 32px);padding:45px 0}.si-grid,.si-stage-grid,.si-channel-grid{grid-template-columns:1fr}.si-card,.si-stage{min-height:0}.si-next{padding:22px}.si-hero h1{letter-spacing:-1.3px}}
+
+
+.si-post-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px;margin:-2px 0 66px}
+.si-post{background:#fff;border:1px solid #dce5e7;border-radius:10px;padding:22px}
+.si-post-meta{display:flex;justify-content:space-between;align-items:center;color:#0c8b82;font-size:10px;letter-spacing:.5px}
+.si-post-meta span{color:#819391}
+.si-post h3{font:800 19px/1.35 Manrope,sans-serif;margin:16px 0 10px}
+.si-post>p{font-size:12px;line-height:1.9;color:#65777b}
+.si-post .si-tags{margin:14px 0 18px}
+.si-post>a{font-size:11px;font-weight:800;color:#0c8b82}
+.si-post>small{display:block;border-top:1px solid #edf1f0;padding-top:12px;margin-top:12px;color:#8a9896;font-size:10px;line-height:1.7}
+@media(max-width:520px){.si-post-grid{grid-template-columns:1fr}}
