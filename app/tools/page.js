@@ -1,5 +1,5 @@
 'use client';
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 const cards = [
   {id:"risk",en:"Normalized multi-hazard risk index",fa:"شاخص نرمال‌شده ریسک چندمخاطره‌ای",formula:"R = Σ wᵢ × Hᵢ × E × V",descEn:"Weighted screening index. Normalize each hazard score and weights; weights must sum to 1.",descFa:"شاخص غربالگری وزنی؛ امتیاز مخاطرات و وزن‌ها را نرمال کنید و مجموع وزن‌ها باید برابر یک باشد."},
@@ -10,6 +10,8 @@ const cards = [
 export default function ToolsPage(){
  const [fa,setFa]=useState(false),[values,setValues]=useState({h1:"0.7",h2:"0.4",h3:"0.2",w1:"0.5",w2:"0.3",w3:"0.2",exposure:"0.65",vulnerability:"0.6",population:"100000",fraction:"0.35",baseline:"120",residual:"72"}),[results,setResults]=useState({});
  const t=(en,faText)=>fa?faText:en;
+ useEffect(()=>{document.documentElement.lang=fa?"fa":"en";document.documentElement.dir=fa?"rtl":"ltr";},[fa]);
+ useEffect(()=>{const link=document.createElement("link");link.rel="stylesheet";link.href="https://m-amin-saleh-ahmadi.github.io/assets/css/masa-uncertainty-module.css";document.head.appendChild(link);const script=document.createElement("script");script.src="https://m-amin-saleh-ahmadi.github.io/assets/js/masa-uncertainty.js";script.defer=true;document.body.appendChild(script);return()=>{link.remove();script.remove();};},[]);
  const set=(k,v)=>setValues(p=>({...p,[k]:v}));
  const field=(id,label,step="0.01")=><label className="mh-field" key={id}><span>{label}</span><input type="number" step={step} value={values[id]} onChange={e=>set(id,e.target.value)}/></label>;
  const run=(id)=>{const n=k=>Number(values[k]);let result="";
@@ -33,6 +35,7 @@ export default function ToolsPage(){
    <article className="mh-card"><h2>{t(cards[1].en,cards[1].fa)}</h2><div className="mh-formula">{cards[1].formula}</div><p>{t(cards[1].descEn,cards[1].descFa)}</p><div className="mh-fields">{field("population",t("Total population","جمعیت کل"),"1")}{field("fraction",t("Exposed fraction (0–1)","سهم در معرض (۰ تا ۱)"))}</div><button className="mh-run" onClick={()=>run("people")}>{t("Estimate population","برآورد جمعیت")}</button><div className="mh-result">{results.people??t("Result appears here","نتیجه اینجا نمایش داده می‌شود")}</div></article>
    <article className="mh-card"><h2>{t(cards[2].en,cards[2].fa)}</h2><div className="mh-formula">{cards[2].formula}</div><p>{t(cards[2].descEn,cards[2].descFa)}</p><div className="mh-fields">{field("baseline",t("Baseline risk R₀","ریسک پایه R₀"))}{field("residual",t("Residual risk R₁","ریسک باقیمانده R₁"))}</div><button className="mh-run" onClick={()=>run("reduction")}>{t("Calculate reduction","محاسبه کاهش ریسک")}</button><div className="mh-result">{results.reduction??t("Result appears here","نتیجه اینجا نمایش داده می‌شود")}</div></article>
   </section>
+  <div id="masa-uncertainty-mount"></div>
   <div className="mh-note"><b>{t("Scientific limitations / محدودیت علمی","محدودیت علمی")}</b><br/>{t("These indices are screening indicators, not calibrated physical risk models. Hazard scores, weights, exposure and vulnerability must be justified, spatially and temporally aligned, and validated with historical evidence and expert review. Avoid summing dependent or cascading hazard losses without a joint-event model.","این شاخص‌ها ابزار غربالگری هستند، نه مدل فیزیکی کالیبره‌شده ریسک. امتیاز مخاطره، وزن‌ها، مواجهه و آسیب‌پذیری باید مستند، از نظر مکانی و زمانی هم‌تراز و با شواهد تاریخی و ارزیابی خبرگان اعتبارسنجی شوند. زیان مخاطرات وابسته یا آبشاری را بدون مدل رخداد مشترک با هم جمع نکنید.")}</div>
   <div className="mh-links"><a href="https://www.undrr.org/implementing-sendai-framework/monitoring-sendai-framework">UNDRR Sendai Monitoring</a><a href="https://www.gfdrr.org/en/disaster-risk-assessment-and-monitoring">GFDRR Risk Assessment</a><a href="https://climada-python.readthedocs.io/">CLIMADA Documentation</a></div>
  </main>;
