@@ -1,3 +1,4 @@
+// Daily public-source adapters: GDACS, WMO SWIC/IRIMO, USGS, NASA EONET and arXiv.
 import { writeFile, mkdir, readFile } from "node:fs/promises";
 
 const now = new Date().toISOString();
