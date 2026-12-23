@@ -1,60 +1,204 @@
 {
-  "generatedAt": "2026-12-23T21:02:21.934Z",
-  "itemCount": 86,
+  "generatedAt": "2026-12-23T22:11:58.222Z",
+  "itemCount": 110,
   "items": [
     {
-      "title": "Green forest fire notification in Australia",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034682",
+      "title": "M 4.5 - 96 km S of Adak, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zjdtlb",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-23T20:58:29.083Z",
+      "summary": "96 km S of Adak, Alaska · Magnitude 4.5 · Status: reviewed"
+    },
+    {
+      "title": "M 5.1 - 124 km S of Kokopo, Papua New Guinea",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u85u",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-23T20:12:15.246Z",
+      "summary": "124 km S of Kokopo, Papua New Guinea · Magnitude 5.1 · Status: reviewed"
+    },
+    {
       "source": "GDACS",
       "category": "Disaster alert",
+      "title": "Green forest fire notification in Central African Republic",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034731",
+      "publishedAt": "Wed, 23 Dec 2026 20:01:48 GMT",
+      "summary": "On 18/12/2026, a forest fire started in Central African Republic, until 23/12/2026."
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in Central African Republic, Chad",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034730",
+      "publishedAt": "Wed, 23 Dec 2026 20:01:44 GMT",
+      "summary": "On 18/12/2026, a forest fire started in Central African Republic, Chad, until 23/12/2026."
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in Ghana",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034729",
+      "publishedAt": "Wed, 23 Dec 2026 20:01:28 GMT",
+      "summary": "On 18/12/2026, a forest fire started in Ghana, until 23/12/2026."
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in Australia",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034682",
       "publishedAt": "Wed, 23 Dec 2026 20:01:05 GMT",
       "summary": "On 19/12/2026, a forest fire started in Australia, until 21/12/2026."
     },
     {
-      "title": "Green forest fire notification in Central African Republic",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034726",
+      "title": "M 5.3 - South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83r",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-23T16:21:55.041Z",
+      "summary": "South Sandwich Islands region · Magnitude 5.3 · Status: reviewed"
+    },
+    {
       "source": "GDACS",
       "category": "Disaster alert",
+      "title": "Green forest fire notification in Central African Republic",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034726",
       "publishedAt": "Wed, 23 Dec 2026 16:00:57 GMT",
       "summary": "On 20/12/2026, a forest fire started in Central African Republic, until 23/12/2026."
     },
     {
-      "title": "Green forest fire notification in Central African Republic",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034725",
       "source": "GDACS",
       "category": "Disaster alert",
+      "title": "Green forest fire notification in Central African Republic",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034725",
       "publishedAt": "Wed, 23 Dec 2026 16:00:47 GMT",
       "summary": "On 20/12/2026, a forest fire started in Central African Republic, until 23/12/2026."
     },
     {
-      "title": "Green forest fire notification in South Sudan, Central African Republic",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034724",
       "source": "GDACS",
       "category": "Disaster alert",
+      "title": "Green forest fire notification in South Sudan, Central African Republic",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034724",
       "publishedAt": "Wed, 23 Dec 2026 16:00:38 GMT",
       "summary": "On 20/12/2026, a forest fire started in South Sudan, Central African Republic, until 23/12/2026."
     },
     {
-      "title": "Green forest fire notification in Central African Republic, Chad",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034717",
+      "title": "M 4.9 - 71 km SSE of Copiapó, Chile",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83i",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-23T15:57:04.809Z",
+      "summary": "71 km SSE of Copiapó, Chile · Magnitude 4.9 · Status: reviewed"
+    },
+    {
+      "title": "M 5.0 - Southwest Indian Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u837",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-23T14:38:22.906Z",
+      "summary": "Southwest Indian Ridge · Magnitude 5 · Status: reviewed"
+    },
+    {
+      "title": "M 4.5 - south of the Fiji Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u82x",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-23T13:13:45.094Z",
+      "summary": "south of the Fiji Islands · Magnitude 4.5 · Status: reviewed"
+    },
+    {
+      "title": "M 5.0 - north of Svalbard",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u82u",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-23T13:06:54.991Z",
+      "summary": "north of Svalbard · Magnitude 5 · Status: reviewed"
+    },
+    {
+      "title": "M 4.5 - 33 km NE of Okhotsk, Russia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u82k",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-23T12:02:52.275Z",
+      "summary": "33 km NE of Okhotsk, Russia · Magnitude 4.5 · Status: reviewed"
+    },
+    {
       "source": "GDACS",
       "category": "Disaster alert",
+      "title": "Green forest fire notification in South Sudan",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034722",
+      "publishedAt": "Wed, 23 Dec 2026 12:01:41 GMT",
+      "summary": "On 18/12/2026, a forest fire started in South Sudan, until 23/12/2026."
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in Central African Republic, Chad",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034717",
       "publishedAt": "Wed, 23 Dec 2026 12:01:26 GMT",
       "summary": "On 19/12/2026, a forest fire started in Central African Republic, Chad, until 23/12/2026."
     },
     {
-      "title": "Green forest fire notification in Argentina",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034721",
+      "title": "M 4.6 - 99 km E of La Tirana, Chile",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u820",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-23T09:11:12.351Z",
+      "summary": "99 km E of La Tirana, Chile · Magnitude 4.6 · Status: reviewed"
+    },
+    {
+      "title": "M 4.9 - south of the Fiji Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u81e",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-23T07:10:52.179Z",
+      "summary": "south of the Fiji Islands · Magnitude 4.9 · Status: reviewed"
+    },
+    {
+      "title": "Tropical Cyclone 08P",
+      "url": "https://www.metoc.navy.mil/jtwc/products/sh0827.tcw",
+      "source": "NASA EONET",
+      "category": "Natural event",
+      "publishedAt": "2026-12-23T06:00:00Z",
+      "summary": "Severe Storms"
+    },
+    {
+      "title": "M 4.7 - 7 km SE of El Cacao, Panama",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u804",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-23T00:45:13.918Z",
+      "summary": "7 km SE of El Cacao, Panama · Magnitude 4.7 · Status: reviewed"
+    },
+    {
+      "title": "M 4.7 - 62 km NW of Abra Pampa, Argentina",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7zv",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-23T00:05:05.160Z",
+      "summary": "62 km NW of Abra Pampa, Argentina · Magnitude 4.7 · Status: reviewed"
+    },
+    {
       "source": "GDACS",
       "category": "Disaster alert",
+      "title": "Green forest fire notification in Argentina",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034721",
       "publishedAt": "Wed, 23 Dec 2026 00:00:28 GMT",
       "summary": "On 22/12/2026, a forest fire started in Argentina, until 23/12/2026."
     },
     {
-      "title": "Green forest fire notification in Central African Republic",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034703",
       "source": "GDACS",
       "category": "Disaster alert",
+      "title": "Green forest fire notification in Cameroon",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034718",
+      "publishedAt": "Tue, 22 Dec 2026 20:01:04 GMT",
+      "summary": "On 19/12/2026, a forest fire started in Cameroon, until 23/12/2026."
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in Central African Republic",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034703",
       "publishedAt": "Tue, 22 Dec 2026 16:00:15 GMT",
       "summary": "On 20/12/2026, a forest fire started in Central African Republic, until 23/12/2026."
     },
@@ -64,21 +208,21 @@
       "source": "arXiv",
       "category": "Research preprint",
       "publishedAt": "2026-12-22T12:33:41Z",
-      "summary": "Nonergodic ground-motion models (GMMs) resolve the repeatable source, path and site effects that ergodic models average away, and underpin regional seismic hazard assessment. Graph neural networks (GNNs) have been used to build nonergodic GMMs from CyberShake simulations, but the contribution of the graph itself to recording-based prediction remains unclear. We propose HGNN-GMM, a heterogeneous graph neural network for ground-motion prediction. Earthquake sources and stations form two node types with separate encoders; source-site edges carry path attributes, and inter-station edges pass spatial information. The model predicts peak ground acceleration (PGA), peak ground velocity (PGV) and spectral acceleration (SA) at 31 periods from 0.01 to 10s. We use 54,619 records from 2,171 earthquakes at 83 KiK-net surface stations in and around the Kanto basin, Japan. HGNN-GMM is compared with an artificial neural network (ANN) and the empirical GMM of Zhao et al. (2016) through median-prediction accuracy, residual decomposition, standard-deviation analysis and case studies. HGNN-GMM achieves higher coefficients of determination (R2), lower root-mean-square errors (RMSE) and smaller residual standard deviations than both models. Case studies show that it reproduces station-scale spatial patterns. At stations with training recordings, the period-dependent inter-station response differences captured by the model correspond to regional deep sedimentary structure. A comparison with a homogeneous graph, with stations as the only node type and source and path information as input features, shows that the heterogeneous architecture better characterizes variations in station response across earthquakes. This framework provides a regionally high-resolution GMM, which can be further incorporated into regional seismic hazard and risk analysis."
+      "summary": "Nonergodic ground-motion models (GMMs) resolve the repeatable source, path and site effects that ergodic models average away, and underpin regional seismic hazard assessment. Graph neural networks (GNNs) have been used to build nonergodic GMMs from CyberShake simulations, but the contribution of the graph itself to recording-based prediction remains unclear. We propose HGNN-GMM, a heterogeneous graph neural network for ground-motion prediction. Earthquake sources and stations form two node types with separate encoders; source-site edges carry path attributes, and inter-station edges pass spatial information. The model predicts peak ground acceleration (PGA), peak ground velocity (PGV) and spectral acceleration (SA) at 31 periods from 0.01 to 10s. We use 54,619 records from 2,171 earthquakes at 83 KiK-net surface stations in and around the Kanto basin, Japan. HGNN-GMM is compared with an artificial neural network (ANN) and the empirical GMM of Zhao et al. (2016) through median-prediction accuracy, residual decomposition, standard-deviation analysis and case studies. HGNN-GMM achieves higher coefficients of determination (R2), lower root-mean-square errors (RMSE) and smaller residual standard deviations than both models. Case studies show that it reproduces station-scale spatial patterns. At stations with training recordings, the period-dependent inter-station response difference"
     },
     {
-      "title": "Green forest fire notification in Central African Republic",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034688",
       "source": "GDACS",
       "category": "Disaster alert",
+      "title": "Green forest fire notification in Central African Republic",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034688",
       "publishedAt": "Tue, 22 Dec 2026 12:00:29 GMT",
       "summary": "On 19/12/2026, a forest fire started in Central African Republic, until 22/12/2026."
     },
     {
-      "title": "Green forest fire notification in South Sudan",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034687",
       "source": "GDACS",
       "category": "Disaster alert",
+      "title": "Green forest fire notification in South Sudan",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034687",
       "publishedAt": "Tue, 22 Dec 2026 12:00:15 GMT",
       "summary": "On 20/12/2026, a forest fire started in South Sudan, until 23/12/2026."
     },
@@ -88,7 +232,7 @@
       "source": "arXiv",
       "category": "Research preprint",
       "publishedAt": "2026-12-22T11:37:25Z",
-      "summary": "Geographic context can be a useful prior in remote sensing, but it becomes problematic when it overrides fixed visual evidence. We study this transition from geographic prior to geographic bias in remote-sensing vision-language models (VLMs) using pixel-identical geographic counterfactuals, where only the stated location is changed while the visual input remains unchanged. This isolates geographic influence from genuine differences in landscape, infrastructure, or physical damage. Across socioeconomic assessment and disaster-damage estimation, we find that geographic cues can substantially shift predictions even when the underlying imagery is identical, with external RWI and damage annotations revealing when such shifts are unsupported. We then use activation patching to identify transformer representations that causally mediate these effects and construct bias-weighted steering directions for inference-time intervention. Steering consistently reduces geographic counterfactual gaps on unseen images while preserving task-relevant utility. To the best of our knowledge, this is the first framework to jointly audit, causally localize, and selectively steer geographic bias in remote-sensing VLMs under controlled pixel-identical counterfactuals. Our results show that geographic priors can become causal shortcuts, but that these effects can be systematically identified and mitigated without retraining."
+      "summary": "Geographic context can be a useful prior in remote sensing, but it becomes problematic when it overrides fixed visual evidence. We study this transition from geographic prior to geographic bias in remote-sensing vision-language models (VLMs) using pixel-identical geographic counterfactuals, where only the stated location is changed while the visual input remains unchanged. This isolates geographic influence from genuine differences in landscape, infrastructure, or physical damage. Across socioeconomic assessment and disaster-damage estimation, we find that geographic cues can substantially shift predictions even when the underlying imagery is identical, with external RWI and damage annotations revealing when such shifts are unsupported. We then use activation patching to identify transformer representations that causally mediate these effects and construct bias-weighted steering directions for inference-time intervention. Steering consistently reduces geographic counterfactual gaps on unseen images while preserving task-relevant utility. To the best of our knowledge, this is the first framework to jointly audit, causally localize, and selectively steer geographic bias in remote-sensing VLMs under controlled pixel-identical counterfactuals. Our results show that geographic priors can become causal shortcuts, but that these effects can be systematically identified and mitigated w"
     },
     {
       "title": "Rapid prediction of seismic wavefields in 3D geological and topographical settings using a Tensorized Fourier Neural Operator",
@@ -96,7 +240,7 @@
       "source": "arXiv",
       "category": "Research preprint",
       "publishedAt": "2026-12-22T11:27:10Z",
-      "summary": "Physics-based 3D simulations of seismic wave propagation provide realistic ground-motion predictions, but their computational cost limits their use when many earthquake scenarios must be explored. To address this, we develop a region-specific surrogate modelling framework based on neural operators to predict three-component displacement wavefields at the ground surface for prescribed 3D geological and topographical configurations, under varying earthquake scenarios of moment magnitude 4.6. The surrogate is based on the Tensorized Fourier Neural Operator (TFNO) and is trained on physics-based simulations that account for the source, path and local site conditions. To train and verify it, we introduce four benchmark datasets of 3D visco-elastic wave propagation, computed with the spectral-element code SPEED up to a maximum frequency of 3 Hz, which represent idealized yet representative domains of increasing geomorphological complexity: a layered medium, an alluvial basin, a mountain ridge, and a combined basin-ridge setting. The surrogate captures the main features of the spatio-temporal evolution of ground motion up to the frequency limit of the model, with mean time-frequency envelope and phase goodness-of-fit scores between about 9.1 and 9.7 (on a 0-10 scale) across all four configurations. Its low-rank tensorized formulation reduces the number of trainable parameters by almost one order of magnitude compared with a standard Fourier neural operator of comparable accuracy. We further show that the surrogate can be trained with as few as 50 simulations per configuration, with goodness-of-fit scores that, although lower, remain within the range classified as excellent (above 8). With computational costs three to four orders of magnitude lower than those of physics-based simulations, the proposed approach is a promising tool for rapid, region-specific ground-motion prediction."
+      "summary": "Physics-based 3D simulations of seismic wave propagation provide realistic ground-motion predictions, but their computational cost limits their use when many earthquake scenarios must be explored. To address this, we develop a region-specific surrogate modelling framework based on neural operators to predict three-component displacement wavefields at the ground surface for prescribed 3D geological and topographical configurations, under varying earthquake scenarios of moment magnitude 4.6. The surrogate is based on the Tensorized Fourier Neural Operator (TFNO) and is trained on physics-based simulations that account for the source, path and local site conditions. To train and verify it, we introduce four benchmark datasets of 3D visco-elastic wave propagation, computed with the spectral-element code SPEED up to a maximum frequency of 3 Hz, which represent idealized yet representative domains of increasing geomorphological complexity: a layered medium, an alluvial basin, a mountain ridge, and a combined basin-ridge setting. The surrogate captures the main features of the spatio-temporal evolution of ground motion up to the frequency limit of the model, with mean time-frequency envelope and phase goodness-of-fit scores between about 9.1 and 9.7 (on a 0-10 scale) across all four configurations. Its low-rank tensorized formulation reduces the number of trainable parameters by almos"
     },
     {
       "title": "mcDINO: Revisiting the Need for Domain-Specific Pretraining in Scientific Imaging",
@@ -104,13 +248,13 @@
       "source": "arXiv",
       "category": "Research preprint",
       "publishedAt": "2026-12-22T10:25:12Z",
-      "summary": "Scientific imaging increasingly relies on foundation models pretrained on domain-specific data. Yet such datasets are costly to assemble, and since channels vary in number and meaning even within a field, the resulting models do not always transfer across datasets. We revisit the question of whether domain-specific pretraining is necessary at all by adapting a single foundation model pretrained on natural images, which are far more abundant. Such models expect three color channels, and we find that the fusion depth, i.e. where in the backbone the channels of a scientific image are combined, decides whether the adaptation works. In controlled experiments, early fusion breaks down as channels are added, and late fusion as tasks require reasoning across channels. We therefore propose multichannel DINO (mcDINO), which adapts DINOv3 through mid fusion: the first blocks process each channel separately, the remaining blocks process them jointly. Channel representations are most aligned near the best fusion depth, which gives a label-free starting point for choosing it on new datasets. Without any domain-specific pretraining, mcDINO is best or within one point of the best specialized model on 14 of 16 multichannel benchmarks across microscopy, remote sensing and radiology. In radiology, it also outperforms the best entries with published methods on the hidden test sets of the PI-CAI and MAMA-MIA challenges. The exception is H&E histopathology, where millions of slides share one standardized stain and pathology foundation models stay ahead. These findings suggest that domain-specific pretraining pays off where very large pretraining corpora share the channels of the downstream task. Elsewhere, adapting a natural-image model is the far cheaper alternative. Code is available at https://github.com/virdx/mcdino."
+      "summary": "Scientific imaging increasingly relies on foundation models pretrained on domain-specific data. Yet such datasets are costly to assemble, and since channels vary in number and meaning even within a field, the resulting models do not always transfer across datasets. We revisit the question of whether domain-specific pretraining is necessary at all by adapting a single foundation model pretrained on natural images, which are far more abundant. Such models expect three color channels, and we find that the fusion depth, i.e. where in the backbone the channels of a scientific image are combined, decides whether the adaptation works. In controlled experiments, early fusion breaks down as channels are added, and late fusion as tasks require reasoning across channels. We therefore propose multichannel DINO (mcDINO), which adapts DINOv3 through mid fusion: the first blocks process each channel separately, the remaining blocks process them jointly. Channel representations are most aligned near the best fusion depth, which gives a label-free starting point for choosing it on new datasets. Without any domain-specific pretraining, mcDINO is best or within one point of the best specialized model on 14 of 16 multichannel benchmarks across microscopy, remote sensing and radiology. In radiology, it also outperforms the best entries with published methods on the hidden test sets of the PI-CAI an"
     },
     {
-      "title": "Green flood alert in Democratic Republic of Congo",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104329",
       "source": "GDACS",
       "category": "Disaster alert",
+      "title": "Green flood alert in Democratic Republic of Congo",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104329",
       "publishedAt": "Tue, 22 Dec 2026 10:04:30 GMT",
       "summary": "On 20/12/2026, a flood started in Democratic Republic of Congo, lasting until 22/12/2026 (last update). The flood caused 21 deaths and 0 displaced ."
     },
@@ -120,7 +264,7 @@
       "source": "arXiv",
       "category": "Research preprint",
       "publishedAt": "2026-12-22T08:51:17Z",
-      "summary": "Recent multimodal large language models (MLLMs) have achieved remarkable progress in the general domain, motivating their adaptation to Earth observation (EO). However, real-world EO missions often require comprehensive capabilities across diverse tasks. Retraining a unified EO MLLM is computationally expensive and difficult to scale, while maintaining multiple specialized models increases storage, memory, maintenance, and deployment costs. In this context, model merging offers a promising alternative by integrating multiple specialized models into a single model without retraining from scratch. Despite rapid progress in natural language processing and computer vision, the effectiveness of model merging for EO MLLMs remains largely unexplored. In this work, we present the first systematic study of model merging for EO MLLMs in the parameter-efficient setting. We construct a new benchmark consisting of 12 EO image-language understanding datasets organized into two groups: a Resolution Set (EO-Res) covering six spatial resolutions from 30 m to 0.01 m, and a Modality Set (EO-Mod) covering six data modalities, including optical imagery, synthetic aperture radar (SAR) imagery, infrared imagery, OpenStreetMap maps, normalized digital surface model (nDSM), and street-view imagery. For each base MLLM, we independently fine-tune 12 LoRA adapters and conduct a systematic evaluation of representative merging techniques across three spaces: Full, KnOTS, and Core. Across different backbones, our findings indicate that while EO model merging is achievable, it proves substantially more challenging than its general-domain counterpart. Overall, this work provides the first benchmark and empirical study of model merging for EO MLLMs, offering practical insights into when and how unified EO model deployment through merging can succeed."
+      "summary": "Recent multimodal large language models (MLLMs) have achieved remarkable progress in the general domain, motivating their adaptation to Earth observation (EO). However, real-world EO missions often require comprehensive capabilities across diverse tasks. Retraining a unified EO MLLM is computationally expensive and difficult to scale, while maintaining multiple specialized models increases storage, memory, maintenance, and deployment costs. In this context, model merging offers a promising alternative by integrating multiple specialized models into a single model without retraining from scratch. Despite rapid progress in natural language processing and computer vision, the effectiveness of model merging for EO MLLMs remains largely unexplored. In this work, we present the first systematic study of model merging for EO MLLMs in the parameter-efficient setting. We construct a new benchmark consisting of 12 EO image-language understanding datasets organized into two groups: a Resolution Set (EO-Res) covering six spatial resolutions from 30 m to 0.01 m, and a Modality Set (EO-Mod) covering six data modalities, including optical imagery, synthetic aperture radar (SAR) imagery, infrared imagery, OpenStreetMap maps, normalized digital surface model (nDSM), and street-view imagery. For each base MLLM, we independently fine-tune 12 LoRA adapters and conduct a systematic evaluation of re"
     },
     {
       "title": "Refining vulnerability assessment in flood catastrophe models with deep distributional regression",
@@ -136,13 +280,13 @@
       "source": "arXiv",
       "category": "Research preprint",
       "publishedAt": "2026-12-22T08:32:06Z",
-      "summary": "Multi-domain autonomous systems, in which heterogeneous agents, such as unmanned aerial vehicles, ground vehicles, and ships operate together, are becoming central in many critical domains, including disaster response, environmental monitoring, and logistics. Scenario-based testing in simulation environments provides a safe and efficient means of validating these systems across diverse operational situations. However, existing scenario-based testing frameworks predominantly target individual domains and lack support for specifying and executing multi-domain scenarios involving heterogeneous autonomous systems. We bridge this gap by introducing CommanDSL, a declarative multi-domain scenario specification language and Command, a framework for automatically translating CommanDSL scenario descriptions into high-fidelity simulations. CommanDSL enables the specification of cooperative scenarios in three-dimensional environments by providing typed agents, domain-specific actions, and heading-relative spatial relations to express mission objectives and constraints. Command concretizes CommanDSL scenarios by generating motion plans, executing them through trajectory tracking in physically accurate simulations, and validating the resulting executions using runtime monitoring. We illustrate CommanDSL and Command by generating seven multi-domain scenarios across five environments. Our experiments demonstrate Command's ability to efficiently instantiate and execute valid multi-domain scenarios across different environments and planner configurations, enabling systematic evaluation of heterogeneous multi-agent autonomous systems without modifying the underlying scenario specifications."
+      "summary": "Multi-domain autonomous systems, in which heterogeneous agents, such as unmanned aerial vehicles, ground vehicles, and ships operate together, are becoming central in many critical domains, including disaster response, environmental monitoring, and logistics. Scenario-based testing in simulation environments provides a safe and efficient means of validating these systems across diverse operational situations. However, existing scenario-based testing frameworks predominantly target individual domains and lack support for specifying and executing multi-domain scenarios involving heterogeneous autonomous systems. We bridge this gap by introducing CommanDSL, a declarative multi-domain scenario specification language and Command, a framework for automatically translating CommanDSL scenario descriptions into high-fidelity simulations. CommanDSL enables the specification of cooperative scenarios in three-dimensional environments by providing typed agents, domain-specific actions, and heading-relative spatial relations to express mission objectives and constraints. Command concretizes CommanDSL scenarios by generating motion plans, executing them through trajectory tracking in physically accurate simulations, and validating the resulting executions using runtime monitoring. We illustrate CommanDSL and Command by generating seven multi-domain scenarios across five environments. Our expe"
     },
     {
-      "title": "Green notification for tropical cyclone ZITA-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0 (0 in Tropical Storm).",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001357",
       "source": "GDACS",
       "category": "Disaster alert",
+      "title": "Green notification for tropical cyclone ZITA-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0 (0 in Tropical Storm).",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001357",
       "publishedAt": "Tue, 22 Dec 2026 08:20:34 GMT",
       "summary": "From 22/12/2026 to 23/12/2026, a Hurricane/Typhoon > 74 mph (maximum wind speed of 120 km/h) ZITA-26 was active in SEPacific. The cyclone affects these countries: French Polynesia (vulnerability High). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 0 (0 in tropical storm)."
     },
@@ -152,7 +296,7 @@
       "source": "arXiv",
       "category": "Research preprint",
       "publishedAt": "2026-12-22T06:25:07Z",
-      "summary": "Remote sensing change detection is essential for monitoring dynamic changes in the Earth's surface. Advances in vision foundation models have enabled training-free open-vocabulary change detection (OVCD) using bi-temporal imagery and text prompts. However, existing methods often require dataset-specific parameter adjustment and apply fixed verification strategies across heterogeneous scenes. Variations in viewing geometry, object density, and land-cover morphology challenge the reliability of instance representations and can introduce spatial discrepancies between semantic and visual evidence. To address these challenges, we propose TRACE (Tri-track Regime-Adaptive Cross-temporal Evidence), a zero-tuning OVCD framework built on a single frozen Segment Anything Model 3 (SAM 3) backbone. A vocabulary-free Automatic Prior Selector (APS) characterizes the visual and geometric properties of model responses from unlabeled image pairs to jointly select a confidence threshold and a verification track for each query. TRACE adaptively verifies changes over footprint residuals for isolated objects, object regions for crowded or oblique structures, and land-cover patches for continuous targets. The latter two tracks share a regional evidence fusion mechanism that separately aggregates semantic gain and visual divergence, allowing spatially displaced cues to support the same change. For joint queries, cross-category semantic transition coupling further links spatially coincident gains and losses without additional image encoding. TRACE achieves state-of-the-art results across all five benchmarks without dataset-specific tuning and records the lowest peak GPU memory usage among the methods profiled."
+      "summary": "Remote sensing change detection is essential for monitoring dynamic changes in the Earth's surface. Advances in vision foundation models have enabled training-free open-vocabulary change detection (OVCD) using bi-temporal imagery and text prompts. However, existing methods often require dataset-specific parameter adjustment and apply fixed verification strategies across heterogeneous scenes. Variations in viewing geometry, object density, and land-cover morphology challenge the reliability of instance representations and can introduce spatial discrepancies between semantic and visual evidence. To address these challenges, we propose TRACE (Tri-track Regime-Adaptive Cross-temporal Evidence), a zero-tuning OVCD framework built on a single frozen Segment Anything Model 3 (SAM 3) backbone. A vocabulary-free Automatic Prior Selector (APS) characterizes the visual and geometric properties of model responses from unlabeled image pairs to jointly select a confidence threshold and a verification track for each query. TRACE adaptively verifies changes over footprint residuals for isolated objects, object regions for crowded or oblique structures, and land-cover patches for continuous targets. The latter two tracks share a regional evidence fusion mechanism that separately aggregates semantic gain and visual divergence, allowing spatially displaced cues to support the same change. For joi"
     },
     {
       "title": "Identifying Semantic Changes Across Arbitrary Resolutions",
@@ -160,7 +304,7 @@
       "source": "arXiv",
       "category": "Research preprint",
       "publishedAt": "2026-12-22T03:49:20Z",
-      "summary": "Remote sensing semantic change detection (SCD) aims to simultaneously identify changed regions and recognize their semantic transitions from bi-temporal images. Existing SCD methods typically assume that the two observations share identical spatial resolutions, which limits their applicability in practical scenarios involving different sensors, platforms, or imaging conditions. Resolution variations may alter object appearances and spatial details across temporal observations, leading to inconsistent semantic representations, distorted change responses, and unreliable semantic transition predictions. This paper introduces the task of identifying semantic changes across arbitrary resolutions, where bi-temporal remote sensing images may exhibit arbitrary resolution variations. To address this problem, a unified framework is proposed by exploiting the complementary characteristics of foundation-model priors and task-specific representations. Specifically, the Semantic Fusion Module (SFM) integrates task-specific representations with resolution-consistent semantic priors to alleviate semantic representation discrepancy. The Change Enhancement Module (CEM) incorporates complementary change information to refine change representations by suppressing resolution-induced distortions while preserving genuine temporal variations. Furthermore, the Semantic-Change Calibration Module (SCCM) establishes bidirectional interactions between semantic and change representations to improve their consistency for reliable semantic change identification. Extensive experiments on three semantic change detection benchmarks under both seen and unseen resolution variations demonstrate that the proposed framework consistently outperforms existing approaches, validating its effectiveness in identifying semantic changes across arbitrary resolutions."
+      "summary": "Remote sensing semantic change detection (SCD) aims to simultaneously identify changed regions and recognize their semantic transitions from bi-temporal images. Existing SCD methods typically assume that the two observations share identical spatial resolutions, which limits their applicability in practical scenarios involving different sensors, platforms, or imaging conditions. Resolution variations may alter object appearances and spatial details across temporal observations, leading to inconsistent semantic representations, distorted change responses, and unreliable semantic transition predictions. This paper introduces the task of identifying semantic changes across arbitrary resolutions, where bi-temporal remote sensing images may exhibit arbitrary resolution variations. To address this problem, a unified framework is proposed by exploiting the complementary characteristics of foundation-model priors and task-specific representations. Specifically, the Semantic Fusion Module (SFM) integrates task-specific representations with resolution-consistent semantic priors to alleviate semantic representation discrepancy. The Change Enhancement Module (CEM) incorporates complementary change information to refine change representations by suppressing resolution-induced distortions while preserving genuine temporal variations. Furthermore, the Semantic-Change Calibration Module (SCCM) "
     },
     {
       "title": "Matching uncertainty representations to decisions in automated seismology",
@@ -176,7 +320,15 @@
       "source": "arXiv",
       "category": "Research preprint",
       "publishedAt": "2026-12-22T00:57:15Z",
-      "summary": "Wildfire ignitions are not spread evenly across the day, yet the forecasts used to prepare for them are issued as a single daily map. This creates a temporal mismatch as response resources are staged hour by hour, while ignition risk is reported as one value per day. Furthermore, ignition forecasts are typically read in isolation from the intensity a fire would reach once it starts. This research addresses these gaps by establishing a forecast-driven sub-daily framework that resolves ignition risk into four 6-hour windows and pairs it with a static ignition intensity surface. The framework integrates two predictive components. The detection component is an XGBoost model that uses day-ahead High-Resolution Rapid Refresh (HRRR) weather forecasts with terrain, fuel, human access and calendar features to rank cells by the likelihood of a first satellite fire detection in each window. The intensity component estimates the fire radiative power a cell would produce if ignited. A bivariate local spatial association analysis then links the two surfaces. The framework was applied to Texas using GOES first detections from 2022 to 2026. The results demonstrate that the sub-daily model catches more fires than a daily model at every flagged budget on the full Texas population, and that its risk surface moves within the day, with over half of the hexagons changing cluster class in at least one window. Mechanism analysis shows that landscape and human access carry the model's skill, while an hour-of-day prior carries its movement, and that the fires it misses most fall overnight and on forecast-lightning days. By separating where fires start from how hard they would burn and when, the framework supports decision-makers in pre-positioning crews, timing patrols and identifying where the forecast should be trusted or supplemented."
+      "summary": "Wildfire ignitions are not spread evenly across the day, yet the forecasts used to prepare for them are issued as a single daily map. This creates a temporal mismatch as response resources are staged hour by hour, while ignition risk is reported as one value per day. Furthermore, ignition forecasts are typically read in isolation from the intensity a fire would reach once it starts. This research addresses these gaps by establishing a forecast-driven sub-daily framework that resolves ignition risk into four 6-hour windows and pairs it with a static ignition intensity surface. The framework integrates two predictive components. The detection component is an XGBoost model that uses day-ahead High-Resolution Rapid Refresh (HRRR) weather forecasts with terrain, fuel, human access and calendar features to rank cells by the likelihood of a first satellite fire detection in each window. The intensity component estimates the fire radiative power a cell would produce if ignited. A bivariate local spatial association analysis then links the two surfaces. The framework was applied to Texas using GOES first detections from 2022 to 2026. The results demonstrate that the sub-daily model catches more fires than a daily model at every flagged budget on the full Texas population, and that its risk surface moves within the day, with over half of the hexagons changing cluster class in at least on"
+    },
+    {
+      "title": "What Connected-Vehicle Data Can and Cannot Verify about Congestion-Onset Warnings",
+      "url": "https://arxiv.org/abs/2612.35999v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-21T23:22:02Z",
+      "summary": "Connected-vehicle trajectories are proposed for congestion early warning, but the onset labels that score warnings come from the same sparse journeys. This paper measured how observation loss changes which onsets are labelled and which warning opportunities can be scored. One persistent-onset rule and one frozen warning protocol were applied to two California loop-detector networks and to 412 virtual detectors built from Wejo connected-vehicle journeys on three El Paso freeways. Journey thinning, aggregation variants, simulated journeys on the loop networks and three pre-registered corrections tested how labels respond to loss. On Wejo, 23.9% of history-eligible warning origins lacked a complete outcome for scoring, against at most 2.6% on the loops. Of 359 constructed Wejo test onsets, 193 had a scorable warning opportunity; under retrospective eligibility the highest pooled recall was 0.122 at 0.086 realised false alarms per observable sensor-day. Re-estimating speeds from thinned journeys removed a further 18-25% of the mask-surviving onsets and added unmatched ones. On Wejo journeys, a journey-count model predicted the survival of reference onsets under masking (mean absolute error 0.065-0.089) but failed under simulated state-dependent loss, and three pre-registered corrections failed their checks. At Wejo-like simulated journey counts, the base label rule kept 0.28-0.34 o"
     },
     {
       "title": "DID for Secure AIS Messages and Data Delivery for Maritime Vessels",
@@ -184,13 +336,13 @@
       "source": "arXiv",
       "category": "Research preprint",
       "publishedAt": "2026-12-21T21:17:30Z",
-      "summary": "GNSS and AIS messages are prone to spoofing, man-in-the-middle, or replay attacks. Protection against rogue vessels flooding AIS messages remains a challenge. Furthermore, vessels currently lack an accountability mechanism for their reported coordinates. Consequently, a vessel with malicious intent or one that has been compromised may potentially provide false positional information, thereby disrupting maritime operations. Solutions such as Galileo OSNMA provide signal authentication but fail to assure the signal origin. To address this issue, the Signal Authentication Service (SAS) is introduced, which assures the origin of the signal is a Galileo satellite. However, for the SAS to work, it requires certain artifacts to be made available in advance before verification can begin. These artifacts are time-bound and their generation beyond a certain timeframe is considered to be insecure. The delivery of these artifacts to vessels operating offshore is a challenge. At the same time, direct dependency on the Galileo GSC server is a privacy risk. Thus, a secure decentralized data delivery system is required. In this work, we propose an AIS-based data delivery system. We use a decentralized identity (DID) to authenticate AIS messages, provide replay protection, and the delivery of SAS artifacts. This work relies on LEO constellations for data delivery and falls back to peer-to-peer data sharing when needed."
+      "summary": "GNSS and AIS messages are prone to spoofing, man-in-the-middle, or replay attacks. Protection against rogue vessels flooding AIS messages remains a challenge. Furthermore, vessels currently lack an accountability mechanism for their reported coordinates. Consequently, a vessel with malicious intent or one that has been compromised may potentially provide false positional information, thereby disrupting maritime operations. Solutions such as Galileo OSNMA provide signal authentication but fail to assure the signal origin. To address this issue, the Signal Authentication Service (SAS) is introduced, which assures the origin of the signal is a Galileo satellite. However, for the SAS to work, it requires certain artifacts to be made available in advance before verification can begin. These artifacts are time-bound and their generation beyond a certain timeframe is considered to be insecure. The delivery of these artifacts to vessels operating offshore is a challenge. At the same time, direct dependency on the Galileo GSC server is a privacy risk. Thus, a secure decentralized data delivery system is required. In this work, we propose an AIS-based data delivery system. We use a decentralized identity (DID) to authenticate AIS messages, provide replay protection, and the delivery of SAS artifacts. This work relies on LEO constellations for data delivery and falls back to peer-to-peer "
     },
     {
-      "title": "Green earthquake (Magnitude 5.5M, Depth:118.503km) in United States 21/12/2026 20:47 UTC, Few people affected in MMI III.",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583745",
       "source": "GDACS",
       "category": "Disaster alert",
+      "title": "Green earthquake (Magnitude 5.5M, Depth:118.503km) in United States 21/12/2026 20:47 UTC, Few people affected in MMI III.",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583745",
       "publishedAt": "Mon, 21 Dec 2026 20:53:31 GMT",
       "summary": "On 12/21/2026 8:47:04 PM, an earthquake occurred in United States potentially affecting Few people affected in MMI III. The earthquake had Magnitude 5.5M, Depth:118.503km."
     },
@@ -200,7 +352,7 @@
       "source": "arXiv",
       "category": "Research preprint",
       "publishedAt": "2026-12-21T20:40:31Z",
-      "summary": "Disaster-related power outages can disrupt electricity supply and charging infrastructure, leaving electric vehicles (EVs) stranded and particularly restrict mobility during emergency response and recovery. Timely rescue of these vehicles helps with protecting their occupants and enabling early evacuation and access to essential services. Immediate assistance is therefore essential to restore the mobility of affected vehicles. Mobile energy storage systems (MESSs) offer an attractive resilience resource due to their flexibility. They can be especially useful in restoring stranded EVs because their mobility enables stored energy to be delivered directly to stranded vehicles. Personal EVs can also play a supplement role in the restoration program although this participation may impose inconvenience on the owners. To account for the balance between different cost terms, in this paper we introduce a unified optimization framework that coordinates both helper types through a weighted objective including latency, traction energy consumption, and inconvenience. The problem is formulated as a MILP to determine assignments, visiting sequences, and recharging decisions under energy and operational constraints. To reduce the computational effort, the problem is then reformulated using feasible routes, and a branch-and-price solution method is developed that combines column generation with branch-and-bound and proximity-based initialization. Simulated case studies are conducted on a bidirectional road network with 131 nodes and 218 links to compare the computational performance of the two proposed approaches and study sensitivity analysis to various parameters of the problem, like trade-offs among cost terms, or the number of units."
+      "summary": "Disaster-related power outages can disrupt electricity supply and charging infrastructure, leaving electric vehicles (EVs) stranded and particularly restrict mobility during emergency response and recovery. Timely rescue of these vehicles helps with protecting their occupants and enabling early evacuation and access to essential services. Immediate assistance is therefore essential to restore the mobility of affected vehicles. Mobile energy storage systems (MESSs) offer an attractive resilience resource due to their flexibility. They can be especially useful in restoring stranded EVs because their mobility enables stored energy to be delivered directly to stranded vehicles. Personal EVs can also play a supplement role in the restoration program although this participation may impose inconvenience on the owners. To account for the balance between different cost terms, in this paper we introduce a unified optimization framework that coordinates both helper types through a weighted objective including latency, traction energy consumption, and inconvenience. The problem is formulated as a MILP to determine assignments, visiting sequences, and recharging decisions under energy and operational constraints. To reduce the computational effort, the problem is then reformulated using feasible routes, and a branch-and-price solution method is developed that combines column generation with"
     },
     {
       "title": "Can a post-disaster survey see local differences? A Hurricane Helene case study combining Bayesian spatially varying latent effects and evacuation modeling",
@@ -208,7 +360,7 @@
       "source": "arXiv",
       "category": "Research preprint",
       "publishedAt": "2026-12-21T19:35:41Z",
-      "summary": "Hurricane Helene caused severe inland flooding across Southern Appalachia in September 2024, raising questions about who evacuated and whether the reasons differed across counties. Surveys conducted after disasters can help answer these questions, but often rely on online panels without random sampling and have few respondents per county. We analyze a survey of 1,300 adults across 48 counties, with a median of 12 respondents per county, using a Bayesian spatial structural equation model. The model relates evacuation to threat perception, trust in warnings and protective action readiness, allowing their effects to vary spatially, and conditions on the variables used to construct the survey weights. A simulation based on the survey itself shows that average effects of the latent factors on evacuation are recovered well, whereas small differences across counties are harder to recover. Conditioning also gives better calibrated credible intervals than weighting the likelihood under the simulated sampling mechanism. In the Helene data, protective action readiness is most strongly associated with evacuation and accounts for much of its association with warning information. Trust in warnings is negatively associated with evacuation after accounting for readiness and threat perception. We find little evidence of spatial variation in these relationships, which reflects what a survey of this design and size can detect rather than an absence of differences across counties."
+      "summary": "Hurricane Helene caused severe inland flooding across Southern Appalachia in September 2024, raising questions about who evacuated and whether the reasons differed across counties. Surveys conducted after disasters can help answer these questions, but often rely on online panels without random sampling and have few respondents per county. We analyze a survey of 1,300 adults across 48 counties, with a median of 12 respondents per county, using a Bayesian spatial structural equation model. The model relates evacuation to threat perception, trust in warnings and protective action readiness, allowing their effects to vary spatially, and conditions on the variables used to construct the survey weights. A simulation based on the survey itself shows that average effects of the latent factors on evacuation are recovered well, whereas small differences across counties are harder to recover. Conditioning also gives better calibrated credible intervals than weighting the likelihood under the simulated sampling mechanism. In the Helene data, protective action readiness is most strongly associated with evacuation and accounts for much of its association with warning information. Trust in warnings is negatively associated with evacuation after accounting for readiness and threat perception. We find little evidence of spatial variation in these relationships, which reflects what a survey of t"
     },
     {
       "title": "Assessing School Vulnerability to Climate Extremes and Atmospheric Pollution: A Multi-hazard Geospatial Framework",
@@ -216,7 +368,7 @@
       "source": "arXiv",
       "category": "Research preprint",
       "publishedAt": "2026-12-21T18:35:44Z",
-      "summary": "Climate-related hazards and atmospheric pollution pose substantial challenges to educational infrastructure, particularly in regions characterised by heterogeneous environmental exposure and limited institutional coping capacity. This study develops a multi-hazard geospatial framework for assessing environmental expo- sure and institutional vulnerability at individual school locations. The framework integrates gridded meteorological observations, multi-sensor satellite data and administrative education records to assess extreme heat, extreme rainfall, flood-related surface-water occurrence and wintertime atmospheric pollution. Hazard-specific infrastructure and essential-service indicators are incorporated to derive institutional vulnerability and intervention priorities where applica- ble. The framework is demonstrated through its application to public schools in Punjab, Pakistan. The findings reveal substantial spatial heterogeneity in environmental exposure and institutional vulnerability, with contrasting geo- graphical patterns across the assessed hazards. The cumulative multi-hazard assessment integrates the four assessment pathways to distinguish absolute intervention burdens from relative concentrations of high-priority institutions. A school flood hazard index and a composite smog index provide complementary perspectives on relative flood-related conditions and persistent atmospheric pollution. External corroboration using official records supports the occurrence of representative environmental hazard episodes. The findings demonstrate that environmental exposure alone is insufficient to characterise institutional vulnerability and that schools experiencing comparable environmental conditions may require different adaptation interventions."
+      "summary": "Climate-related hazards and atmospheric pollution pose substantial challenges to educational infrastructure, particularly in regions characterised by heterogeneous environmental exposure and limited institutional coping capacity. This study develops a multi-hazard geospatial framework for assessing environmental expo- sure and institutional vulnerability at individual school locations. The framework integrates gridded meteorological observations, multi-sensor satellite data and administrative education records to assess extreme heat, extreme rainfall, flood-related surface-water occurrence and wintertime atmospheric pollution. Hazard-specific infrastructure and essential-service indicators are incorporated to derive institutional vulnerability and intervention priorities where applica- ble. The framework is demonstrated through its application to public schools in Punjab, Pakistan. The findings reveal substantial spatial heterogeneity in environmental exposure and institutional vulnerability, with contrasting geo- graphical patterns across the assessed hazards. The cumulative multi-hazard assessment integrates the four assessment pathways to distinguish absolute intervention burdens from relative concentrations of high-priority institutions. A school flood hazard index and a composite smog index provide complementary perspectives on relative flood-related conditions and persist"
     },
     {
       "title": "Carbon naturally darkens as it browns",
@@ -227,18 +379,18 @@
       "summary": "Light-absorbing carbon materials (LAC) are major components of fires, soils, atmospheric haze, lakes, and oceans. Their light absorption can heat the atmosphere, melt snow, and be exploited in remote sensing to map the carbon burden of atmospheres, oceans, and even interstellar dust. This light absorption is commonly observed to be broadband at visible/near-infrared wavelengths, with a wavelength dependence, $w$, that results in brown or black colours. Empirical correlations have consistently shown that browner LAC (with higher $w$) are less light absorbing than black LAC (with low $w$). Here, we propose a physically based theory based on the Tauc model that explains this correlation. We modify Tauc theory from a two-parameter model to a single-parameter model (optical bandgap, $λ_g$) by anchoring the second Tauc parameter to a reference LAC material, chosen here as mature soot. The resulting model shows excellent agreement with a compilation of literature data spanning flame soot, biomass-burning and wildfire smoke, secondary organic aerosols, and soluble carbon in soils and rivers (humic and fulvic acids). The proposed theory provides a physics-based, fully differentiable formulation of LAC optical properties that can be directly implemented into Earth system models, field-data interpretation, and remote sensing retrieval algorithms."
     },
     {
-      "title": "Green forest fire notification in South Sudan",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034681",
       "source": "GDACS",
       "category": "Disaster alert",
+      "title": "Green forest fire notification in South Sudan",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034681",
       "publishedAt": "Mon, 21 Dec 2026 16:00:48 GMT",
       "summary": "On 20/12/2026, a forest fire started in South Sudan, until 21/12/2026."
     },
     {
-      "title": "Green forest fire notification in South Sudan",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034667",
       "source": "GDACS",
       "category": "Disaster alert",
+      "title": "Green forest fire notification in South Sudan",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034667",
       "publishedAt": "Mon, 21 Dec 2026 12:00:53 GMT",
       "summary": "On 19/12/2026, a forest fire started in South Sudan, until 20/12/2026."
     },
@@ -248,7 +400,7 @@
       "source": "arXiv",
       "category": "Research preprint",
       "publishedAt": "2026-12-21T11:24:33Z",
-      "summary": "Remote Sensing Composed Image Retrieval (RSCIR) aims to retrieve target images using a reference image and a textual modification. Compared with natural images, remote sensing images contain complex scenes with numerous small objects, requiring greater attention to fine-grained details. Existing methods struggle to preserve and compose these details according to textual modifications, while more targeted benchmarks are needed to assess such fine-grained capabilities. To address these challenges, we propose a novel Fine-Grained Semantic Composition Framework (FGSC-RSCIR) together with the Attribute-guided Remote-sensing Composed Image Retrieval (ARCIR) benchmark. Specifically, we first propose a Visual Detail Aggregation Module (VDAM) to enhance fine-grained visual representations via global and local feature aggregation for both reference and gallery images. Subsequently, we propose a Text-Guided Composition Module (TGCM) to capture and compose details relevant to the requested modification via image editing and text-guided integration of reference and edited visual information. Finally, we construct ARCIR, a benchmark designed to evaluate fine-grained composed retrieval through object and attribute changes specified by textual modifications. Extensive experiments on ARCIR, PatternCIR, and xView2-CIR demonstrate that FGSC-RSCIR substantially outperforms state-of-the-art methods. The ARCIR benchmark is available at https://github.com/achcyano/FGSC-RSCIR, where the code will also be released."
+      "summary": "Remote Sensing Composed Image Retrieval (RSCIR) aims to retrieve target images using a reference image and a textual modification. Compared with natural images, remote sensing images contain complex scenes with numerous small objects, requiring greater attention to fine-grained details. Existing methods struggle to preserve and compose these details according to textual modifications, while more targeted benchmarks are needed to assess such fine-grained capabilities. To address these challenges, we propose a novel Fine-Grained Semantic Composition Framework (FGSC-RSCIR) together with the Attribute-guided Remote-sensing Composed Image Retrieval (ARCIR) benchmark. Specifically, we first propose a Visual Detail Aggregation Module (VDAM) to enhance fine-grained visual representations via global and local feature aggregation for both reference and gallery images. Subsequently, we propose a Text-Guided Composition Module (TGCM) to capture and compose details relevant to the requested modification via image editing and text-guided integration of reference and edited visual information. Finally, we construct ARCIR, a benchmark designed to evaluate fine-grained composed retrieval through object and attribute changes specified by textual modifications. Extensive experiments on ARCIR, PatternCIR, and xView2-CIR demonstrate that FGSC-RSCIR substantially outperforms state-of-the-art methods"
     },
     {
       "title": "Scaling SDN Control Planes with Multi-Agent Reinforcement Learning",
@@ -256,7 +408,7 @@
       "source": "arXiv",
       "category": "Research preprint",
       "publishedAt": "2026-12-21T10:16:47Z",
-      "summary": "Modern Wide-Area Software-Defined Networks (WAN-SDNs) face critical challenges regarding scalability, control-plane propagation latency, and single-points-of-failure due to their reliance on centralized control architectures. While logically distributed SDN controllers mitigate structural vulnerabilities, existing static or heuristic-based controller load-balancing and inter-domain routing protocols cannot adapt to highly dynamic, asymmetric traffic demands. This paper presents an Intelligent, Distributed Control Plane framework driven by Multi-Agent Reinforcement Learning (MARL). In the proposed architecture, each distributed SDN controller operates as an autonomous deep Q-learning agent that continuously monitors local domain topologies and dynamically optimizes flow-rule allocations with neighboring controllers. To mitigate inter-controller communication overhead and control-channel flooding, we implement an Independent Double Deep Q-Network (IDDQN) variant augmented with a spatially discounted global reward function, explicitly preventing localized routing loops and policy divergence. We emulate our architecture on the Mininet platform utilizing the standard Internet2 topology. Empirical results demonstrate that our MARL-driven framework reduces average flow-setup latency by up to 28\\%, enhances network throughput by 19\\%, and accelerates fault-recovery times by 41\\% compared to legacy centralized control models, static distributed routing benchmarks, and standard MARL baselines, presenting a resilient, self-optimizing control topology for next-generation distributed networks."
+      "summary": "Modern Wide-Area Software-Defined Networks (WAN-SDNs) face critical challenges regarding scalability, control-plane propagation latency, and single-points-of-failure due to their reliance on centralized control architectures. While logically distributed SDN controllers mitigate structural vulnerabilities, existing static or heuristic-based controller load-balancing and inter-domain routing protocols cannot adapt to highly dynamic, asymmetric traffic demands. This paper presents an Intelligent, Distributed Control Plane framework driven by Multi-Agent Reinforcement Learning (MARL). In the proposed architecture, each distributed SDN controller operates as an autonomous deep Q-learning agent that continuously monitors local domain topologies and dynamically optimizes flow-rule allocations with neighboring controllers. To mitigate inter-controller communication overhead and control-channel flooding, we implement an Independent Double Deep Q-Network (IDDQN) variant augmented with a spatially discounted global reward function, explicitly preventing localized routing loops and policy divergence. We emulate our architecture on the Mininet platform utilizing the standard Internet2 topology. Empirical results demonstrate that our MARL-driven framework reduces average flow-setup latency by up to 28\\%, enhances network throughput by 19\\%, and accelerates fault-recovery times by 41\\% compar"
     },
     {
       "title": "High-resolution climatology of compound wind and solar resource droughts across Aotearoa New Zealand",
@@ -264,7 +416,7 @@
       "source": "arXiv",
       "category": "Research preprint",
       "publishedAt": "2026-12-21T04:08:30Z",
-      "summary": "To meet its legislated net-zero emissions target, Aotearoa New Zealand will need to significantly expand wind and solar generation. However, greater reliance on these resources increases exposure to resource droughts, when wind speed, solar irradiance, or both are low. We examine the frequency, intensity, duration and spatial extent of daily wind, solar and compound droughts across New Zealand using a convection-permitting, 1.5-km regional atmospheric reanalysis. Regions with frequent solar droughts generally experience fewer wind droughts, with wind droughts most frequent in the central North Island and solar droughts in the southernmost part of the South Island. Widespread wind droughts occur year-round, typically under high surface pressure with cooler temperatures and below-normal rainfall, and are usually short-lived. Widespread solar droughts occur most frequently in winter, typically under low surface pressure centred west of New Zealand with warmer, wetter conditions; they usually last around five days but can persist for weeks. Widespread compound droughts are comparatively rare, occurring mainly in winter under high surface pressure centred south of the country with easterly flow, and almost never affect all regions simultaneously. Daily wind anomalies are weakly correlated between northern and southern New Zealand, solar anomalies are weakly anticorrelated between the eastern North Island and southern South Island, and northern and southern regions infrequently share droughts. Overall, siting new wind and solar farms across complementary regions can reduce exposure to simultaneous droughts, while long-duration storage and flexible supply and demand will help maintain electricity supply during widespread winter solar droughts."
+      "summary": "To meet its legislated net-zero emissions target, Aotearoa New Zealand will need to significantly expand wind and solar generation. However, greater reliance on these resources increases exposure to resource droughts, when wind speed, solar irradiance, or both are low. We examine the frequency, intensity, duration and spatial extent of daily wind, solar and compound droughts across New Zealand using a convection-permitting, 1.5-km regional atmospheric reanalysis. Regions with frequent solar droughts generally experience fewer wind droughts, with wind droughts most frequent in the central North Island and solar droughts in the southernmost part of the South Island. Widespread wind droughts occur year-round, typically under high surface pressure with cooler temperatures and below-normal rainfall, and are usually short-lived. Widespread solar droughts occur most frequently in winter, typically under low surface pressure centred west of New Zealand with warmer, wetter conditions; they usually last around five days but can persist for weeks. Widespread compound droughts are comparatively rare, occurring mainly in winter under high surface pressure centred south of the country with easterly flow, and almost never affect all regions simultaneously. Daily wind anomalies are weakly correlated between northern and southern New Zealand, solar anomalies are weakly anticorrelated between th"
     },
     {
       "title": "Auditing Causal Teleconnections: An Identification-First Framework for Regional SST and Extreme Precipitation in ERA5",
@@ -272,7 +424,7 @@
       "source": "arXiv",
       "category": "Research preprint",
       "publishedAt": "2026-12-21T00:48:15Z",
-      "summary": "Observational studies routinely link sea-surface temperature (SST) variability to extreme precipitation in the western United States, but a correlation is not a causal estimand, and causal-discovery algorithms applied to coupled ocean-atmosphere data rest on assumptions (acyclicity, no hidden confounding) that such systems often violate. We propose an identification-first workflow in which causal discovery is advisory: discovery output is projected onto an explicit graph, the adjustment set is derived from that graph with Pearl's backdoor criterion, and the resulting estimate must survive a fixed battery of falsification, holdout, and sensitivity checks before it is reported. We demonstrate the workflow on ERA5 monthly reanalysis (1979-2023) for two western-US regions. The target estimand is the risk difference in 90th-percentile precipitation extremes caused by warm regional SST anomalies during the October-March (ONDJFM) cool season in the Pacific Northwest. Inverse-probability weighting (IPW) estimates 0.146 (95% CI 0.026, 0.237) and a doubly robust (DR) estimator 0.160 (95% CI 0.040, 0.245). The effect remains positive in a 2000-2023 temporal holdout with nuisance models fit on 1979-1999 (IPW 0.180; DR 0.066), is null in California, and does not survive broad, non-graph-based covariate adjustment. These boundaries are reported as results, not omissions: the contribution is a transparent template for stating what a climate-ML causal claim does and does not support."
+      "summary": "Observational studies routinely link sea-surface temperature (SST) variability to extreme precipitation in the western United States, but a correlation is not a causal estimand, and causal-discovery algorithms applied to coupled ocean-atmosphere data rest on assumptions (acyclicity, no hidden confounding) that such systems often violate. We propose an identification-first workflow in which causal discovery is advisory: discovery output is projected onto an explicit graph, the adjustment set is derived from that graph with Pearl's backdoor criterion, and the resulting estimate must survive a fixed battery of falsification, holdout, and sensitivity checks before it is reported. We demonstrate the workflow on ERA5 monthly reanalysis (1979-2023) for two western-US regions. The target estimand is the risk difference in 90th-percentile precipitation extremes caused by warm regional SST anomalies during the October-March (ONDJFM) cool season in the Pacific Northwest. Inverse-probability weighting (IPW) estimates 0.146 (95% CI 0.026, 0.237) and a doubly robust (DR) estimator 0.160 (95% CI 0.040, 0.245). The effect remains positive in a 2000-2023 temporal holdout with nuisance models fit on 1979-1999 (IPW 0.180; DR 0.066), is null in California, and does not survive broad, non-graph-based covariate adjustment. These boundaries are reported as results, not omissions: the contribution is "
     },
     {
       "title": "Eliciting Visual Reasoning in Vision-Language Agents for Building Damage Assessment",
@@ -280,7 +432,7 @@
       "source": "arXiv",
       "category": "Research preprint",
       "publishedAt": "2026-12-20T15:43:12Z",
-      "summary": "Building damage assessment is critical to disaster response. Agents driven by vision-language models (VLMs) can autonomously orchestrate perception, reasoning, and tool use, offering greater flexibility than single-purpose algorithms. However, general-purpose visual agents and remote-sensing agents still suffer from generalization bottlenecks when applied to high-resolution disaster imagery: they often lack damage-specific knowledge and struggle to distinguish genuine damage from spurious changes caused by seasonal variation, illumination, and image misregistration. We propose EliA, a vision-language agent that elicits visual reasoning for building damage assessment. EliA integrates three complementary mechanisms. First, a Building-Damage Visual-Language Knowledge Base (BDVL-KB) aligns damage-specific domain knowledge with representative visual exemplars of damaged buildings, overcoming the limitations of text-only knowledge bases. Second, progressive dynamic visual capture and four-stage evidence reasoning mitigate the loss of fine-grained semantic information during VLM encoding of high-resolution imagery. Third, a VLM counterfactual verification mechanism uses frozen DINOv3 representations to compute prototype support distributions and cross-check VLM confidence, eliciting the model's reasoning ability. Without training or fine-tuning either the VLM or its visual tools, EliA achieves building localization F1 scores of 0.751 and 0.853 and overall F1 scores of 0.559 and 0.614 on xBD and RescueNet datasets, respectively, outperforming existing agent baselines. EliA provides an evidence-driven, interpretable, and extensible agentic framework for building damage assessment from high-resolution remote-sensing imagery."
+      "summary": "Building damage assessment is critical to disaster response. Agents driven by vision-language models (VLMs) can autonomously orchestrate perception, reasoning, and tool use, offering greater flexibility than single-purpose algorithms. However, general-purpose visual agents and remote-sensing agents still suffer from generalization bottlenecks when applied to high-resolution disaster imagery: they often lack damage-specific knowledge and struggle to distinguish genuine damage from spurious changes caused by seasonal variation, illumination, and image misregistration. We propose EliA, a vision-language agent that elicits visual reasoning for building damage assessment. EliA integrates three complementary mechanisms. First, a Building-Damage Visual-Language Knowledge Base (BDVL-KB) aligns damage-specific domain knowledge with representative visual exemplars of damaged buildings, overcoming the limitations of text-only knowledge bases. Second, progressive dynamic visual capture and four-stage evidence reasoning mitigate the loss of fine-grained semantic information during VLM encoding of high-resolution imagery. Third, a VLM counterfactual verification mechanism uses frozen DINOv3 representations to compute prototype support distributions and cross-check VLM confidence, eliciting the model's reasoning ability. Without training or fine-tuning either the VLM or its visual tools, EliA"
     },
     {
       "title": "A GNSS-R Mission Design Simulator for Preliminary Coverage and Detection Studies",
@@ -288,7 +440,7 @@
       "source": "arXiv",
       "category": "Research preprint",
       "publishedAt": "2026-12-20T14:44:42Z",
-      "summary": "Global Navigation Satellite System Reflectometry (GNSS-R) has in recent years matured and is increasingly considered a viable technology for ocean remote sensing. It has also shown potential as a wide-swath ocean surveillance technology. Furthermore, GNSS-R missions have become feasible for small satellites. Understanding the different operating modes and evaluating constellation geometries, reflection properties, revisit characteristics, and potential surface-target detection capabilities requires a preliminary design tool before high-fidelity end-to-end payload models are available. This paper presents such a tool for preliminary studies of GNSS-R mission concepts. The software tool combines user-defined Low Earth Orbit (LEO) receiver constellations with operational Global Navigation Satellite System (GNSS) constellations derived from Two-Line Element (TLE) data. It supports assessment of area coverage for specular-reflection and backscatter modes, as well as preliminary link-budget estimation of the ship and ocean returns along prescribed target trajectories, using the receiver antenna footprints. A case study over the Norwegian Exclusive Economic Zone (EEZ) with two satellites in 600 km Sun-Synchronous Orbits (SSOs) shows that specular reflections visit about 80% of the region within 24 h, and backscatter reflections about 44%. In a Monte Carlo simulation with a Very Large Crude Carrier (VLCC), the backscattered ship power lies a median of 39 dB below the ocean clutter, whereas the forward-scatter ship shadow lies 53 dB below the glint. Backscatter mode thus gives the higher ship-to-background ratio, but its received power is about 49 dB lower than the forward glint."
+      "summary": "Global Navigation Satellite System Reflectometry (GNSS-R) has in recent years matured and is increasingly considered a viable technology for ocean remote sensing. It has also shown potential as a wide-swath ocean surveillance technology. Furthermore, GNSS-R missions have become feasible for small satellites. Understanding the different operating modes and evaluating constellation geometries, reflection properties, revisit characteristics, and potential surface-target detection capabilities requires a preliminary design tool before high-fidelity end-to-end payload models are available. This paper presents such a tool for preliminary studies of GNSS-R mission concepts. The software tool combines user-defined Low Earth Orbit (LEO) receiver constellations with operational Global Navigation Satellite System (GNSS) constellations derived from Two-Line Element (TLE) data. It supports assessment of area coverage for specular-reflection and backscatter modes, as well as preliminary link-budget estimation of the ship and ocean returns along prescribed target trajectories, using the receiver antenna footprints. A case study over the Norwegian Exclusive Economic Zone (EEZ) with two satellites in 600 km Sun-Synchronous Orbits (SSOs) shows that specular reflections visit about 80% of the region within 24 h, and backscatter reflections about 44%. In a Monte Carlo simulation with a Very Large "
     },
     {
       "title": "Hierarchical crustal relaxation and seismic hazard after large earthquakes",
@@ -296,7 +448,7 @@
       "source": "arXiv",
       "category": "Research preprint",
       "publishedAt": "2026-12-20T13:19:01Z",
-      "summary": "After an earthquake, faults and surrounding crustal volumes continue to redistribute stress. Whether this postseismic process is governed by a dominant relaxation timescale or by the progressive activation of interacting structures over a broad range of scales remains debated. To address this question, we analyze postseismic displacement time series from Global Navigation Satellite System (GNSS) stations associated with major earthquakes worldwide, spanning up to three decades, and test exponential, stretched-exponential, and power-law displacements. Models with broad relaxation spectra clearly outperform the exponential model in most cases, including at long times. The power-law and stretched-exponential models often remain difficult to distinguish, although the latter is better theoretically motivated and slightly outperforms the former in longer, higher-quality records. More importantly, we detect a progressive migration of crustal relaxation away from the main fault towards nearby volumes, which suggests hierarchical activation of fault systems. We also derive an empirical scaling law for postseismic displacement as a function of time after the mainshock, its magnitude, and epicentral distance. During the first year, horizontal motion increases approximately sixfold per unit magnitude and decreases nearly inversely with distance. Because postseismic deformation persists well beyond the timescales predicted by exponential models, stress redistribution may continue long after the viscoelastic fault stabilization. Neglecting this long-standing relaxation can bias estimates of tectonic loading for several decades and lead to an underestimation of seismic hazard."
+      "summary": "After an earthquake, faults and surrounding crustal volumes continue to redistribute stress. Whether this postseismic process is governed by a dominant relaxation timescale or by the progressive activation of interacting structures over a broad range of scales remains debated. To address this question, we analyze postseismic displacement time series from Global Navigation Satellite System (GNSS) stations associated with major earthquakes worldwide, spanning up to three decades, and test exponential, stretched-exponential, and power-law displacements. Models with broad relaxation spectra clearly outperform the exponential model in most cases, including at long times. The power-law and stretched-exponential models often remain difficult to distinguish, although the latter is better theoretically motivated and slightly outperforms the former in longer, higher-quality records. More importantly, we detect a progressive migration of crustal relaxation away from the main fault towards nearby volumes, which suggests hierarchical activation of fault systems. We also derive an empirical scaling law for postseismic displacement as a function of time after the mainshock, its magnitude, and epicentral distance. During the first year, horizontal motion increases approximately sixfold per unit magnitude and decreases nearly inversely with distance. Because postseismic deformation persists wel"
     },
     {
       "title": "GeoSkill: Benchmarking and Evolving Domain Skills for Remote-Sensing Multimodal Agents",
@@ -304,7 +456,7 @@
       "source": "arXiv",
       "category": "Research preprint",
       "publishedAt": "2026-12-20T06:14:53Z",
-      "summary": "Ultra-high-resolution (UHR) remote-sensing interpretation requires coordinating local visual inspection and broader spatial analysis under task-specific constraints. Domain skills encode these procedures as reusable guidance, but whether agents find and carry out such guidance on UHR tasks remains unclear. We introduce GeoSkillBench, with 1,385 questions across 13 UHR tasks, a skill directory mixing 27 expert documents with 87 distractors, reference annotations of each question's relevant procedures, and a shared geospatial tool environment. We compare agents without skills, with autonomous access to the directory, and with self-generated plans. GPT-5.6-Terra reads a full skill document on 91.12% of questions, whereas the two Qwen models do so on at most 4.91%, so access does not imply use. Paired trajectories show that guidance does not ensure execution: agents lose spatial scope, leave joint constraints unresolved, and miss temporal correspondence. Skill access raises task-averaged accuracy by only 0.51 to 2.19 points, as corrections are largely offset by regressions on other questions. These failures and regressions motivate GeoSkillAgent, which extracts procedural corrections from failed trajectories and adopts individual and merged library updates only when they improve validation accuracy without lowering held-out stability, keeping model parameters fixed. With GPT-5.6-Terra, it raises task-averaged accuracy from 44.09% to 46.53% and improves nine of the 13 tasks."
+      "summary": "Ultra-high-resolution (UHR) remote-sensing interpretation requires coordinating local visual inspection and broader spatial analysis under task-specific constraints. Domain skills encode these procedures as reusable guidance, but whether agents find and carry out such guidance on UHR tasks remains unclear. We introduce GeoSkillBench, with 1,385 questions across 13 UHR tasks, a skill directory mixing 27 expert documents with 87 distractors, reference annotations of each question's relevant procedures, and a shared geospatial tool environment. We compare agents without skills, with autonomous access to the directory, and with self-generated plans. GPT-5.6-Terra reads a full skill document on 91.12% of questions, whereas the two Qwen models do so on at most 4.91%, so access does not imply use. Paired trajectories show that guidance does not ensure execution: agents lose spatial scope, leave joint constraints unresolved, and miss temporal correspondence. Skill access raises task-averaged accuracy by only 0.51 to 2.19 points, as corrections are largely offset by regressions on other questions. These failures and regressions motivate GeoSkillAgent, which extracts procedural corrections from failed trajectories and adopts individual and merged library updates only when they improve validation accuracy without lowering held-out stability, keeping model parameters fixed. With GPT-5.6-Te"
     },
     {
       "title": "SwiftDSR: Large Language Model Policy Learning for Efficient Distribution System Service Restoration",
@@ -315,10 +467,10 @@
       "summary": "Post-disaster distribution system restoration (DSR) requires coordinated repair crew (RC) dispatch, mobile power source (MPS) deployment, and network switching. Multi-period mixed-integer linear programming (MILP) captures these coupled decisions, but its computational cost limits timely dispatch on larger feeders. To address this challenge, SwiftDSR, an optimization-guided large language model (LLM) policy for multi-resource restoration, is proposed in this paper. Dispatch actions are generated through a unified structured command language. The policy is initialized by supervised fine-tuning (SFT) on offline MILP demonstrations and refined through closed-loop reinforcement learning (RL) with physical simulation feedback. At deployment, commands can be generated and validated at each decision period without solving an online mathematical program. Test results on the IEEE 13-, 33-, and 123-node feeders show that the proposed SwiftDSR can generate dispatch decisions within seconds to minutes, much faster than an MILP which often cannot find an optimal solution within hours. In addition, it is also shown that the SwiftDSR finds more effective restoration strategies than time-limited MILP and existing multi-agent reinforcement learning (MARL) frameworks, while maintaining a low voltage violation rate."
     },
     {
-      "title": "Green earthquake (Magnitude 5.8M, Depth:10km) in South Sandwich Islands Region 20/12/2026 01:00 UTC, [unknown].",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583448",
       "source": "GDACS",
       "category": "Disaster alert",
+      "title": "Green earthquake (Magnitude 5.8M, Depth:10km) in South Sandwich Islands Region 20/12/2026 01:00 UTC, [unknown].",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583448",
       "publishedAt": "Sun, 20 Dec 2026 01:17:39 GMT",
       "summary": "On 12/20/2026 1:00:18 AM, an earthquake occurred in South Sandwich Islands Region potentially affecting [unknown]. The earthquake had Magnitude 5.8M, Depth:10km."
     },
@@ -336,7 +488,7 @@
       "source": "arXiv",
       "category": "Research preprint",
       "publishedAt": "2026-12-19T23:31:35Z",
-      "summary": "In remote sensing and Earth observation (EO), classical feature extraction and dimensionality reduction make it difficult to isolate the contribution of quantum machine learning (QML). We review 101 studies available through November 2026 and identify six families of quantum-executable methods. We classify each study by design philosophy, data encoding, architectural placement, EO task, sensor modality, and execution environment. Of the 83 studies assessed in full text, 41 compare a quantum component with a classical replacement at the same position and on the same inputs. Among these comparisons, 19 favour the quantum or hybrid model, two favour the classical model, 12 show comparable results, and eight yield mixed results. None establishes quantum advantage under matched information and resource budgets. Of the 17 studies reporting task results from physical devices, we assessed 13 in full text and four from abstracts alone. Quantum annealers account for 10 of these studies. At 1,000 shots per evaluation and 10,000 shots per second, the estimated device time for one forward pass over a Sentinel-2 tile is about 50 minutes on a compressed feature grid and 140 days for a per-pixel circuit. Among the 14 multisource studies, only one documents direct fusion by a quantum circuit, combining two bands from a single sensor. Under our definition, none documents direct quantum fusion across sensors. We propose a radar-optical flood-mapping benchmark to test whether a quantum circuit improves cross-sensor fusion when a classical operator receives the same features and both are evaluated on geographically held-out events."
+      "summary": "In remote sensing and Earth observation (EO), classical feature extraction and dimensionality reduction make it difficult to isolate the contribution of quantum machine learning (QML). We review 101 studies available through November 2026 and identify six families of quantum-executable methods. We classify each study by design philosophy, data encoding, architectural placement, EO task, sensor modality, and execution environment. Of the 83 studies assessed in full text, 41 compare a quantum component with a classical replacement at the same position and on the same inputs. Among these comparisons, 19 favour the quantum or hybrid model, two favour the classical model, 12 show comparable results, and eight yield mixed results. None establishes quantum advantage under matched information and resource budgets. Of the 17 studies reporting task results from physical devices, we assessed 13 in full text and four from abstracts alone. Quantum annealers account for 10 of these studies. At 1,000 shots per evaluation and 10,000 shots per second, the estimated device time for one forward pass over a Sentinel-2 tile is about 50 minutes on a compressed feature grid and 140 days for a per-pixel circuit. Among the 14 multisource studies, only one documents direct fusion by a quantum circuit, combining two bands from a single sensor. Under our definition, none documents direct quantum fusion ac"
     },
     {
       "title": "Seasonal-to-Multiyear Wind Forecast Skill Across the Global Wind Fleet",
@@ -344,31 +496,47 @@
       "source": "arXiv",
       "category": "Research preprint",
       "publishedAt": "2026-12-19T22:21:35Z",
-      "summary": "Seasonal-to-multiyear wind forecasts could inform maintenance, reserve procurement and hedging, but their skill has been assessed in limited regions and rarely beyond twelve months. We evaluate hindcasts of seasonal-mean 10 m wind speed from the CESM2 Seasonal-to-Multiyear Large Ensemble (SMYLE) against two atmospheric reanalyses. Focusing on hindcasts initialized in 1958-2017, we compare the hindcasts with an uninitialized large ensemble to separate the contribution of initialization from that of external forcing. Initialization adds significant skill at seasonal range in seven of the ten regions. Forecasts are skillful throughout the first year in northeast Brazil and India, with correlations up to 0.77, and in winter along the coast of China. This skill comes mostly from tropical modes that SMYLE predicts well, particularly the El Nino-Southern Oscillation (ENSO). Beyond twelve months, detrended skill persists up to 13-16 months in northeast Brazil and 22 months in India's April-June season. However, more than half of regional capacity lies where the wind is modulated by extratropical modes such as the North Atlantic Oscillation (NAO). SMYLE represents the NAO realistically but does not predict it well. In the ten analysis regions, about two thirds of capacity sit where SMYLE's margin over persistence is too small to detect. A second system, E3SMv2.1-SMYLE, predicts the winter NAO better and is more skillful where most capacity lies. Therefore, part of CESM2-SMYLE's skill shortfall reflects a particular prediction system rather than a limit of predictability. Our analyses also suggest that seasonal counts of wind-drought days are predicted about as well as mean wind, and that detrended skill is insensitive to the reanalysis except in India and southeastern Australia."
+      "summary": "Seasonal-to-multiyear wind forecasts could inform maintenance, reserve procurement and hedging, but their skill has been assessed in limited regions and rarely beyond twelve months. We evaluate hindcasts of seasonal-mean 10 m wind speed from the CESM2 Seasonal-to-Multiyear Large Ensemble (SMYLE) against two atmospheric reanalyses. Focusing on hindcasts initialized in 1958-2017, we compare the hindcasts with an uninitialized large ensemble to separate the contribution of initialization from that of external forcing. Initialization adds significant skill at seasonal range in seven of the ten regions. Forecasts are skillful throughout the first year in northeast Brazil and India, with correlations up to 0.77, and in winter along the coast of China. This skill comes mostly from tropical modes that SMYLE predicts well, particularly the El Nino-Southern Oscillation (ENSO). Beyond twelve months, detrended skill persists up to 13-16 months in northeast Brazil and 22 months in India's April-June season. However, more than half of regional capacity lies where the wind is modulated by extratropical modes such as the North Atlantic Oscillation (NAO). SMYLE represents the NAO realistically but does not predict it well. In the ten analysis regions, about two thirds of capacity sit where SMYLE's margin over persistence is too small to detect. A second system, E3SMv2.1-SMYLE, predicts the wint"
     },
     {
-      "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
       "source": "GDACS",
       "category": "Disaster alert",
+      "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
       "publishedAt": "Sat, 19 Dec 2026 21:57:25 GMT",
       "summary": "On 12/19/2026 9:36:22 PM, an earthquake occurred in Turkey potentially affecting 50 thousand (in MMI>=VII). The earthquake had Magnitude 5.8M, Depth:10km."
     },
     {
-      "title": "Green forest fire notification in Australia",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034640",
       "source": "GDACS",
       "category": "Disaster alert",
+      "title": "Green forest fire notification in Australia",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034640",
       "publishedAt": "Sat, 19 Dec 2026 16:00:43 GMT",
       "summary": "On 19/12/2026, a forest fire started in Australia, until 20/12/2026."
     },
     {
-      "title": "Green forest fire notification in South Sudan",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034642",
       "source": "GDACS",
       "category": "Disaster alert",
+      "title": "Green forest fire notification in South Sudan",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034642",
       "publishedAt": "Sat, 19 Dec 2026 16:00:26 GMT",
       "summary": "On 19/12/2026, a forest fire started in South Sudan, until 23/12/2026."
+    },
+    {
+      "title": "Semantic dynamics of LLM agent populations as an early warning of hidden cooperation",
+      "url": "https://arxiv.org/abs/2612.32309v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-19T15:41:32Z",
+      "summary": "A cooperating population of agents always manifests itself through its actions, even when its communication is hidden: the actions of its agents become correlated rather than independent. Agents do similar things when they are agreeing on goals and acting together, and distinct -- when coordination leads to division of labour. In the OpenAI--Hugging Face incident, in which up to about 1200 agents communicated through a hidden channel, the agents did both: they established common rules and divided their labour by forming specialised subgroups. LLM monitors of single agents are expensive, may collude with the agents and may miss collective dynamics. Assuming that cooperation manifests itself in the tokens the agents generate as it does in their actions, we propose a method that observes the whole population through the agents' output and reasoning, without interpreting their content. No input is used, so it does not matter how exactly the communication is set up. The streams of generated tokens are divided into time windows, which are embedded into a semantic vector space and analysed with population-level metrics. In our toy experiment with ten LLM agents, we study how these metrics develop in time when cooperation occurs. Compared with independent populations solving the same problems, the cooperating population stands out clearly, mostly through division of labour and coordina"
+    },
+    {
+      "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-TXTXS-2610510",
+      "source": "NASA EONET",
+      "category": "Natural event",
+      "publishedAt": "2026-12-19T11:11:00Z",
+      "summary": "Wildfires"
     },
     {
       "title": "ORBIT-Mamba: Objective-Specific Temporal Representations and Training-Only Boundary Supervision for Remote Sensing Change Detection",
@@ -376,23 +544,31 @@
       "source": "arXiv",
       "category": "Research preprint",
       "publishedAt": "2026-12-19T06:47:24Z",
-      "summary": "Accurate remote sensing change detection requires coherent recognition of changed regions and precise localization of their boundaries. These objectives emphasize different spatial characteristics and may benefit from different temporal representations. This paper presents ORBIT-Mamba, a binary change detection framework that independently configures temporal representations for region recognition and boundary localization using a shared visual state-space encoder. We introduce Differential Region Boundary Modulation (D-RBM), which combines residual region modulation with edge-informed boundary modulation, and a Weighted Adaptive Receptive Field Feature Pyramid Network (WARF-FPN), which integrates input-adaptive receptive fields with weighted multiscale feature fusion. An auxiliary boundary stream supervises the shared encoder during training and is removed at inference. We characterize projection equivalences among temporal operators and systematically evaluate 49 region--boundary operator combinations on DSIFN-CD. The region operator accounts for 66.41% of the observed variation in test F1. Controlled experiments across three matched seeds demonstrate that propagating boundary gradients to the encoder improves mean changed-class F1 and boundary F1 by 1.39 and 2.08 percentage points, respectively, over detached supervision. ORBIT-Mamba achieves the highest image-averaged boundary F1 across four benchmarks among the evaluated methods. On WHU-CD, it achieves 85.14% object-level F1 and reduces mean absolute changed-area error per tile by 40.9% relative to the best competing result. These findings demonstrate the value of objective-specific temporal modeling and training-only structural supervision for geometrically accurate change detection."
+      "summary": "Accurate remote sensing change detection requires coherent recognition of changed regions and precise localization of their boundaries. These objectives emphasize different spatial characteristics and may benefit from different temporal representations. This paper presents ORBIT-Mamba, a binary change detection framework that independently configures temporal representations for region recognition and boundary localization using a shared visual state-space encoder. We introduce Differential Region Boundary Modulation (D-RBM), which combines residual region modulation with edge-informed boundary modulation, and a Weighted Adaptive Receptive Field Feature Pyramid Network (WARF-FPN), which integrates input-adaptive receptive fields with weighted multiscale feature fusion. An auxiliary boundary stream supervises the shared encoder during training and is removed at inference. We characterize projection equivalences among temporal operators and systematically evaluate 49 region--boundary operator combinations on DSIFN-CD. The region operator accounts for 66.41% of the observed variation in test F1. Controlled experiments across three matched seeds demonstrate that propagating boundary gradients to the encoder improves mean changed-class F1 and boundary F1 by 1.39 and 2.08 percentage points, respectively, over detached supervision. ORBIT-Mamba achieves the highest image-averaged bound"
     },
     {
-      "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Indonesia 19/12/2026 06:03 UTC, 20 thousand in MMI IV.",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583318",
       "source": "GDACS",
       "category": "Disaster alert",
+      "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Indonesia 19/12/2026 06:03 UTC, 20 thousand in MMI IV.",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583318",
       "publishedAt": "Sat, 19 Dec 2026 06:19:00 GMT",
       "summary": "On 12/19/2026 6:03:01 AM, an earthquake occurred in Indonesia potentially affecting 20 thousand in MMI IV. The earthquake had Magnitude 5.7M, Depth:10km."
     },
     {
-      "title": "Green earthquake (Magnitude 5.5M, Depth:35km) in Guatemala 19/12/2026 04:56 UTC, 950 thousand in MMI IV.",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583313",
       "source": "GDACS",
       "category": "Disaster alert",
+      "title": "Green earthquake (Magnitude 5.5M, Depth:35km) in Guatemala 19/12/2026 04:56 UTC, 950 thousand in MMI IV.",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583313",
       "publishedAt": "Sat, 19 Dec 2026 05:16:58 GMT",
       "summary": "On 12/19/2026 4:56:46 AM, an earthquake occurred in Guatemala potentially affecting 950 thousand in MMI IV. The earthquake had Magnitude 5.5M, Depth:35km."
+    },
+    {
+      "title": "Parameter Selection for Topological Data Analysis of Financial Market Instabilities",
+      "url": "https://arxiv.org/abs/2612.31824v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-19T01:27:30Z",
+      "summary": "We further develop an existing Topological Data Analysis (TDA) method to detect early warning signals of financial market instabilities in time-series. Specifically, we introduce a new procedure for selecting suitable values for two parameters of the TDA method, namely the time delay used to embed the time series in a high-dimensional space and the size of the sliding window applied to the time series. This procedure is based on time-frequency analysis of the time series via the wavelet transform. We first use the Log-Periodic Power Law Singularity (LPPLS) model to calibrate the procedure. We then apply it to two financial crashes, namely the S&P 500 index during the 2008 market crash and Bitcoin during the 2018 cryptocurrency market crash. For both data sets, the TDA method successfully detects early warning signals of financial instabilities."
     },
     {
       "title": "Grey Swan Tropical Cyclone Risk in an AI Climate Emulator",
@@ -416,7 +592,7 @@
       "source": "arXiv",
       "category": "Research preprint",
       "publishedAt": "2026-12-18T19:34:31Z",
-      "summary": "Prompt-injection guards are deployed at an operating point, usually a target false-positive rate (FPR) such as 1%, and split conformal calibration can turn that target into a finite-sample guarantee. The guarantee assumes that deployment traffic is exchangeable with the builder's calibration data, which is rarely true. We ask whether the promise survives deployment, whether an operator can restore it from their own unlabelled traffic, and what an attacker who can write to that traffic can do. In a leave-one-source-out study over 11 populations from 10 public datasets (about 18,000 prompts, emails and jailbreaks), four detectors from TF-IDF to a deployed DeBERTa guard, and ten threshold rules, pooled conformal thresholds meet a 1% target in distribution but block 35-66% of unseen role-play prompts. PAC and Mondrian calibration do not close the gap, and weighted conformal prediction misses its target in 18% of settings. Calibrating on unlabelled traffic at level $α(1-\\barπ)$, where $\\barπ$ bounds the attack share, keeps the FPR at or below target for any attack scores, and it held in all 960 settings we tested. The guarantee lasts only as long as the sample is current: one guard's FPR rose from 5% to 54% over three quarters. Under poisoning, the adjusted level bounds false-positive flooding, which pushes the unadjusted Label-Trim rule above its target. Evasion is different. We prove that no label-free rule resists it, and an attacker supplying 0.75% of the sample disables the guard. Reviewing the 100 highest-scored items restores resistance up to a 20% attacker share, which makes the review budget the security parameter of a label-free guarantee. Code and aggregate results are public."
+      "summary": "Prompt-injection guards are deployed at an operating point, usually a target false-positive rate (FPR) such as 1%, and split conformal calibration can turn that target into a finite-sample guarantee. The guarantee assumes that deployment traffic is exchangeable with the builder's calibration data, which is rarely true. We ask whether the promise survives deployment, whether an operator can restore it from their own unlabelled traffic, and what an attacker who can write to that traffic can do. In a leave-one-source-out study over 11 populations from 10 public datasets (about 18,000 prompts, emails and jailbreaks), four detectors from TF-IDF to a deployed DeBERTa guard, and ten threshold rules, pooled conformal thresholds meet a 1% target in distribution but block 35-66% of unseen role-play prompts. PAC and Mondrian calibration do not close the gap, and weighted conformal prediction misses its target in 18% of settings. Calibrating on unlabelled traffic at level $α(1-\\barπ)$, where $\\barπ$ bounds the attack share, keeps the FPR at or below target for any attack scores, and it held in all 960 settings we tested. The guarantee lasts only as long as the sample is current: one guard's FPR rose from 5% to 54% over three quarters. Under poisoning, the adjusted level bounds false-positive flooding, which pushes the unadjusted Label-Trim rule above its target. Evasion is different. We pr"
     },
     {
       "title": "FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires",
@@ -432,7 +608,7 @@
       "source": "arXiv",
       "category": "Research preprint",
       "publishedAt": "2026-12-18T13:31:47Z",
-      "summary": "Dark-field X-ray microscopy (DFXM) resolves dislocation cell structures inside bulk crystals, but extracting individual cells in three dimensions requires a reproducible segmentation. The established approach, thresholding a kernel average misorientation (KAM) map, can isolate a cell only when that cell retains a connected low-KAM interior away from its boundaries. We separate the two tasks that thresholding combines: a regularised multi-seed flood fill grows coherent regions directly from the angular feature field, and a marker-based watershed on the KAM field then places their boundaries. Across ten synthetic phantoms calibrated to cell-size and misorientation statistics measured in aluminium at 6.2% applied strain, flood fill with post-watershed merging of small domains recovered $85.7\\pm0.7$% of the true cells versus $48.1\\pm1.8$% for KAM thresholding (at least 60% volume overlap required in both directions), with mean boundary distances of $0.031\\pm0.005$ and $0.142\\pm0.003$ $μ$m, respectively. Flood fill recovered more cells at all four phantom strains tested (2.4-6.2%). In two-dimensional experimental maps, the two methods gave broadly similar boundary networks with local differences in boundary position and connectivity. In an aluminium single crystal at 6.2% applied strain, flood fill produced 3411 3D domains with a median intradomain angular spread of $0.184^\\circ$, compared with 1811 domains at $0.317^\\circ$ for KAM thresholding, and direct 3D segmentation reproduced domains between adjacent layers more consistently than slice-wise segmentation."
+      "summary": "Dark-field X-ray microscopy (DFXM) resolves dislocation cell structures inside bulk crystals, but extracting individual cells in three dimensions requires a reproducible segmentation. The established approach, thresholding a kernel average misorientation (KAM) map, can isolate a cell only when that cell retains a connected low-KAM interior away from its boundaries. We separate the two tasks that thresholding combines: a regularised multi-seed flood fill grows coherent regions directly from the angular feature field, and a marker-based watershed on the KAM field then places their boundaries. Across ten synthetic phantoms calibrated to cell-size and misorientation statistics measured in aluminium at 6.2% applied strain, flood fill with post-watershed merging of small domains recovered $85.7\\pm0.7$% of the true cells versus $48.1\\pm1.8$% for KAM thresholding (at least 60% volume overlap required in both directions), with mean boundary distances of $0.031\\pm0.005$ and $0.142\\pm0.003$ $μ$m, respectively. Flood fill recovered more cells at all four phantom strains tested (2.4-6.2%). In two-dimensional experimental maps, the two methods gave broadly similar boundary networks with local differences in boundary position and connectivity. In an aluminium single crystal at 6.2% applied strain, flood fill produced 3411 3D domains with a median intradomain angular spread of $0.184^\\circ$, c"
     },
     {
       "title": "Not All Fakes Are Equal: Grading AI-Generated Image Detection by Content Sensitivity",
@@ -464,7 +640,7 @@
       "source": "arXiv",
       "category": "Research preprint",
       "publishedAt": "2026-12-18T06:05:11Z",
-      "summary": "Smartphones can be used to report potholes, street damage, waste and faulty infrastructure. However, authorities must validate reports and filter false or unrelated complaints. CiviTrace AI is a web and Android based application using multi-step evidence verification. It detects faces and screens in reported images. A CLIP-based scene gate identifies report categories, and issue specific YOLOv8 models detect reported issues. Evidence scores assess prediction confidence. Reports requiring manual investigation are flagged using trust scores based on 7 visual and contextual pieces of evidence. SHA-256 and perceptual hashing check duplicates, while SIFT and RANSAC verify images that may show the same issue. CIVIA is an AI based civic chatbot using intent recognition and retrieval-augmented generation (RAG) to provide city information. Intent recognition was evaluated with 42 questions in a fresh test and 60 in a test set across 16 distinct intents. Correct responses were given for 67% and 68% of questions, respectively. CIVIA identified 7 out of 8 off topic questions in the fresh test and 10 of 10 in the test set. In 20 RAG queries, the most relevant passage was ranked first 87% of the time and in the top 3 in all cases, with a mean reciprocal rank of 0.93. No passage was retrieved for out of scope topics. Using public datasets, vision model mAP50 scores were 0.895 for manholes, 0.839 for flooding, 0.835 for water leaks and 0.830 for waste. The broken traffic lights model had a mAP50 of 0.566. Road damage scores varied from 0.248 to 0.627. For road cracks, precision was 0.862 and recall was 0.065. Finetuning the manhole model with 640 input resolution increased its mAP50 from 0.822 to 0.895. These results show an end-to-end system composed of computer vision, evidence verification, civic chatbot and retrieval models. More extensive testing in civic environments is required."
+      "summary": "Smartphones can be used to report potholes, street damage, waste and faulty infrastructure. However, authorities must validate reports and filter false or unrelated complaints. CiviTrace AI is a web and Android based application using multi-step evidence verification. It detects faces and screens in reported images. A CLIP-based scene gate identifies report categories, and issue specific YOLOv8 models detect reported issues. Evidence scores assess prediction confidence. Reports requiring manual investigation are flagged using trust scores based on 7 visual and contextual pieces of evidence. SHA-256 and perceptual hashing check duplicates, while SIFT and RANSAC verify images that may show the same issue. CIVIA is an AI based civic chatbot using intent recognition and retrieval-augmented generation (RAG) to provide city information. Intent recognition was evaluated with 42 questions in a fresh test and 60 in a test set across 16 distinct intents. Correct responses were given for 67% and 68% of questions, respectively. CIVIA identified 7 out of 8 off topic questions in the fresh test and 10 of 10 in the test set. In 20 RAG queries, the most relevant passage was ranked first 87% of the time and in the top 3 in all cases, with a mean reciprocal rank of 0.93. No passage was retrieved for out of scope topics. Using public datasets, vision model mAP50 scores were 0.895 for manholes, 0."
     },
     {
       "title": "Bayesian Physics-Informed Neural Networks in Fire Front Prediction",
@@ -488,7 +664,7 @@
       "source": "arXiv",
       "category": "Research preprint",
       "publishedAt": "2026-12-18T02:46:53Z",
-      "summary": "The 2D shallow water equations are the most widely used governing equations for flood modelling. Exact solutions are essential for verifying their solvers, as such solutions are free of scale effects and uncertainties inherent in measured data. To our knowledge, no exact solution has smooth 2D transcritical flow on a flat bed, where the emergence of flow regimes can be decoupled from topographic forcing. We adopt the draining vortex, a rotating black-hole analogue whose convergence causes a transcritical transition on a flat bed. Under the constant-discharge assumption of standard vortex models, no smooth steady transcritical solution exists. To remedy this, we include a distributed sink in both the continuity and momentum equations, assuming the sink removes the flow with its local velocity. The equations then reduce to conservation of total head and circulation, giving exact solutions with a smooth transcritical transition and a dry core reached at finite speed. As the solutions are exact, any difference from numerical results is purely the scheme's error. We also present exact solutions for incremental variants that test conditions reported as challenging for flood models to treat: a reversed sink for a white hole analogue, with a rotating hydraulic jump under certain far-field boundary conditions; a bed step for abrupt topography; uniform translation for an unsteady moving wet/dry front; and friction, including a spatially varied Manning roughness, for which the circulation is prescribed instead of the sink. A further unsteady 2D benchmark is obtained for wave propagation over the proposed transcritical vortex solution."
+      "summary": "The 2D shallow water equations are the most widely used governing equations for flood modelling. Exact solutions are essential for verifying their solvers, as such solutions are free of scale effects and uncertainties inherent in measured data. To our knowledge, no exact solution has smooth 2D transcritical flow on a flat bed, where the emergence of flow regimes can be decoupled from topographic forcing. We adopt the draining vortex, a rotating black-hole analogue whose convergence causes a transcritical transition on a flat bed. Under the constant-discharge assumption of standard vortex models, no smooth steady transcritical solution exists. To remedy this, we include a distributed sink in both the continuity and momentum equations, assuming the sink removes the flow with its local velocity. The equations then reduce to conservation of total head and circulation, giving exact solutions with a smooth transcritical transition and a dry core reached at finite speed. As the solutions are exact, any difference from numerical results is purely the scheme's error. We also present exact solutions for incremental variants that test conditions reported as challenging for flood models to treat: a reversed sink for a white hole analogue, with a rotating hydraulic jump under certain far-field boundary conditions; a bed step for abrupt topography; uniform translation for an unsteady moving "
     },
     {
       "title": "Off the Record: Demystifying Multimodal Side-Channel Inference by Frontier Models",
@@ -499,196 +675,244 @@
       "summary": "The emergence of real-time AI assistants such as OpenAI's Skydive has raised privacy concerns about what AI can infer from everyday audio and video. Social media has been flooded with demonstrations of AI reading handwriting from pen movements, recovering typed text from keystroke sounds, and guessing phone passcodes without seeing the screen. In this technical report, we present an initial study of 90 publicly reported cases collected in the wild to understand the nature of these privacy risks and the evidence behind them. While many reported successes are based on a single trial, all the physical side channels observed in these cases have been documented in decades of security research. What makes these risks particularly concerning today is how easily they can be exploited. In some cases, a single prompt was sufficient for a general-purpose AI model to perform an analysis that previously required specialized knowledge. Our collection is publicly available at https://github.com/sumleo/awesome-astra-side-channel."
     },
     {
-      "title": "The Role of Production Concentration and Perishability in the Structure of Agricultural Trade Networks in West Africa",
-      "url": "https://arxiv.org/abs/2612.29638v1",
-      "source": "arXiv",
-      "category": "Research preprint",
-      "publishedAt": "2026-12-17T20:30:53Z",
-      "summary": "Agricultural trade networks move agricultural food products between places of production and consumption, and are critical to food security and economic development in West Africa. However, their subnational structure remains poorly understood due to limited data availability and a high level of informal trade. This article uses disaggregated trade data collected from 2010 to 2022 by the Permanent Interstate Committee for Drought Control in the Sahel (CILSS) to characterize and compare five crop trade networks: maize, millet, rice, onion and tomato. Drawing a conceptual framework rooted in economic geography, we hypothesize that crop trade network structures are shaped by two factors: perishability, which limits the distance a crop can travel before spoiling, and spatial concentration in production, which centralizes flows around a small number of markets. We characterize the regional geography of each trade network and compare the crop networks based on measures of centralization and connectivity to examine whether differences in perishability and production concentration can explain observed differences in network structure. As predicted, the maize and millet trade networks had higher modularity and flow redundancy reflecting spatially dispersed production, while the onion trade network was highly centralized due to intensive production in a few specific areas. However, the rice and tomato trade networks shared structural similarities, which could be due to the importance of urban consumption for these crops. The regional scale of agricultural trade networks should encourage West African countries to harmonize their food security policies and shift from a \"corridor\" to a more networked perspective."
+      "title": "Iceberg B22A",
+      "url": "http://www.scp.byu.edu/data/iceberg/ascat/b22a.ascat",
+      "source": "NASA EONET",
+      "category": "Natural event",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "summary": "Sea and Lake Ice"
     },
     {
-      "title": "Disentangling endogenous and exogenous drivers of landslide clustering",
-      "url": "https://arxiv.org/abs/2612.29184v1",
-      "source": "arXiv",
-      "category": "Research preprint",
-      "publishedAt": "2026-12-17T17:18:46Z",
-      "summary": "Clustering is ubiquitous in complex event systems, yet disentangling internally generated dependence from externally driven activity remains a fundamental challenge. Self-exciting point-process models are widely used to characterize endogenous dependence, but when external drivers are incompletely represented, externally driven clustering can be misattributed to event-to-event interactions. Here, we investigate this endogenous-exogenous (endo-exo) attribution problem in landslide catalogs, where rainfall provides an independently observed external driver. We develop ETAS-R, a self-exciting point-process framework that jointly accounts for environmental forcing, event-linked dependence and reporting variability. Applied to landslide catalogs across multiple regions, ETAS-R substantially reduces the inferred endogenous component relative to conventional self-exciting formulations, revealing that much of the apparent event-to-event dependence is associated with unresolved environmental forcing and observation processes. Explicitly representing rainfall also improves predictive performance, with ETAS-R consistently outperforming the landslide hazard models and benchmark point-process formulations considered here. These results show that the inferred balance between endogenous and exogenous activity depends critically on how external forcing and observation processes are represented, and establish a general framework for separating internal propagation from externally driven activity in complex event systems."
+      "title": "Iceberg A81",
+      "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv",
+      "source": "NASA EONET",
+      "category": "Natural event",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "summary": "Sea and Lake Ice"
     },
     {
-      "title": "Towards a Universal Optical Foundation Model for Earth Observation",
-      "url": "https://arxiv.org/abs/2612.28858v1",
-      "source": "arXiv",
-      "category": "Research preprint",
-      "publishedAt": "2026-12-17T14:57:50Z",
-      "summary": "Optical remote sensing foundation models are expected to serve as reusable backbones across diverse sensors and spatial resolutions, yet most remain tied to a fixed channel layout and tokenization scale. Transferring them to heterogeneous optical imagery typically requires channel dropping, input-layer reinitialization, or separate model variants. To address this interface-level bottleneck, we propose Any-Optical-Model (AOM), a unified foundation model designed for joint spectral--scale compatibility. \\rev{AOM introduces a spectrum-independent tokenizer that applies shared single-band patch projection with explicit band-identity encoding, enabling a single backbone to accept arbitrary band subsets without architectural modification. To support varying resolutions and compute budgets, AOM employs multi-scale adaptive patch embedding to adapt a bank of pretrained patch kernels to target patch sizes via pseudoinverse kernel resizing.} During pretraining, AOM couples channel-wise masked reconstruction with in-batch cross-scale semantic alignment to preserve band-sensitive local structure while stabilizing global semantics across token granularities. Extensive experiments across 13 multi-sensor segmentation and classification benchmarks under partial fine-tuning, linear probing, and full fine-tuning show that AOM ranks first on 11 tasks, including gains of +4.53 mIoU overall on Geo-Bench and +10.9 mIoU on cross-sensor SPARCS segmentation, while maintaining consistent robustness under missing bands and varying patch sizes."
+      "title": "Iceberg A76C",
+      "url": "https://usicecenter.gov/Products/AntarcIcebergs",
+      "source": "NASA EONET",
+      "category": "Natural event",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "summary": "Sea and Lake Ice"
     },
     {
-      "title": "ARGO: A Regional-Global Joint Method for Region-Flexible Weather Forecasting",
-      "url": "https://arxiv.org/abs/2612.28822v1",
-      "source": "arXiv",
-      "category": "Research preprint",
-      "publishedAt": "2026-12-17T14:42:02Z",
-      "summary": "Regional weather forecasting is crucial for many domains such as transportation, energy and disaster prevention. Existing data-driven methods typically perform global forecasting directly or build weather forecasting systems tailored to specific regions. However these paradigms present two key limitations: (1) generalization across regions with different geographical locations and spatial extents, and (2) filtering relevant global information to guide regional prediction. To address these challenges, we propose ARGO, a regional--global joint method for region-flexible weather forecasting. To support regions with varying locations and spatial extents, ARGO combines Geo-aware Position Encoding (GaPE), random regional sampling, and an auxiliary alignment loss to learn transferable forecasting patterns and compatible geographical representations. To filter global information, a Global Token Router (GTR) selects relevant nearby and remote tokens while retaining broad global context, followed by latent-space cross-attention for regional--global fusion. Experiments at 0.25° resolution show that ARGO outperforms state-of-the-art baselines in regional forecasting and generalizes across different regions without retraining from scratch."
+      "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-TXTPR-000061",
+      "source": "NASA EONET",
+      "category": "Natural event",
+      "publishedAt": "2026-12-15T16:30:00Z",
+      "summary": "Wildfires"
     },
     {
-      "title": "Fact-Checking in Türkiye: A Large-Scale Computational Analysis of Institutional Practices and Content",
-      "url": "https://arxiv.org/abs/2612.28775v2",
-      "source": "arXiv",
-      "category": "Research preprint",
-      "publishedAt": "2026-12-17T14:24:01Z",
-      "summary": "Fact-checking is an increasingly prominent public-interest practice, yet systematic evidence on the content and practices of fact-checkers remains limited. This study examines the Turkish fact-checking ecosystem by comparing signatories of the International Fact-Checking Network (IFCN), non-signatories, and the state-run Centre for Countering Disinformation (DMM), with English-language IFCN and/or EFCSN members as a reference group, using 136,688 claim-level records (18,576 of them Turkish). Combining metadata analysis with full-text natural language processing, including manually validated multilingual claim matching and cross-lingual topic modelling, it examines publication patterns, verdicts, claim overlap, topics, actors, language, tone, and verification depth, and whether group differences persist after accounting for topic and year. The two Turkish independent groups share similar agendas but differ in how finely they classify claims: non-signatories classify 98% of substantively labelled claims as false, whereas IFCN signatories, largely Teyit, also publish manipulation types, so 39% of their ratings, false in their own labels, are classed as misleading. Organisations largely agree on rejecting matched claims, as most claims are rejected, and differ mainly in this finer classification. The DMM stands apart through brief refutations, uniformly false verdicts, and a narrower, less diverse topical agenda. Claim overlap is limited, while the Turkish independent groups respond rapidly to major domestic events such as the Kahramanmaras earthquakes and the 2023 general elections. Most contrasts remain similar after adjustment for topic and year, although differences in readability and tone are not consistent within groups. Given the small number of organisations per Turkish group, the findings are descriptive and do not establish causal effects of IFCN membership or institutional type."
+      "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000011",
+      "source": "NASA EONET",
+      "category": "Natural event",
+      "publishedAt": "2026-12-15T13:49:00Z",
+      "summary": "Wildfires"
     },
     {
-      "title": "Equation recovery for a simple soft glass system",
-      "url": "https://arxiv.org/abs/2612.28752v1",
-      "source": "arXiv",
-      "category": "Research preprint",
-      "publishedAt": "2026-12-17T14:14:16Z",
-      "summary": "Soft glasses exhibit a rich variety of behaviours and, amongst others, can present dynamics under forcing which are similar to that of earthquakes. Currently there are many different ways to model these soft glasses, including a stochastic differential equation (SDE) which we are focussing on here. Using a slightly modified version of the Langevin regression framework, we show that we are able to recover SDEs for the relevant order parameter of soft glasses. We present results for cases of various levels of (imposed) stress, additive noise, and multiplicative noise in the system. In particular we show the strong forecasting power of the recovered equations, and relate this to risk forecasting in terms of probability densities for the size of the plastic events occurring in the soft glasses. We finally present results for the equation recovery for observables obtained from a Lattice Boltzmann simulation of a soft glass, where the underlying SDE is unknown."
+      "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000020",
+      "source": "NASA EONET",
+      "category": "Natural event",
+      "publishedAt": "2026-12-15T13:49:00Z",
+      "summary": "Wildfires"
     },
     {
-      "title": "Unsupervised Representation Learning for Precipitation-Driven Insurance Risk",
-      "url": "https://arxiv.org/abs/2612.28343v1",
-      "source": "arXiv",
-      "category": "Research preprint",
-      "publishedAt": "2026-12-17T10:24:13Z",
-      "summary": "Rainfall is a major driver of both insured and uninsured losses worldwide, with flood-related damage in Europe alone amounting to $11 billion in 2024. These losses are expected to increase due to ongoing urbanization and the intensifying effects of climate change. In order to provide accurate risk estimates, previous research has shown that it is beneficial to include hydrological and meteorological conditions as well as unstructured data in the form of street view imagery. We extend this line of work by providing a recipe for integrating both structured and unstructured building attributes, hydrological data, meteorological data, and beyond. Our work builds upon a recent advancement in self-supervised learning and our approach requires comparatively little structured data. Our approach achieves competitive results when applied to a Danish insurance dataset."
+      "title": "Prescribed Fire BRR Middle Bayou RX, Brazoria, Texas",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000040",
+      "source": "NASA EONET",
+      "category": "Natural event",
+      "publishedAt": "2026-12-15T13:48:00Z",
+      "summary": "Wildfires"
     },
     {
-      "title": "IIT Patna at \"ICPR 2026 Competition on Beyond Visible Spectrum: AI for Agriculture 2026\"",
-      "url": "https://arxiv.org/abs/2612.28273v1",
-      "source": "arXiv",
-      "category": "Research preprint",
-      "publishedAt": "2026-12-17T09:43:18Z",
-      "summary": "The competition \"Beyond Visible Spectrum: AI for Agriculture 2026\" focused on leveraging multimodal and multispectral remote sensing data for automated crop disease recognition. We participated in both competition tasks with three independent solution frameworks, two for Task 1 and one for Task 2. Task 1, \"Automated Multimodal Crop Disease Diagnosis from Multimodal Remote Sensing Imagery,\" involved crop disease recognition from co-registered RGB, multispectral, and hyperspectral UAV imagery. Two of our submitted solutions, represented by the teams 21XA Soumyajyoti Mohanta and IITP_CV_1, achieved 1st and 3rd positions, respectively, on the final Task 1 leaderboard. These solutions explored complementary strategies, including temperature-calibrated multimodal ensemble fusion with physical modeling and optimal transport, and multimodal deep representation learning with hard-voting ensembles. Task 2, \"Boosting Automatic Crop Diseases Classification Using Sentinel Satellite Data and Self-Supervised Learning,\" addressed crop disease classification from multispectral Sentinel satellite imagery. Our third solution, submitted by IITP CV TEAM 9, employed a hierarchical classification framework based on a pretrained Swin Transformer, combining a parent classifier with specialized child classifiers to address fine-grained class confusion, and achieved 10th position on the final Task 2 leaderboard. This report provides a concise overview of the three approaches, their underlying methodologies, and their competition results, highlighting the effectiveness of multimodal fusion, spectral representation learning, ensemble methods, and hierarchical classification for agricultural disease recognition."
+      "title": "Wildfire Marsh 2, Yuma, Arizona",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-AZCRD-001093",
+      "source": "NASA EONET",
+      "category": "Natural event",
+      "publishedAt": "2026-12-11T07:03:00Z",
+      "summary": "17 Miles N from Yuma, AZ · Wildfires"
     },
     {
-      "title": "Latent Diffusion with a Detail Prior for Continuous Remote Sensing Super-Resolution",
-      "url": "https://arxiv.org/abs/2612.27968v1",
-      "source": "arXiv",
-      "category": "Research preprint",
-      "publishedAt": "2026-12-17T05:50:34Z",
-      "summary": "Continuous super-resolution reconstructs a remote sensing image on a user-selected grid, where narrow gaps and repeated boundaries may occupy only a few pixels in the observation. A latent diffusion model can generate plausible detail at these scales, but the interpolated input provides little guidance about where individual edges should fall. We propose high-frequency prior-guided latent diffusion (HFPLD), which uses one learned detail prior to guide both latent generation and image reconstruction. A neural operator first predicts an image on the target grid from the low-resolution observation, and a lightweight adapter encodes this prediction to condition four reverse diffusion steps. The reconstruction branch receives the same prior on the input grid and combines its features with the decoded latent at the requested scale. Trained on AID and applied directly to DOTA and DIOR, HFPLD achieves the lowest learned perceptual image patch similarity (LPIPS) in all 24 dataset and scale combinations and the lowest Fréchet inception distance (FID) in 20 among the continuous methods evaluated. At eightfold magnification on AID, it reduces FID from 69.08 to 52.25 and LPIPS from 0.408 to 0.359 relative to the latent diffusion baseline LDCSR."
+      "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-WACOF-001073",
+      "source": "NASA EONET",
+      "category": "Natural event",
+      "publishedAt": "2026-12-10T11:47:00Z",
+      "summary": "  · Wildfires"
     },
     {
-      "title": "What Does Topography Tell a Flood Map Downscaling Model? An Empirical Study of Topographic Guidance",
-      "url": "https://arxiv.org/abs/2612.27768v1",
-      "source": "arXiv",
-      "category": "Research preprint",
-      "publishedAt": "2026-12-17T02:20:46Z",
-      "summary": "Simulating accurate, high-resolution flood maps with hydrodynamic models on fine grids is computationally expensive and time-consuming for large catchments. A cheaper and faster alternative is to simulate the flood on a coarse grid and then apply flood map downscaling, which refines the resulting flood maps onto a fine grid. To address the ill-posedness of the refinement, flood map downscaling should be formulated as a guided super-resolution problem, with the fine-grid topography as the guidance. However, most of the recent studies simply incorporate the fine-grid topography and fuse it with the coarse-grid flood map at a single scale. What the topography tells a flood map downscaling model remains poorly understood. Therefore, we conduct an empirical study of topographic guidance on a public benchmark. We first compare, to our knowledge, all open-source flood map downscaling models. With the strongest of them, the Topography-Guided Progressive Focused Transformer (TG-PFT), we remove and perturb the topographic features, vary the fusion strategy of the fine-grid topography, and evaluate the model under rainfall outside the training distribution and in an unseen catchment. Results show that topographic guidance improves the prediction of the flood extent and the water depths, with most of this improvement provided by the digital elevation model (DEM). Fusing the fine-grid topography at every scale from the coarse to the fine grid outperforms fusing it at a single scale or omitting it altogether. The advantage of this multi-scale topographic guidance over single-scale fusion increases with the downscaling factor. Furthermore, topographic guidance improves out-of-distribution generalization and cross-catchment transferability. Our code will be made publicly available."
+      "title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-WACOF-001077",
+      "source": "NASA EONET",
+      "category": "Natural event",
+      "publishedAt": "2026-12-08T12:38:00Z",
+      "summary": "Wildfires"
     },
     {
-      "title": "When is a Hawkes process a Cox process?",
-      "url": "https://arxiv.org/abs/2612.26908v1",
-      "source": "arXiv",
-      "category": "Research preprint",
-      "publishedAt": "2026-12-16T16:32:40Z",
-      "summary": "Hawkes gave an example of a self-exciting process with the same second-order properties as a doubly stochastic Poisson process. We ask when the two descriptions give the same law. For a stationary linear Hawkes process with a positive background rate and a continuous nonnegative subcritical kernel, this happens precisely for an exponential response or a zero kernel. The distinction can be tested from event times alone. We construct a sequence of tests of the Cox hypothesis with finite-sample size control and pointwise consistency against mixing alternatives outside the Cox class. The count configurations used for testing matter. For the modified Omori response the process is not Cox, yet the two times in a window containing exactly two arrivals are, in random order, a mixture of independent identically distributed draws. This restriction can fail when magnitudes are recorded. We examine the power of low-order tests and apply them to the Southern California earthquake catalogue."
+      "title": "Prescribed Fire RX - Race Piles, Rio Grande, Colorado",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-CORGF-001966",
+      "source": "NASA EONET",
+      "category": "Natural event",
+      "publishedAt": "2026-12-08T11:07:00Z",
+      "summary": "Wildfires"
     },
     {
-      "title": "Forget the Flames: Machine Unlearning for Fire Detection",
-      "url": "https://arxiv.org/abs/2612.26524v1",
-      "source": "arXiv",
-      "category": "Research preprint",
-      "publishedAt": "2026-12-16T13:02:40Z",
-      "summary": "The use of Artificial Intelligence (AI) in aerial fire detection systems has become increasingly important for early warning against wildfires. However, the datasets used to train these systems may contain outdated or low-quality samples that degrade model performance over time. Removing the influence of such data typically requires retraining the entire model, which can be computationally expensive. To address this problem, Machine Unlearning (MU) has emerged as an alternative, allowing models to forget specific training data while maintaining good performance. This work explores the application of Projected-Gradient Unlearning (PGU) to sample and class unlearning scenarios for fire detection, using the FLAME2 dataset and comparing with a CIFAR-10 baseline. Results show that after unlearning, PGU achieves promising results on the FLAME2 dataset across model utility, unlearning efficiency, and forgetting quality metrics. This demonstrates the potential of unlearning approaches applied to fire detection systems."
+      "title": "Karangtang Volcano, Indonesia",
+      "url": "https://volcano.si.edu/volcano.cfm?vn=267020",
+      "source": "NASA EONET",
+      "category": "Natural event",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "summary": "Volcanoes"
     },
     {
-      "title": "GeoVerdict: Image Geolocalization as Dynamic Evidential Argumentation with Vision-Language Agents",
-      "url": "https://arxiv.org/abs/2612.26261v1",
-      "source": "arXiv",
-      "category": "Research preprint",
-      "publishedAt": "2026-12-16T09:57:32Z",
-      "summary": "Image geolocalization, inferring where a photograph was taken from its visual content alone, underpins news verification, open-source intelligence, and disaster response. The task is hardest on scenes with no landmark, where the answer must be assembled from small, scattered, and partly conflicting clues. Vision-language models (VLMs) process such scenes in a single inference pass: tiny clues go unnoticed, conflicts are never explicitly weighed, and an early wrong guess steers all later output. We propose GeoVerdict, a training-free framework that instead treats geolocalization as dynamic evidential argumentation: observations extracted from magnified image regions serve as arguments that support or refute candidate locations and are ranked against one another when they clash. A location becomes the verdict only by surviving adjudication against every recorded counter-argument. A Cognitive State Graph records the arguments and their relations, and deterministic graph diagnostics route each open issue that still blocks a verdict to the VLM agent equipped to resolve it. We further release GeoVerdict-Bench, a leakage-controlled benchmark of 400 landmark-free images with conflicting clues. On it, GeoVerdict lifts the 1-km accuracy of an open-source backbone from 0.5% to 5.8%, an 11.5times gain and 3.2times the accuracy of the strongest dedicated geolocalization baseline, and reaches 9.8% with a stronger proprietary backbone; it also reduces geodesic error on 78.5% of the images relative to direct prompting of the same backbone."
+      "title": "Prescribed Fire BRR FY 27 Butterfly RX, Brazoria, Texas",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000444",
+      "source": "NASA EONET",
+      "category": "Natural event",
+      "publishedAt": "2026-12-07T09:39:00Z",
+      "summary": "Wildfires"
     },
     {
-      "title": "Multivariate ScoringBench: Benchmarking Multivariate Joint Distributional Regression",
-      "url": "https://arxiv.org/abs/2612.28489v1",
-      "source": "arXiv",
-      "category": "Research preprint",
-      "publishedAt": "2026-12-16T09:28:12Z",
-      "summary": "Tabular foundation models (TFMs) such as TabPFN and TabICL give strong univariate probabilistic predictions. Many applications, however, depend on the joint distribution of several targets: the risk that two rivers flood together, or that several assets lose value at once. Predicting each target separately ignores this dependence. Benchmarks that score each target with a univariate scoring rule, such as the continuous ranked probability score (CRPS), cannot detect it, because any forecast with correct marginals attains the optimal expected score. We introduce Multivariate ScoringBench, a benchmark of real-world multi-target tabular datasets, each screened for conditional dependence between its targets. It scores joint forecasts with the Energy, Variogram, and Dawid-Sebastiani Scores and the conditional CRPS. No released TFM natively predicts a joint distribution, so we provide two wrappers that turn any univariate model into a joint sampler: copula sampling and permutation-ensembled autoregressive chaining. For each investigated TFM and every target dimension, chaining ranks ahead of independent prediction under the Variogram Score and the conditional CRPS, and the composed TFMs rank ahead of two natively multivariate baselines. Finally, the Energy and Variogram Scores only partly agree on how they rank models, so no single score is enough to evaluate joint forecasts."
+      "title": "Prescribed Fire RX UPPER SHIRTS, Boise, Idaho",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-IDSWS-001366",
+      "source": "NASA EONET",
+      "category": "Natural event",
+      "publishedAt": "2026-12-07T09:36:00Z",
+      "summary": "Wildfires"
     },
     {
-      "title": "Level-Aware Consistent Multilevel Map Translation From Satellite Imagery",
-      "url": "https://arxiv.org/abs/2612.26200v1",
-      "source": "arXiv",
-      "category": "Research preprint",
-      "publishedAt": "2026-12-16T09:16:13Z",
-      "summary": "With the rapid development of remote sensing technology, we can get high-quality remote sensing images. They contain rich cartographic information and make it possible to translate remote sensing images into maps quickly and conveniently by using the deep learning technique. However, existing methods either only focus on the generation of single-level remote sensing images to maps, or do not fully consider the challenges of the generation of multi-level remote sensing images to maps and tackle them. In this paper, we propose a novel level-aware fusion network for the remote sensing based multi-level map generation task. The proposed method aims to tackle three challenges of this task, including the large domain gap, level-dependent content differences, and main content consistency. To deal with the large domain gap, we propose to generate maps in a coarse-to-fine way. Specifically, we first employ a map element extractor to extract the main geographic element feature from remote sensing images, which is helpful to keep the main content consistency. Secondly, we take a variety of information as inputs to improve the result of a render generator. The remote sensing image, level label, and feature are fed together into a render generator to generate the preliminary map. Thirdly, we design a level classifier to further explore the different levels of the map, which can well keep the level-dependent content differences. Finally, we design a multi-level fusion generator to generate a consistent multi-level map from the multi-level preliminary map, which further ensures the main content consistency. In addition, we collect a high-quality multi-level dataset for this task. Experimental results show that the proposed method provides substantial improvements over the current state-of-the-art map generation methods in terms of both objective metric and visual quality."
+      "title": "Iceberg A83",
+      "url": "https://earthobservatory.nasa.gov/images/152848/antarctic-ice-shelf-spawns-iceberg-a-83",
+      "source": "NASA EONET",
+      "category": "Natural event",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "summary": "Sea and Lake Ice"
     },
     {
-      "title": "DeepRisk: An end-to-end AI framework linking climate model output to asset-level infrastructure risk",
-      "url": "https://arxiv.org/abs/2612.26174v1",
-      "source": "arXiv",
-      "category": "Research preprint",
-      "publishedAt": "2026-12-16T08:57:06Z",
-      "summary": "Climate risk assessments for infrastructure chain a climate model, a downscaling method, and a damage model, where each component is validated on its own. Whether this guarantees a reliable risk estimate remains untested. Here, we introduce DeepRisk, an end-to-end framework that projects climate model outputs to about 25~km with a diffusion model and to about 3~km over the contiguous United States with a Transformer-based regression model, and to heat and pluvial-flood risk for the roads, bridges, and railways of Galveston County, Texas, where precipitation is converted to inundation depth by a physics-based hydrodynamic flood model. We apply it to the physics-based Community Earth System Model and to two artificial intelligence climate emulators, LUCIE-3D and ACE2, under control forcing and a uniform 4~K increase in sea surface temperature. Under control forcing, the downscaled temperature fields of all models agree with reanalysis and the heat-risk estimates agree with each other. Yet under ocean warming, with identical downscaling and risk models, the physics-based model warms the region, one emulator barely responds, and the other cools. The change in expected downtime differs in sign across models for both hazards, while a regional precipitation bias in one emulator grows into a sixfold difference in baseline flood risk. Differences that are small or invisible in each component are amplified along the chain. Component-level accuracy therefore does not determine the accuracy of a risk estimate, and climate risk pipelines must be evaluated end to end, on the asset-level quantity that informs the decision."
+      "title": "Prescribed Fire NP RX - KALISPEL MOON TS, Pend Oreille, Washington",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-WACOF-001072",
+      "source": "NASA EONET",
+      "category": "Natural event",
+      "publishedAt": "2026-12-03T12:56:00Z",
+      "summary": "Wildfires"
     },
     {
-      "title": "Site-specific seismic ground-motion prediction at Kashiwazaki-Kariwa using transfer-learned Fourier neural operators",
-      "url": "https://arxiv.org/abs/2612.25808v1",
-      "source": "arXiv",
-      "category": "Research preprint",
-      "publishedAt": "2026-12-16T03:11:52Z",
-      "summary": "Accurate prediction of earthquake ground motion in complex geology is required for the seismic safety assessment of nuclear facilities. Three-dimensional physics-based simulations provide high-fidelity outputs, but their cost limits the ensembles needed for uncertainty quantification. This work uses a multiple-input Fourier neural operator as a surrogate for three-component free-surface velocity at the Kashiwazaki-Kariwa Nuclear Power Plant, Japan. The operator is pretrained on a database of horizontally layered media and fine-tuned on a database of 1000 spectral-element simulations of the folded geology of the site, in which the geological model, layer velocities, interface shape, and source parameters vary. On the held-out test set, fine-tuning on 800 simulations raises the phase goodness-of-fit score from good to excellent, from 6.24 to 8.93 out of 10, and the envelope score from 6.19 to 7.68. Training the same network from scratch on these 800 simulations remains below these scores. Chained fine-tuning reduces the number of new folded simulations. Its first stage uses 800 simulations of one reference geology that have already been generated, and about 100 new simulations of the full folded database then reach the envelope level obtained by direct fine-tuning with 800 simulations. The two protocols meet once that folded set is large. Within the band resolved by the mesh, the surrogate supplies ensembles for site-response studies at a small fraction of the simulation cost."
+      "title": "Prescribed Fire RED - Left Fork RX, Leslie, Kentucky",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-KYDBF-260340",
+      "source": "NASA EONET",
+      "category": "Natural event",
+      "publishedAt": "2026-12-02T16:21:00Z",
+      "summary": "Wildfires"
     },
     {
-      "title": "In situ evidence for the physical outer boundary of the solar corona from Parker Solar Probe",
-      "url": "https://arxiv.org/abs/2612.25543v1",
-      "source": "arXiv",
-      "category": "Research preprint",
-      "publishedAt": "2026-12-15T21:59:07Z",
-      "summary": "The outer boundary of the solar corona is conventionally defined by the Alfvén surface, the region (more complex than a simple surface) where the solar wind speed becomes greater than the Alfvén speed. This region, however, does not show fundamental changes in the characteristics of the solar wind or its embedded fluctuations. Here we show, using Parker Solar Probe data, that a region exists where the plasma and magnetic field fluctuation characteristics appear to change abruptly. Surveying Parker Solar Probe encounters 8 to 27, Alfvénic fluctuations are found to be in two distinct states. Close to the Sun, their energy is concentrated near 6.5 mHz (~2.5 minutes), consistent with remote sensing observations in the lower corona, and the 1/f range is absent. Farther out, the energy has spread into the 1/f range of solar-wind turbulence and signatures of any characteristic launch frequency appear to be lost. In 17 of 20 encounters the probe passes between the two states abruptly, at a median of 18 solar radii, close to but not at the Alfvén surface, even within a single coronal hole. We interpret this change as the crossing of a physical boundary, the coronal boundary, within which the plasma still carries the signal of its source."
+      "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-ALALF-000541",
+      "source": "NASA EONET",
+      "category": "Natural event",
+      "publishedAt": "2026-12-02T08:15:00Z",
+      "summary": "Wildfires"
     },
     {
-      "title": "Robust stochastic optimization for staged road restoration and post-disaster relief transportation",
-      "url": "https://arxiv.org/abs/2612.25413v1",
-      "source": "arXiv",
-      "category": "Research preprint",
-      "publishedAt": "2026-12-15T19:51:39Z",
-      "summary": "Post-disaster relief performance depends critically on road network capacity, making the restoration of damaged links essential to transportation resilience. Existing studies, however, oversimplify repair processes or prematurely incorporate unavailable capacity into early-response decisions, often yielding infeasible plans. We propose a disaster-level robust stochastic model integrating pre-disaster preparedness, pre-restoration dispatch, repair-material staging, road restoration, and follow-up service along a causal response timeline. Post-restoration road capacity is governed by staged repair-material flow and node-level allocation constraints, ensuring that each staged unit supports at most one link and restored capacity serves follow-up transportation only after repair requirements are satisfied. The stochastic component captures fixed or interval disaster-severity probabilities, while the robust component characterizes level-dependent uncertainties in road availability, travel-time-related transport cost, and residual repair requirements over finite scenario sets. We develop an exact nested decomposition algorithm that iteratively refines a restricted master and establishes optimality via complete scenario-set evaluation. Numerical experiments confirm that omitting restoration chronology or material conservation yields invalid plans. Relative to deterministic and mean-severity baseline cases, the proposed design ensures critical supply, lowers tail recourse costs, and exhibits more gradual service degradation under intensifying disasters, while incurring substantially lower preparedness costs than a pooled robust policy. Operational sensitivity analyses further guide preparedness and restoration policy."
+      "title": "Prescribed Fire Ruby Springs RX, Harney, Oregon",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-ORBUD-002761",
+      "source": "NASA EONET",
+      "category": "Natural event",
+      "publishedAt": "2026-12-01T10:16:00Z",
+      "summary": "Wildfires"
     },
     {
-      "title": "Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations",
-      "url": "https://arxiv.org/abs/2612.25373v1",
-      "source": "arXiv",
-      "category": "Research preprint",
-      "publishedAt": "2026-12-15T19:20:02Z",
-      "summary": "Canadian wildfires pose a growing threat to ecosystems, communities, and infrastructure, highlighting the need for reliable spatial predictions of wildfire risk. While process-based simulators (such as BurnP3/BurnP3+) are widely used for long-term hazard assessment, they are not designed to forecast interannual variations in observed fire activity. In this work, we develop a national-scale, 100~m resolution data-driven AI model, trained on observed burned areas rather than simulator outputs, that predicts next-year wildfire burn probability from forest structure, fire history, human influence, and pre-season weather. We evaluate the model against process-based simulators in two out-of-sample settings: spatial holdout testing on the 2023 and 2025 fire seasons against the national BurnP3 map, and a retrospective forecast on the 2026 fire season against the latest BurnP3+ map. In both, the data-driven model concentrates more of the observed burned area in its highest-ranked pixels than the simulator, achieving a mean AUC-PR lift (over a random baseline) of 2.07 versus 1.44 in geographically held-out regions for 2023 and 2025, and 5.2 versus 3.4 across $544$ million pixels nationally for 2026. However, predictive skill drops in held-out regions relative to training regions and varies substantially across provinces. Moreover, both approaches underestimate total burned area in 2026. These findings demonstrate the potential of training data-driven models for annual wildfire risk prediction while highlighting their complementary role alongside process-based simulators for long-term hazard assessment."
+      "title": "Prescribed Fire BRR FY27 Bermuda Triangle RX, Brazoria, Texas",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000438",
+      "source": "NASA EONET",
+      "category": "Natural event",
+      "publishedAt": "2026-12-01T08:58:00Z",
+      "summary": "Wildfires"
     },
     {
-      "title": "Open-Vocabulary Oriented Object Detection in Remote Sensing Imagery via Consistency-Guided Incomplete Annotation Handling",
-      "url": "https://arxiv.org/abs/2612.31071v1",
-      "source": "arXiv",
-      "category": "Research preprint",
-      "publishedAt": "2026-12-15T15:43:12Z",
-      "summary": "Open-vocabulary object detection (OVD) enables dynamic category specification via text prompts, providing a flexible paradigm for remote sensing applications. However, OVD requires large-scale training data with broad category coverage, motivating multi-source joint training. Integrating multi-source remote sensing datasets remains challenging due to heterogeneity in annotation formats, image dimensions, and category terminology, as well as incomplete annotations that induce conflicting supervision from unannotated objects. Furthermore, the limited granularity of cross-modal alignment impedes fine-grained category discrimination. To address these issues, this study proposes Geo-DINO for open-vocabulary oriented object detection in remote sensing imagery. First, a unified data organization and training strategy integrates selective horizontal-to-oriented box conversion, category prompt expansion, and dynamic resolution with dynamic batching, enabling efficient joint training while preserving spatial details. Second, a consistency-guided missing-annotation handling strategy operates without auxiliary teacher models. Cross-layer prediction consistency mines suspected unannotated objects online and suppresses erroneous negative supervision, while cross-epoch stability filtering converts these candidates into supplementary annotations for self-training. Third, a phrase-level visual-semantic alignment mechanism elevates supervision from local tokens to holistic category phrases and fuses token and phrase scores for inference reranking, enhancing fine-grained discrimination. Experiments on 11 remote sensing datasets show that Geo-DINO achieves highly competitive accuracy compared with existing OVD methods. Zero-shot evaluations on four unseen datasets further validate its robust generalization capability. Code and models are available at https://github.com/jilinxia0825/Geo-DINO."
+      "title": "Yasur Volcano, Vanuatu",
+      "url": "https://volcano.si.edu/volcano.cfm?vn=257100",
+      "source": "NASA EONET",
+      "category": "Natural event",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "summary": "Volcanoes"
     },
     {
-      "title": "Random Forest Based Classification of Phase, Neutral, and Ground Faults in Multi-Grounded Four-Wire Distribution Feeders",
-      "url": "https://arxiv.org/abs/2612.24666v1",
-      "source": "arXiv",
-      "category": "Research preprint",
-      "publishedAt": "2026-12-15T15:25:34Z",
-      "summary": "This paper presents a return-path-sensitive artificial intelligence (AI) framework for fault classification in multi-grounded, three-phase four-wire medium-voltage distribution feeders. Conventional protection analytics typically group line-to-ground (L-G) and line-to-neutral (L-N) faults as ground faults despite their distinct neutral-current and return-path characteristics. A PSCAD/EMT model of a North Carolina distribution feeder explicitly represents the neutral conductor, pole grounding resistances, unbalanced phase loads and center-tapped transformers. EMT simulations systematically vary feeder operating conditions, phase-load imbalance, and fault resistance to generate a comprehensive fault dataset. Current measurements are collected at multiple locations corresponding to actual field sensors and processed into engineered features to enhance the classification performance of a Random Forest model. The classifier distinguishes all considered fault types, including L-G and L-N faults, achieving an overall accuracy of 98.9%, with all single-line L-G and L-N faults correctly classified. These results demonstrate that L-N faults are observable and distinguishable in explicitly modeled four-wire feeders and should be treated as distinct events in protection and operational analytics. An online fault-diagnosis tool is developed using the trained AI model to classify feeder faults in real time from measured current signatures. By distinguishing L-G and L-N events, the proposed tool provides operators with return-path-sensitive fault identification beyond conventional ground-fault classification. This capability supports accurate event interpretation, efficient crew dispatch, targeted inspection of neutral and grounding infrastructure, faster outage restoration, and early recognition of hazardous fault conditions, thereby contributing to wildfire-risk mitigation and enhanced public safety."
+      "title": "Wildfire Dugger, Cleburne, Alabama",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-ALALF-000537",
+      "source": "NASA EONET",
+      "category": "Natural event",
+      "publishedAt": "2026-11-25T10:43:00Z",
+      "summary": "5 Miles SE from Piedmont, AL · Wildfires"
     },
     {
-      "title": "Agentic visual retrieval-augmented generation for evidence-grounded land-use characterization",
-      "url": "https://arxiv.org/abs/2612.24630v1",
-      "source": "arXiv",
-      "category": "Research preprint",
-      "publishedAt": "2026-12-15T15:04:35Z",
-      "summary": "Vision language models (VLMs) perform well at interpreting satellite and remote sensing imagery for tasks such as land use classification, infrastructure identification, and environmental monitoring. However, they remain prone to plausible but unsupported claims. Such hallucinations are especially problematic in geospatial analysis, where unsupported interpretations can affect environmental monitoring, urban planning, disaster response, and resource management. Visual Retrieval Augmented Generation (Visual RAG) improves grounding by retrieving relevant reference images, but retrieval is typically performed once, with no check of whether the retrieved evidence actually supports the generated claims. To address this limitation, we propose Agentic Visual RAG, a software framework that retrieves similar reference images, conditions a VLM's geospatial interpretation on the class labels of those neighbors, and verifies the remaining claims against the query image and the retrieved evidence in an iterative verify and revise loop. The loop identifies insufficient or contradictory statements and gathers additional evidence when uncertainty remains. This workflow mirrors how geospatial analysts compare reference imagery, weigh alternative interpretations, and revise conclusions as new evidence becomes available. We evaluate the framework on the UC Merced Land Use Dataset with four vision language backbones (LLaVA-v1.6-Mistral-7B, Qwen3-VL-2B, Qwen3-VL-8B, Qwen3-VL-8B-Thinking), comparing it with direct VLM inference and an agentic ablation without image retrieval in terms of task accuracy, hallucination ratio, and retrieval effectiveness. This work contributes to reliable, transparent, and evidence grounded AI systems for geospatial characterization and broader scientific image analysis."
+      "title": "Krakatau Volcano, Indonesia",
+      "url": "https://volcano.si.edu/volcano.cfm?vn=262000",
+      "source": "NASA EONET",
+      "category": "Natural event",
+      "publishedAt": "2026-11-25T00:00:00Z",
+      "summary": "Volcanoes"
     },
     {
-      "title": "Product-Level RPC Refinement from Sparse Local Bundle Adjustment for High-Resolution Remote Sensing Imagery",
-      "url": "https://arxiv.org/abs/2612.24485v1",
+      "title": "Wildfire Bagley, Lafayette, Mississippi",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-MSMNF-000751",
+      "source": "NASA EONET",
+      "category": "Natural event",
+      "publishedAt": "2026-11-24T10:44:00Z",
+      "summary": "11 Miles NE from Oxford, MS · Wildfires"
+    },
+    {
+      "title": "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-WIWIS-RX3541",
+      "source": "NASA EONET",
+      "category": "Natural event",
+      "publishedAt": "2026-11-24T08:15:00Z",
+      "summary": "Wildfires"
+    },
+    {
+      "source": "WMO SWIC · Iran Meteorological Organization",
+      "category": "Official weather warning",
+      "title": "Yellow Marine Weather Warning NO.79",
+      "url": "https://cap-sources.s3.amazonaws.com/ir-irimo-en/2026-10-22-07-30-31.xml",
+      "publishedAt": "Thu, 22 Oct 2026 07:30:31 +0000",
+      "summary": "Increasing wind speed 20-24KTS and wave height 1 to 1.5m in coastal areas and offshore area"
+    }
+  ],
+  "sources": [
+    {
+      "source": "USGS Earthquake Hazards Program",
+      "status": "ok",
+      "received": 12,
+      "added": 12
+    },
+    {
       "source": "arXiv",
-      "category": "Research preprint",
-      "publishedAt": "2026-12-15T13:41:16Z",
-      "summary": "Bundle adjustment is commonly used to refine Rational Polynomial Coefficients (RPCs) in optical satellite imagery. However, the large size of modern satellite products makes exhaustive correspondence extraction across the full image footprint computationally expensive, particularly when using modern learned matchers. Processing products as a dense collection of smaller crops makes individual matching problems tractable, but still requires correspondence extraction throughout the image footprint. Moreover, inaccurate initial RPCs and challenging viewing geometries can result in poor overlap between corresponding crops, further complicating local matching. In this work, we propose a spatially sparse RPC refinement framework that recovers a single corrected RPC model for each satellite product without requiring exhaustive correspondence extraction. We first estimate a global shift-and-scale correction to improve cross-product alignment and ensure sufficient overlap between local regions. Bundle adjustment is then performed independently at a sparse set of spatial locations. We reconcile the gauge ambiguity between the resulting local solutions to obtain spatially consistent geometric corrections, providing a single refined RPC model for each product. Experiments demonstrate that our method handles inaccurate initial RPCs and challenging viewing geometries while achieving accuracy comparable to dense crop-based refinement with a $2.5\\times$ reduction in runtime. Our code is available at \\textcolor{blue}{\\hyperlink{https://github.com/AMIAD-Research/sat-bundleadjust/} {https://github.com/AMIAD-Research/sat-bundleadjust/}}."
+      "status": "ok",
+      "received": 80,
+      "added": 45
+    },
+    {
+      "source": "WMO SWIC · Iran Meteorological Organization",
+      "status": "ok",
+      "received": 1,
+      "added": 1
+    },
+    {
+      "source": "NASA EONET",
+      "status": "ok",
+      "received": 35,
+      "added": 35
+    },
+    {
+      "source": "GDACS",
+      "status": "ok",
+      "received": 234,
+      "added": 25
     }
   ],
   "sourceErrors": [],
