@@ -40,10 +40,10 @@ const sources = [
 ];
 
 const opportunities = [
-  { type: "Research & funding", title: "EURAXESS — Research jobs and funding", detail: "European research careers, fellowships and mobility opportunities.", url: "https://euraxess.ec.europa.eu/jobs" },
-  { type: "PhD & postgraduate", title: "FindAPhD — Doctoral projects", detail: "Search doctoral projects by discipline, country and funding status.", url: "https://www.findaphd.com/" },
-  { type: "Scholarships", title: "DAAD — Scholarships database", detail: "Study and research funding opportunities in Germany and internationally.", url: "https://www.daad.de/en/studying-in-germany/scholarships/" },
-  { type: "International careers", title: "UN Careers", detail: "Professional, consultancy and internship opportunities across UN entities.", url: "https://careers.un.org/" }
+  { type: "Fully funded PhD · International applicants", title: "Loughborough — Uncertainty propagation in urban flood forecasting", detail: "3.5 years · October 2027 start · deadline 13 January 2027. GPU-accelerated flood modelling, uncertainty calibration and physics-informed AI. International funding listed; verify award conditions.", url: "https://www.lboro.ac.uk/study/postgraduate/research-degrees/phd-opportunities/uncertainty-propagation-urban-flood/" },
+  { type: "Fully funded PhD · International applicants", title: "Loughborough — Trustworthy AI for flood warning", detail: "3.5 years · October 2027 start · deadline 13 January 2027. Probabilistic forecasts, agentic AI, impact knowledge and emergency decision support.", url: "https://www.lboro.ac.uk/study/postgraduate/research-degrees/phd-opportunities/trustworthy-agentic-ai/" },
+  { type: "Fully funded PhD · Closing soon", title: "CSIC–UCM Madrid — AI prediction of extreme events", detail: "Four years · Spring 2027 start · deadline 31 December 2026 or until filled. AI weather prediction, extreme-event attribution and climate science. Confirm international eligibility with the host.", url: "https://bernatj.github.io/assets/pdf/PhD_offer_ADAPTX.pdf" },
+  { type: "Funding & doctoral search", title: "UCL Risk & Disaster Reduction — PhD funding", detail: "Doctoral funding routes across climate risk, early warning, earthquake risk, wildfire resilience and tsunami modelling. Check each studentship's nationality and fee-status rules.", url: "https://www.ucl.ac.uk/mathematical-physical-sciences/risk-disaster-reduction/study/phd-study/funding" }
 ];
 
 const feedItems = [
@@ -188,14 +188,34 @@ export default function Home() {
           <div className="hero-actions"><a className="button primary" href="#domains">{isFa ? "کاوش دانش" : "Explore knowledge"} <span>↗</span></a><a className="button secondary" href="#opportunities">{isFa ? "فرصت‌های تازه" : "Find opportunities"} <span>→</span></a></div>
           <div className="hero-meta"><span>01 / KNOWLEDGE</span><span>02 / SYSTEMS</span><span>03 / IMPACTS</span></div>
         </div>
-        <div className="hero-visual">
-          <div className="orbital orbit-a"></div><div className="orbital orbit-b"></div><div className="orbital orbit-c"></div>
-          <div className="earth"><div className="earth-grid"></div><div className="earth-core"></div><span className="earth-label label-one">RISK</span><span className="earth-label label-two">DATA</span><span className="earth-label label-three">RESILIENCE</span></div>
-          <div className="visual-caption"><span className="live-dot"></span> CONNECTING KNOWLEDGE TO ACTION</div>
+        <div className="hero-visual hero-photo">
+          <img className="hero-image" src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-trio-of-tropical-cyclones-in-the-pacific/pacificstorms_epic_20260901_lrg.jpg?crop=faces%2Cfocalpoint&fit=clip&h=1598&w=1598" alt="NASA EPIC satellite view of three tropical cyclones over the Pacific Ocean" />
+          <div className="hero-image-shade"></div>
+          <div className="hero-image-label"><span className="live-dot"></span><b>EARTH SYSTEM INTELLIGENCE</b><small>OBSERVE · MODEL · ANTICIPATE · REDUCE RISK</small></div>
+          <div className="visual-caption">IMAGE: NASA / DSCOVR-EPIC · 01 SEP 2026</div>
         </div>
       </section>
 
       <section className="ticker"><div className="ticker-inner"><span>NEWS & EVENTS</span><i>✳</i><span>ACADEMIC OPPORTUNITIES</span><i>✳</i><span>FRONTIER SCIENCE</span><i>✳</i><span>SYSTEMS THINKING</span><i>✳</i><span>KNOWLEDGE & IMPACTS</span><i>✳</i><span>TECHNOLOGY & TOOLS</span></div></section>
+
+      <section className="visual-showcase wrap">
+        <div className="showcase-heading"><div><div className="eyebrow">SCIENCE IN VIEW · EARTH OBSERVATION TO DECISION</div><h2>{isFa ? "فناوری‌هایی که زمین را قابل فهم می‌کنند" : "See the science behind risk."}</h2><p>{isFa ? "از داده‌های ماهواره‌ای و نقشه‌برداری مخاطرات تا دوقلوهای دیجیتال و تصمیم‌سازی تاب‌آور." : "From satellite observations and hazard mapping to digital twins and evidence-led resilience decisions."}</p></div><a className="text-link" href="./intelligence/">Explore research & technology ↗</a></div>
+        <div className="visual-card-grid">
+          <a className="visual-card visual-card-wide" href="https://www.copernicus.eu/en/media/image-day-gallery/floods-bundaberg-australia" target="_blank" rel="noreferrer">
+            <img src="https://www.copernicus.eu/system/files/styles/image_of_the_day/private/2026-03/image_day/20260313_Floods%20Australia.png?itok=2zFSuzFE" alt="Copernicus Sentinel satellite flood extent mapping in Bundaberg, Australia" loading="lazy"/>
+            <span className="visual-card-caption"><b>01 / EARTH OBSERVATION</b><strong>Satellite-based flood intelligence</strong><small>Copernicus · Sentinel · SAR mapping</small></span>
+          </a>
+          <a className="visual-card" href="https://science.nasa.gov/earth/earth-observatory/wildfire-maps-help-firefighters-in-real-time-154225/" target="_blank" rel="noreferrer">
+            <img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/154000/154225/castleberry_aviris_20250319_lrg.jpg?crop=faces%2Cfocalpoint&fit=clip&h=1250&w=1440" alt="NASA airborne infrared wildfire mapping" loading="lazy"/>
+            <span className="visual-card-caption"><b>02 / HAZARD INTELLIGENCE</b><strong>Thermal sensing & wildfire monitoring</strong><small>NASA · AVIRIS-3 · infrared data</small></span>
+          </a>
+          <a className="visual-card" href="https://cesium.com/blog/2024/05/01/cesium-releases-in-may-2024/" target="_blank" rel="noreferrer">
+            <img src="https://images.prismic.io/cesium/Zg3BwjskWekewCgR_TMG_TokyoDigitalTwin3DViewer.png?auto=compress%2Cformat&w=1999" alt="Cesium 3D city digital twin visualization" loading="lazy"/>
+            <span className="visual-card-caption"><b>03 / DIGITAL TWINS</b><strong>3D cities & critical infrastructure</strong><small>Cesium · 3D Tiles · geospatial systems</small></span>
+          </a>
+        </div>
+        <p className="image-credit">Visual sources: NASA Earth Observatory / DSCOVR-EPIC, Copernicus and Cesium. Images link to their original publishers.</p>
+      </section>
 
       <section id="domains" className="section wrap">
         <div className="section-head"><div><div className="eyebrow">01 — EXPLORE THE KNOWLEDGE LANDSCAPE</div><h2>{isFa ? "حوزه‌های دانشی" : "Explore the domains"}</h2><p>{isFa ? "یک ساختار یکپارچه برای دانش، فرصت‌ها، فناوری و اثرگذاری." : "A structured gateway to research, opportunities, technologies and real-world outcomes."}</p></div><div className="section-number">10 <small>DOMAINS</small></div></div>
