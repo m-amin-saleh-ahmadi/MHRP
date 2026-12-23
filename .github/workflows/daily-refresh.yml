@@ -7,6 +7,8 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: mhrp-daily-refresh
@@ -15,6 +17,9 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -35,3 +40,16 @@ jobs:
             git commit -m "chore: refresh daily intelligence feeds"
             git push
           fi
+      - name: Install website dependencies
+        run: npm install
+      - name: Build updated static website
+        run: npm run build
+        env:
+          GITHUB_PAGES: "true"
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: out
+      - name: Publish updated website
+        id: deployment
+        uses: actions/deploy-pages@v4
