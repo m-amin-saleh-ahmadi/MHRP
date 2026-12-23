@@ -48,6 +48,86 @@ const feedItems = [
   { category: "Knowledge", title: "PreventionWeb latest resources", detail: "Research, policy, practice and knowledge resources for disaster risk reduction.", source: "PreventionWeb", url: "https://www.preventionweb.net/" }
 ];
 
+const domainResources = {
+  courses: [
+    { name: "UN CC:e-Learn", area: "Climate and environmental learning", url: "https://unccelearn.org/" },
+    { name: "World Bank Open Learning Campus", area: "Development, resilience and disaster risk", url: "https://olc.worldbank.org/" },
+    { name: "WMO ETRP", area: "Meteorological and hydrological training", url: "https://etrp.wmo.int/" },
+    { name: "FEMA Independent Study", area: "Emergency management training", url: "https://training.fema.gov/is/" },
+    { name: "FAO eLearning Academy", area: "Food systems, climate and resilience", url: "https://elearning.fao.org/" }
+  ],
+  technology: [
+    { name: "NASA Earthdata", area: "Earth observation and remote sensing", url: "https://www.earthdata.nasa.gov/" },
+    { name: "Copernicus Data Space", area: "Satellite data and services", url: "https://dataspace.copernicus.eu/" },
+    { name: "ECMWF", area: "Weather prediction and climate data", url: "https://www.ecmwf.int/" },
+    { name: "NOAA", area: "Atmospheric, oceanic and hazard science", url: "https://www.noaa.gov/" },
+    { name: "ESA Earth Observation", area: "Earth observation missions", url: "https://www.esa.int/Applications/Observing_the_Earth" }
+  ],
+  software: [
+    { name: "QGIS", area: "Open-source geospatial analysis", url: "https://qgis.org/" },
+    { name: "GRASS GIS", area: "Geospatial modelling and analysis", url: "https://grass.osgeo.org/" },
+    { name: "PostGIS", area: "Spatial database engine", url: "https://postgis.net/" },
+    { name: "CesiumJS", area: "3D geospatial visualization", url: "https://cesium.com/platform/cesiumjs/" },
+    { name: "Leaflet", area: "Interactive web maps", url: "https://leafletjs.com/" },
+    { name: "OpenQuake", area: "Seismic hazard and risk", url: "https://www.globalquakemodel.org/openquake" },
+    { name: "CLIMADA", area: "Climate risk and impact modelling", url: "https://climada-python.readthedocs.io/" },
+    { name: "InaSAFE", area: "Hazard impact scenario analysis", url: "https://inasafe.org/" }
+  ],
+  systems: [
+    { name: "System Dynamics Society", area: "Systems modelling and feedback", url: "https://systemdynamics.org/" },
+    { name: "International Society for the Systems Sciences", area: "Systems science and practice", url: "https://isss.org/" },
+    { name: "Society for Risk Analysis", area: "Risk analysis methods and community", url: "https://www.sra.org/" },
+    { name: "PyMC", area: "Bayesian statistical modelling", url: "https://www.pymc.io/" },
+    { name: "SALib", area: "Global sensitivity analysis", url: "https://salib.readthedocs.io/" },
+    { name: "NetworkX", area: "Complex networks and graph analysis", url: "https://networkx.org/" }
+  ],
+  frontiers: [
+    { name: "Physics-informed machine learning", area: "Physics-guided learning and PINNs", url: "https://arxiv.org/search/?query=physics-informed+neural+networks&searchtype=all" },
+    { name: "Compound extremes", area: "Compound and cascading hazard research", url: "https://www.ipcc.ch/" },
+    { name: "Earth observation AI", area: "AI for geospatial intelligence", url: "https://www.earthdata.nasa.gov/" },
+    { name: "Digital twins", area: "Dynamic modelling of cities and infrastructure", url: "https://www.copernicus.eu/" },
+    { name: "Causal inference", area: "Causal discovery and risk pathways", url: "https://www.causalscience.org/" }
+  ],
+  articles: [
+    { name: "arXiv", area: "Research preprints — not necessarily peer-reviewed", url: "https://arxiv.org/" },
+    { name: "OpenAlex", area: "Open scholarly discovery", url: "https://openalex.org/" },
+    { name: "Crossref", area: "DOI and scholarly metadata", url: "https://www.crossref.org/" },
+    { name: "DOAJ", area: "Open access journals", url: "https://doaj.org/" },
+    { name: "Zenodo", area: "Research data, code and outputs", url: "https://zenodo.org/" }
+  ],
+  social: [
+    { name: "UNDRR", area: "Institutional updates and expert discussions", url: "https://www.linkedin.com/company/undrr/" },
+    { name: "WMO", area: "Weather and climate science updates", url: "https://www.linkedin.com/company/world-meteorological-organization/" },
+    { name: "NASA Earth", area: "Earth science and satellite updates", url: "https://www.youtube.com/@NASAEarth" },
+    { name: "PreventionWeb", area: "Disaster risk knowledge community", url: "https://www.preventionweb.net/" },
+    { name: "ReliefWeb", area: "Humanitarian information network", url: "https://reliefweb.int/" }
+  ]
+};
+
+function ResourceSection({ id, number, title, description, resources }) {
+  return (
+    <section id={id} className="section wrap">
+      <div className="section-head">
+        <div>
+          <div className="eyebrow">{number} — CURATED KNOWLEDGE RESOURCES</div>
+          <h2>{title}</h2>
+          <p>{description}</p>
+        </div>
+        <span className="source-count">{resources.length} RESOURCES</span>
+      </div>
+      <div className="source-grid">
+        {resources.map((resource) => (
+          <a href={resource.url} target="_blank" rel="noreferrer" className="source-item" key={resource.name}>
+            <span className="source-mark">{resource.name.slice(0, 1)}</span>
+            <span><b>{resource.name}</b><small>{resource.area}</small></span>
+            <em>↗</em>
+          </a>
+        ))}
+      </div>
+    </section>
+  );
+}
+
 const pillars = [
   ["Knowledge", "Evidence, data, theory and learning"],
   ["Science & technology", "Discovery, computation and innovation"],
@@ -117,7 +197,15 @@ export default function Home() {
         {visibleSections.length === 0 && <div className="empty">No domains match this search. Try another term.</div>}
       </section>
 
-      <section id="opportunities" className="opportunity-band"><div className="wrap opportunity-layout"><div><div className="eyebrow light">02 — CAREER & ACADEMIC MOBILITY</div><h2>{isFa ? "فرصت‌های علمی، تحصیلی و حرفه‌ای" : "Move your research forward."}</h2><p>{isFa ? "دسترسی مستقیم به منابع معتبر فرصت‌های دانشگاهی، فاند و مسیرهای شغلی بین‌المللی." : "A curated gateway to credible academic positions, scholarships, research funding and international careers."}</p><a className="button light-button" href="https://euraxess.ec.europa.eu/jobs" target="_blank" rel="noreferrer">Explore opportunities ↗</a></div><div className="opportunity-list">{opportunities.map((o, i) => <a className="opportunity-item" href={o.url} target="_blank" rel="noreferrer" key={o.title}><span className="op-num">0{i + 1}</span><span className="op-text"><small>{o.type}</small><b>{o.title}</b><em>{o.detail}</em></span><span className="op-arrow">↗</span></a>)}</div></div></section>
+      <section id="academic" className="opportunity-band"><div id="opportunities" className="wrap opportunity-layout"><div><div className="eyebrow light">02 — CAREER & ACADEMIC MOBILITY</div><h2>{isFa ? "فرصت‌های علمی، تحصیلی و حرفه‌ای" : "Move your research forward."}</h2><p>{isFa ? "دسترسی مستقیم به منابع معتبر فرصت‌های دانشگاهی، فاند و مسیرهای شغلی بین‌المللی." : "A curated gateway to credible academic positions, scholarships, research funding and international careers."}</p><a className="button light-button" href="https://euraxess.ec.europa.eu/jobs" target="_blank" rel="noreferrer">Explore opportunities ↗</a></div><div className="opportunity-list">{opportunities.map((o, i) => <a className="opportunity-item" href={o.url} target="_blank" rel="noreferrer" key={o.title}><span className="op-num">0{i + 1}</span><span className="op-text"><small>{o.type}</small><b>{o.title}</b><em>{o.detail}</em></span><span className="op-arrow">↗</span></a>)}</div></div></section>
+
+      <ResourceSection id="courses" number="02" title="Courses & professional training" description="A curated directory of institutional learning platforms, technical courses and professional development." resources={domainResources.courses} />
+      <ResourceSection id="technology" number="04" title="Technologies & emerging innovation" description="Earth observation, environmental intelligence, sensing, computational forecasting and emerging engineering technologies." resources={domainResources.technology} />
+      <ResourceSection id="software" number="05" title="Scientific software & open tools" description="A practical starting point for geospatial analysis, hazard modelling, impact assessment and scientific computing." resources={domainResources.software} />
+      <ResourceSection id="systems" number="06" title="Systems thinking & methods" description="Methods and communities for complexity, causal reasoning, Bayesian inference, networks and decision analysis." resources={domainResources.systems} />
+      <ResourceSection id="frontiers" number="07" title="Edges of science & frontier research" description="Emerging directions and open research areas at the intersection of hazards, climate, AI and complex systems." resources={domainResources.frontiers} />
+      <ResourceSection id="articles" number="08" title="Articles, papers & scholarly discovery" description="Research discovery services, preprint repositories, open-access journals and reusable research outputs." resources={domainResources.articles} />
+      <ResourceSection id="social" number="09" title="Science & professional communities" description="Institutional channels and communities for following scientific discussions, announcements and knowledge exchange." resources={domainResources.social} />
 
       <section id="news" className="section wrap">
         <div className="section-head"><div><div className="eyebrow">03 — SIGNALS & UPDATES</div><h2>{isFa ? "جریان دانش و به‌روزرسانی‌ها" : "Signals worth following"}</h2><p>{isFa ? "پیوند به جریان‌های رسمی اخبار، هشدارها و پژوهش‌های جدید." : "A source-led starting point for disaster alerts, scientific updates and emerging evidence."}</p></div><a className="text-link" href="https://www.gdacs.org/" target="_blank" rel="noreferrer">Open global alerts ↗</a></div>
@@ -125,7 +213,7 @@ export default function Home() {
         <p className="editorial-note"><b>Editorial integrity:</b> The scheduled workflow refreshes official disaster alerts and relevant research preprints. Each card links to its original source; preprints are not presented as peer-reviewed publications.</p>
       </section>
 
-      <section id="impact" className="impact-section"><div className="wrap"><div className="eyebrow light">04 — KNOWLEDGE TO IMPACT</div><h2>{isFa ? "از دانش تا اثرگذاری قابل سنجش" : "From knowledge to measurable impact."}</h2><p className="impact-intro">{isFa ? "هدف نهایی، تبدیل شواهد علمی به تصمیم‌های بهتر و کاهش قابل سنجش خطرپذیری است." : "The platform connects scientific understanding to decisions, implementation and measurable outcomes."}</p><div className="impact-flow">{pillars.map((p, i) => <div className="impact-step" key={p[0]}><span>0{i + 1}</span><b>{isFa ? ["دانش","علم و فناوری","سیستم‌ها و برنامه‌ریزی","اثرگذاری"][i] : p[0]}</b><small>{p[1]}</small>{i < pillars.length - 1 && <i>→</i>}</div>)}</div></div></section>
+      <section id="knowledge" className="impact-section"><div id="impact"></div><div className="wrap"><div className="eyebrow light">04 — KNOWLEDGE TO IMPACT</div><h2>{isFa ? "از دانش تا اثرگذاری قابل سنجش" : "From knowledge to measurable impact."}</h2><p className="impact-intro">{isFa ? "هدف نهایی، تبدیل شواهد علمی به تصمیم‌های بهتر و کاهش قابل سنجش خطرپذیری است." : "The platform connects scientific understanding to decisions, implementation and measurable outcomes."}</p><div className="impact-flow">{pillars.map((p, i) => <div className="impact-step" key={p[0]}><span>0{i + 1}</span><b>{isFa ? ["دانش","علم و فناوری","سیستم‌ها و برنامه‌ریزی","اثرگذاری"][i] : p[0]}</b><small>{p[1]}</small>{i < pillars.length - 1 && <i>→</i>}</div>)}</div></div></section>
 
       <section id="sources" className="section wrap">
         <div className="section-head"><div><div className="eyebrow">05 — TRUSTED KNOWLEDGE NETWORK</div><h2>{isFa ? "شبکه منابع علمی و تخصصی" : "Start with trusted sources."}</h2><p>{isFa ? "منابع رسمی و پایگاه‌های معتبر برای پیگیری اخبار، داده‌ها، مقالات و فرصت‌ها." : "Institutional, scientific and open-data resources selected for relevance and provenance."}</p></div><span className="source-count">16 SOURCES</span></div>
