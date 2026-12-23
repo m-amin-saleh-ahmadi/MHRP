@@ -42,7 +42,9 @@ npm run build
 
 ## Daily intelligence refresh
 
-The workflow at `.github/workflows/daily-refresh.yml` runs daily at 05:17 UTC and can also be started manually. The current ingestion prototype collects public GDACS disaster alerts and arXiv research preprints into `data/latest.json`.
+The workflow at `.github/workflows/daily-refresh.yml` runs daily at 05:17 UTC and can also be started manually. It collects public GDACS disaster alerts and relevant arXiv research preprints into `data/latest.json`, builds the static site, and publishes the refreshed artifact to GitHub Pages in a dependent deployment job.
+
+Current automated coverage is limited to disaster alerts (GDACS) and research preprints (arXiv). Courses, academic funding, vacancies, software releases, technology announcements and social-media signals are currently represented by curated source directories and require additional source-specific adapters before they can be described as automatically refreshed.
 
 A production-grade editorial pipeline should add source-specific adapters, rate limits, provenance metadata, deduplication, publication-date checks, expiry rules for opportunities, and human review for sensitive or high-impact claims. A successful scheduled workflow is not a guarantee that every source has published new content.
 
