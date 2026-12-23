@@ -21,6 +21,9 @@ const sources = [
   { name: "UNDRR", area: "Disaster risk reduction", url: "https://www.undrr.org/" },
   { name: "PreventionWeb", area: "Risk knowledge & practice", url: "https://www.preventionweb.net/" },
   { name: "GDACS", area: "Global disaster alerts", url: "https://www.gdacs.org/" },
+  { name: "USGS Earthquake Hazards", area: "Official real-time earthquake catalogue", url: "https://earthquake.usgs.gov/earthquakes/feed/v1.0/" },
+  { name: "NASA EONET", area: "Curated near-real-time natural events", url: "https://eonet.gsfc.nasa.gov/" },
+  { name: "WMO Severe Weather Information Centre", area: "National official CAP warning feeds", url: "https://severeweather.wmo.int/sources.html" },
   { name: "ReliefWeb", area: "Humanitarian updates", url: "https://reliefweb.int/" },
   { name: "WMO", area: "Weather, water & climate", url: "https://wmo.int/" },
   { name: "Copernicus", area: "Earth observation", url: "https://www.copernicus.eu/" },
@@ -151,6 +154,9 @@ export default function Home() {
   const currentFeed = latestData.items || [];
   const selectedFeed = [
     currentFeed.find((item) => item.category === "Disaster alert"),
+    currentFeed.find((item) => item.category === "Official weather warning"),
+    currentFeed.find((item) => item.category === "Earthquake"),
+    currentFeed.find((item) => item.category === "Natural event"),
     ...currentFeed.filter((item) => item.category === "Research preprint").slice(0, 2)
   ].filter(Boolean);
   const displayFeed = (selectedFeed.length ? selectedFeed : currentFeed.slice(0, 3)).map((item) => {
