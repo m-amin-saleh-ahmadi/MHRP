@@ -4,27 +4,28 @@ const now = new Date().toISOString();
 const items = [];
 const errors = [];
 const sourceStatus = [];
-
 const USER_AGENT = "MHRP-Research-Portal/1.1 (+https://m-amin-saleh-ahmadi.github.io/MHRP/)";
 
 function decodeXml(value = "") {
   return value
-    .replace(/<!\\[CDATA\\[([\\s\\S]*?)\\]\\]>/g, "$1")
+    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
     .replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
     .replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&#39;/g, "'")
-    .replace(/&#(\\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
-    .replace(/&#x([\\da-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
-    .replace(/<[^>]*>/g, " ").replace(/\\s+/g, " ").trim();
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+    .replace(/&#x([\da-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+    .replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
 }
 
 function xmlField(xml, tag) {
-  const escaped = tag.replace(/[.*+?^${}()|[\\]\\\\]/g, "\\\\$&");
-  const match = xml.match(new RegExp("<(?:[\\w.-]+:)?" + escaped + "(?:\\s[^>]*)?>([\\s\\S]*?)</(?:[\\w.-]+:)?" + escaped + ">", "i"));
+  const match = xml.match(new RegExp("<(?:[\\w.-]+:)?" + tag + "(?:\\s[^>]*)?>([\\s\\S]*?)</(?:[\\w.-]+:)?" + tag + ">", "i"));
   return match ? decodeXml(match[1]) : "";
 }
 
 async function get(url, source) {
-  const response = await fetch(url, { headers: { "user-agent": USER_AGENT, accept: "application/json, application/atom+xml, application/rss+xml, application/xml, text/xml" }, signal: AbortSignal.timeout(25000) });
+  const response = await fetch(url, {
+    headers: { "user-agent": USER_AGENT, accept: "application/json, application/atom+xml, application/rss+xml, application/xml, text/xml" },
+    signal: AbortSignal.timeout(25000)
+  });
   if (!response.ok) throw new Error(source + " HTTP " + response.status);
   return response;
 }
@@ -37,12 +38,16 @@ function add(item) {
 async function fetchXmlFeed({ name, url, category, limit = 20, mapItem }) {
   const response = await get(url, name);
   const xml = await response.text();
-  const entries = xml.match(/<(?:item|entry)\\b[\\s\\S]*?<\\/(?:item|entry)>/gi) || [];
+  const entries = xml.match(/<(?:item|entry)\b[\s\S]*?<\/(?:item|entry)>/gi) || [];
+  let added = 0;
   for (const entry of entries.slice(0, limit)) {
     const item = mapItem(entry);
-    if (item) add({ source: name, category, ...item });
+    if (item?.title && item?.url) {
+      add({ source: name, category, ...item });
+      added++;
+    }
   }
-  sourceStatus.push({ source: name, status: "ok", received: entries.length, added: Math.min(entries.length, limit) });
+  sourceStatus.push({ source: name, status: "ok", received: entries.length, added });
 }
 
 async function fetchGdacs() {
@@ -53,7 +58,7 @@ async function fetchGdacs() {
     limit: 25,
     mapItem: (entry) => ({
       title: xmlField(entry, "title"),
-      url: xmlField(entry, "link").replace(/^http:\\/\\//, "https://"),
+      url: xmlField(entry, "link").replace(/^http:\/\//, "https://"),
       publishedAt: xmlField(entry, "pubDate"),
       summary: xmlField(entry, "description")
     })
@@ -117,11 +122,11 @@ async function fetchArxiv() {
   const url = "https://export.arxiv.org/api/query?search_query=" + query + "&start=0&max_results=80&sortBy=submittedDate&sortOrder=descending";
   const response = await get(url, "arXiv");
   const xml = await response.text();
-  const entries = xml.match(/<entry>[\\s\\S]*?<\\/entry>/gi) || [];
+  const entries = xml.match(/<entry>[\s\S]*?<\/entry>/gi) || [];
   let added = 0;
   for (const entry of entries.slice(0, 80)) {
     const title = xmlField(entry, "title");
-    const id = xmlField(entry, "id").replace(/^http:\\/\\//, "https://");
+    const id = xmlField(entry, "id").replace(/^http:\/\//, "https://");
     const publishedAt = xmlField(entry, "published");
     const summary = xmlField(entry, "summary");
     const text = (title + " " + summary).toLowerCase();
@@ -163,5 +168,5 @@ await writeFile("data/latest.json", JSON.stringify({
   sources: sourceStatus,
   sourceErrors: errors,
   retainedPreviousItems: unique.length === 0 && finalItems.length > 0
-}, null, 2) + "\\n");
+}, null, 2) + "\n");
 console.log("MHRP feed refresh:", unique.length, "new items;", finalItems.length, "published items;", errors.length, "source errors");
