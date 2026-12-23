@@ -97,3 +97,16 @@
 .image-credit{font-size:9px;color:#92a19e;margin:12px 0 0}
 @media(max-width:850px){.visual-card-grid{grid-template-columns:1fr 1fr}.visual-card-wide{grid-column:span 2}.showcase-heading{align-items:flex-start;flex-direction:column}.hero-photo{height:330px}}
 @media(max-width:560px){.visual-showcase{padding:25px 0 45px}.visual-card-grid{grid-template-columns:1fr}.visual-card-wide{grid-column:auto}.visual-card{height:235px}.hero-photo{height:270px}.hero-image-label{left:16px;bottom:49px}.hero-photo .visual-caption{left:16px}.showcase-heading .text-link{white-space:normal}}
+
+/* Research & Technology illustrated editorial cards */
+.intel-spotlight-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.intel-spotlight{display:grid;grid-template-columns:42% 1fr;min-height:255px;background:#fff;border:1px solid #dce5e7;border-radius:10px;overflow:hidden}
+.intel-spotlight img{width:100%;height:100%;min-height:255px;object-fit:cover}
+.intel-spotlight>div{padding:20px;display:flex;flex-direction:column;align-items:flex-start}
+.intel-spotlight>div>span{font-size:8px;letter-spacing:1.2px;font-weight:800;color:#0c8b82}
+.intel-spotlight h3{font:800 16px/1.3 Manrope;margin:11px 0 7px;color:#152a36}
+.intel-spotlight p{font-size:10px;line-height:1.8;color:#687b7e;margin:0 0 14px}
+.intel-spotlight a{font-size:9px;font-weight:800;color:#0c8b82;margin-top:auto}
+.intel-image-credit{font-size:9px;color:#82918f;margin-top:14px}
+@media(max-width:850px){.intel-spotlight-grid{grid-template-columns:1fr}}
+@media(max-width:560px){.intel-spotlight{grid-template-columns:1fr}.intel-spotlight img{height:190px;min-height:190px}.intel-spotlight>div{padding:17px}}
