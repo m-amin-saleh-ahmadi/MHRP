@@ -170,7 +170,7 @@ export default function Home() {
       <div className="topline"><span>INDEPENDENT SCIENTIFIC KNOWLEDGE PLATFORM</span><span>GLOBAL · INTERDISCIPLINARY · EVIDENCE-LED</span></div>
       <header className="header wrap">
         <a className="brand" href="#" aria-label="MHRP home"><span className="brand-mark">M</span><span><b>MHRP</b><small>MULTI-HAZARD RISK PLANNING</small></span></a>
-        <nav className="nav"><a href="#domains">{isFa ? "حوزه‌ها" : "Explore"}</a><a href="#opportunities">{isFa ? "فرصت‌ها" : "Opportunities"}</a><a href="#sources">{isFa ? "منابع" : "Sources"}</a><a href="#impact">{isFa ? "اثرگذاری" : "Impacts"}</a></nav>
+        <nav className="nav"><a href="#domains">{isFa ? "حوزه‌ها" : "Explore"}</a><a href="#opportunities">{isFa ? "فرصت‌ها" : "Opportunities"}</a><a href="#sources">{isFa ? "منابع" : "Sources"}</a><a href="./social-intelligence/">{isFa ? "هوشمندی اجتماعی" : "Social intelligence"}</a><a href="#impact">{isFa ? "اثرگذاری" : "Impacts"}</a></nav>
         <button className="lang" onClick={() => setLanguage(isFa ? "en" : "fa")}>{isFa ? "EN" : "FA"} ↗</button>
       </header>
 
@@ -209,7 +209,7 @@ export default function Home() {
       <ResourceSection id="social" number="09" title="Science & professional communities" description="Institutional channels and communities for following scientific discussions, announcements and knowledge exchange." resources={domainResources.social} />
 
       <section id="social-feed" className="section wrap">
-        <div className="section-head"><div><div className="eyebrow">SOCIAL INTELLIGENCE · CONNECTED CHANNELS</div><h2>{isFa ? "جریان تخصصی شبکه‌های اجتماعی" : "Your research voice — connected social feed"}</h2><p>{isFa ? "گزیده‌ای از مطالب منتشرشده در کانال‌های متصل، با پیوند مستقیم به منبع اصلی." : "Curated posts from your connected professional channels, with original-source links and transparent provenance."}</p></div><span className="source-count">{socialData.items.length} CONNECTED POSTS</span></div>
+        <div className="section-head"><div><div className="eyebrow">SOCIAL INTELLIGENCE · CONNECTED CHANNELS</div><h2>{isFa ? "محتوای گزینش‌شده شبکه‌های اجتماعی" : "Curated social-media intelligence"}</h2><p>{isFa ? "گزیده‌ای از مطالب منتشرشده در کانال‌های متصل، با پیوند مستقیم به منبع اصلی." : "Curated posts from your connected professional channels, with original-source links and transparent provenance."}</p></div><span className="source-count">{socialData.items.length} CURATED POSTS · MANUAL SNAPSHOT</span></div>
         <div className="feed-grid">{socialData.items.map((item) => <a className="feed-card" href={item.url} target="_blank" rel="noreferrer" key={item.id}>
           {item.media?.thumbnail && <img src={item.media.thumbnail} alt="" style={{width:"100%",aspectRatio:"16 / 9",objectFit:"cover",borderRadius:"12px",marginBottom:"14px"}} loading="lazy"/>}
           <div className="feed-meta"><span>{item.platform} · {item.author}</span><span>{new Date(item.publishedAt).toLocaleDateString(isFa ? "fa-IR" : "en-GB")}</span></div>
@@ -217,7 +217,7 @@ export default function Home() {
           <div className="tag-row">{item.topics.map((tag)=><span key={tag}>{tag}</span>)}</div>
           <div className="feed-source">ORIGINAL POST · {item.source} <b>↗</b></div>
         </a>)}</div>
-        <p className="editorial-note"><b>Feed provenance:</b> {socialData.note} Posts are summarized for discovery; the original publication remains authoritative. {socialData.items.map((item)=><span key={item.id}> {item.verification}</span>)}</p>
+        <p className="editorial-note"><b>Feed provenance:</b> {socialData.note} This is not a live LinkedIn integration or an automatic feed. Posts are summarized for discovery; the original publication remains authoritative. {socialData.items.map((item)=><span key={item.id}> {item.verification}</span>)} <a href="./social-intelligence/" style={{color:"var(--teal)",fontWeight:700}}>View integration status and data-governance plan ↗</a></p>
       </section>
 
       <section id="news" className="section wrap">
@@ -235,7 +235,7 @@ export default function Home() {
 
       <section className="newsletter"><div className="wrap newsletter-inner"><div><div className="eyebrow light">MHRP INTELLIGENCE BRIEFING</div><h2>Stay informed. Think systemically.</h2><p>Daily monitoring is designed around source verification, update timestamps and transparent editorial standards.</p></div><a className="button light-button" href="https://github.com/m-amin-saleh-ahmadi/MHRP" target="_blank" rel="noreferrer">Follow project development ↗</a></div></section>
 
-      <footer className="footer wrap"><div className="footer-brand"><span className="brand-mark">M</span><span><b>MHRP</b><small>KNOWLEDGE · SCIENCE · SYSTEMS · IMPACTS</small></span></div><div className="footer-links"><a href="#domains">Domains</a><a href="#opportunities">Opportunities</a><a href="#sources">Sources</a><a href="./privacy/">Privacy Policy</a><a href="https://github.com/m-amin-saleh-ahmadi/MHRP" target="_blank" rel="noreferrer">GitHub ↗</a></div><p>© {new Date().getFullYear()} MHRP · Multi-Hazard Risk Planning. An independent knowledge platform.</p></footer>
+      <footer className="footer wrap"><div className="footer-brand"><span className="brand-mark">M</span><span><b>MHRP</b><small>KNOWLEDGE · SCIENCE · SYSTEMS · IMPACTS</small></span></div><div className="footer-links"><a href="#domains">Domains</a><a href="#opportunities">Opportunities</a><a href="#sources">Sources</a><a href="./privacy/">Privacy Policy</a><a href="./social-intelligence/">Social Intelligence</a><a href="https://github.com/m-amin-saleh-ahmadi/MHRP" target="_blank" rel="noreferrer">GitHub ↗</a></div><p>© {new Date().getFullYear()} MHRP · Multi-Hazard Risk Planning. An independent knowledge platform.</p></footer>
     </main>
   );
 }
