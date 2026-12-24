@@ -221,3 +221,17 @@ body{font-family:"DM Sans",Inter,system-ui,sans-serif;line-height:1.72}
 .mhrp-network-title b{letter-spacing:.02em}
 .mhrp-network-footer{font-family:"DM Sans",Inter,system-ui,sans-serif}
 @media(max-width:620px){.topline{padding-inline:14px!important;letter-spacing:.08em}.hero{padding-block:34px!important}.header{gap:10px}.nav{font-size:11px}}
+
+/* Peer-reviewed evidence cards */
+.library-literature{max-width:1440px;margin:0 auto;padding:10px clamp(18px,4vw,54px) 42px}
+.library-literature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.library-paper{min-width:0;padding:19px;border:1px solid #d5e0e9;border-radius:14px;background:linear-gradient(145deg,#fff,#f4f8fb);box-shadow:0 10px 28px #102b4010}
+.library-paper-meta{font:800 9px/1.5 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#138c91}
+.library-paper h3{font-size:14px;line-height:1.45;color:#132f43;margin:9px 0 6px}
+.library-paper-authors{font-size:10px;font-weight:800;color:#526c7e}
+.library-paper p{font-size:11px;line-height:1.7;color:#62798b;margin:10px 0 13px}
+.library-paper a{font-size:10px;font-weight:850;color:#087e8a;text-decoration:none}
+.library-literature-note{margin-top:16px;padding:14px 16px;border-left:3px solid #16a0a0;border-radius:8px;background:#e8f4f5;color:#4f6b7b;font-size:11px;line-height:1.7}
+.library-literature-note b{color:#174a5a}
+@media(max-width:980px){.library-literature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.library-literature-grid{grid-template-columns:1fr}.library-literature{padding-left:14px;padding-right:14px}}
