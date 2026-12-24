@@ -1,4 +1,5 @@
-// Daily public-source adapters: GDACS, WMO SWIC/IRIMO, USGS, NASA EONET and arXiv.
+// MHRP feed adapter set v1.2: GDACS, WMO SWIC/IRIMO, USGS, NASA EONET and relevance-filtered arXiv.
+// Each adapter emits source-level status and preserves the original item URL and timestamp.
 import { writeFile, mkdir, readFile } from "node:fs/promises";
 
 const now = new Date().toISOString();
