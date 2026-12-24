@@ -201,3 +201,8 @@
 @media(max-width:900px){.hero{grid-template-columns:1fr!important;gap:24px!important;padding-block:38px!important}.hero-visual{height:320px!important}.hero h1{font-size:clamp(34px,8vw,52px)!important;letter-spacing:-1.5px!important}.visual-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 @media(max-width:620px){.wrap{width:min(100% - 28px,100%)}.header{height:auto;min-height:70px;gap:12px;flex-wrap:wrap;padding-block:12px}.nav{gap:12px;flex-wrap:wrap}.hero-visual{height:270px!important}.visual-card-grid{grid-template-columns:1fr!important}.visual-card-wide{grid-column:auto!important}.section{padding-block:52px!important}.hero-actions{flex-wrap:wrap}.button{justify-content:center}.hero-meta{gap:12px;flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){:where(*,*::before,*::after){scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Footer resource links and resilient icon fallback */
+.mhrp-resource-mark,.mhrp-icon-fallback{display:inline-grid;place-items:center;flex:0 0 18px;width:18px;height:18px;border:1px solid #477286;border-radius:5px;color:#8ce0cb;font-size:10px;font-weight:800;line-height:1}
+.mhrp-network-social a{min-height:30px}
+.mhrp-network-social a span:last-child{overflow-wrap:anywhere}
