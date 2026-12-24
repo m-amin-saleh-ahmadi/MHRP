@@ -124,6 +124,11 @@ export default function ScientificLibrary() {
       </div>
       <div className="masa-api-note"><b>Scientific interpretation:</b> These are observational records, not automatically validated model inputs. Close-approach distance is not impact probability; an earthquake catalogue is not an earthquake prediction; GBIF occurrence records are not population counts; pageviews do not measure hazard, exposure, risk or preparedness. Preserve provider, query parameters, retrieval time, units, CRS, licence, missingness and uncertainty; validate independently before operational decisions.</div>
     </section>
+    <section className="masa-api-note" aria-label="Extended scientific API laboratory">
+      <b>Extended Open Scientific API Laboratory</b>
+      <p>Reproducible Python examples, live demonstrations, unit conversions, provenance controls and limitations for NASA/JPL, USGS, GBIF and Wikimedia.</p>
+      <a href="https://m-amin-saleh-ahmadi.github.io/open-data-api-lab.html" target="_blank" rel="noopener noreferrer">Open the cross-platform API laboratory ↗</a>
+    </section>
     <footer className="library-footer"><span>MHRP · MULTI-HAZARD RISK PLANNING</span><a href="../">Return to main platform ↑</a></footer>
   </main>;
 }
