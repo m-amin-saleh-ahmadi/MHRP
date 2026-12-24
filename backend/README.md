@@ -6,19 +6,19 @@ For the complete implementation walkthrough, component inventory, OAuth request 
 
 ## Vercel environment variables
 
-Set these as Sensitive or Encrypted values in Vercel for Production (and Preview/Development if needed):
+The dedicated Vercel project is mhrp-linkedin-api and its verified domain is https://mhrp-linkedin-api.vercel.app. Set environment variables as Sensitive or Encrypted values in Vercel for Production (and Preview/Development if needed):
 
-- LINKEDIN_CLIENT_ID — LinkedIn Developer app Client ID.
-- LINKEDIN_CLIENT_SECRET — LinkedIn Developer app Client Secret. Never commit or paste this into GitHub.
-- LINKEDIN_REDIRECT_URI — https://<BACKEND_VERCEL_DOMAIN>/api/linkedin/callback (replace with the actual domain assigned to the separate backend project; it must exactly match the redirect URL registered in LinkedIn Developer Portal).
-- LINKEDIN_SESSION_SECRET — a random secret of at least 32 characters; use a unique value.
-- LINKEDIN_SCOPES — only scopes enabled for this application. Start with openid profile email; add w_member_social only if member publishing is intended and approved. Add r_organization_social and w_organization_social only after LinkedIn grants the Community Management API access required by the intended organisation features.
+- LINKEDIN_CLIENT_ID — configured with the LinkedIn Developer app Client ID.
+- LINKEDIN_CLIENT_SECRET — LinkedIn Developer app Client Secret. This is still required; add it directly in Vercel as a Sensitive value. Never commit or paste it into GitHub or chat.
+- LINKEDIN_REDIRECT_URI — https://mhrp-linkedin-api.vercel.app/api/linkedin/callback (must exactly match the redirect URL registered in LinkedIn Developer Portal).
+- LINKEDIN_SESSION_SECRET — generated and configured as a Vercel Sensitive value.
+- LINKEDIN_SCOPES — currently openid profile email. Add w_member_social only if member publishing is intended and approved. Add r_organization_social and w_organization_social only after LinkedIn grants the Community Management API access required by the intended organisation features.
 - LINKEDIN_ORGANIZATION_URN — urn:li:organization:YOUR_NUMERIC_ORGANIZATION_ID, only if the page is administered by the authorising member and access is approved.
 - LINKEDIN_API_VERSION — a currently supported LinkedIn Marketing API version; keep it updated according to LinkedIn versioning and sunset notices.
 
 ## LinkedIn Developer Portal
 
-Enable Sign In with LinkedIn using OpenID Connect. Add the exact backend callback URI above. Enable Share on LinkedIn only if the application needs member-authorised publishing. Organisation reading, publishing, and analytics require Community Management API approval and relevant organisation scopes. Do not request r_member_social; it is restricted and is not a general-purpose member-post history API.
+Enable Sign In with LinkedIn using OpenID Connect. Register the exact redirect URI above. Enable Share on LinkedIn only if the application needs member-authorised publishing. Organisation reading, publishing, and analytics require Community Management API approval and relevant organisation scopes. Do not request r_member_social; it is restricted and is not a general-purpose member-post history API.
 
 Community Management API access is subject to LinkedIn's current eligibility, organisation verification, product approval, and Page-role requirements. Review current LinkedIn rules before applying.
 
@@ -35,11 +35,13 @@ Important: the current implementation stores an encrypted token-bearing session 
 
 This is a single-browser session store, not a multi-user database. For multi-user accounts or long-term analytics history, add a managed database and encrypted server-side token storage with explicit retention/deletion controls.
 
-## Deployment separation
+## Deployment separation and current status
 
 - Root project: static public MHRP site for GitHub Pages; existing Vercel project name: mhrp.
-- Backend project: separate Vercel project name: mhrp-linkedin-api; Root Directory: backend.
-- Backend domain: pending first successful deployment/domain assignment.
-- Callback format: https://<BACKEND_VERCEL_DOMAIN>/api/linkedin/callback.
+- Backend project: mhrp-linkedin-api; Root Directory: backend; Node.js runtime: 20.x; region: Frankfurt (fra1).
+- Backend domain: https://mhrp-linkedin-api.vercel.app.
+- OAuth callback: https://mhrp-linkedin-api.vercel.app/api/linkedin/callback.
+- Vercel project and environment variables are created. The first deployment is currently blocked by the team's Vercel daily deployment API quota; retry after the quota resets.
+- LINKEDIN_CLIENT_SECRET and LinkedIn Developer Portal redirect/scope configuration remain outstanding.
 
-The previous mhrp-beta.vercel.app host belongs to the public MHRP site and must not be assumed to be the backend callback host. A successful static GitHub Pages build does not deploy or execute the backend. Verify the backend deployment and environment independently.
+A successful static GitHub Pages build does not deploy or execute the backend. Verify the backend deployment and environment independently.
