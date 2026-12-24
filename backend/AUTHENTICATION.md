@@ -7,7 +7,8 @@ This document describes the implementation currently present in this repository.
 MHRP separates the public knowledge website from the LinkedIn integration:
 
 - The repository-root Next.js app is statically exported for GitHub Pages. It must not contain OAuth client secrets or perform the authorization-code exchange.
-- backend/ is a second Next.js application intended for a separate Vercel project with Root Directory set to backend. It owns OAuth routes, the LinkedIn client secret, session handling, and authenticated API calls.
+- backend/ is a second Next.js application deployed as a separate Vercel project. It owns OAuth routes, the LinkedIn client secret, session handling, and authenticated API calls.
+- The backend project is mhrp-linkedin-api, Root Directory backend, with verified domain https://mhrp-linkedin-api.vercel.app.
 - The backend dashboard is /linkedin/; API routes are under /api/linkedin/*.
 
 ~~~mermaid
@@ -92,19 +93,19 @@ The organisation routes do not grant LinkedIn permissions. LinkedIn must approve
 
 ## 6. Environment configuration
 
-Set these in the separate Vercel backend project as encrypted/sensitive server-side variables:
+The following values are configured in the Vercel project mhrp-linkedin-api for Production, Preview, and Development: the known LinkedIn Client ID, the verified callback URL, a generated sensitive session-encryption secret, and the least-privilege scopes openid profile email.
 
-| Variable | Required for | Notes |
-|---|---|---|
-| LINKEDIN_CLIENT_ID | OAuth | LinkedIn Developer application ID |
-| LINKEDIN_CLIENT_SECRET | OAuth | Secret; never commit |
-| LINKEDIN_REDIRECT_URI | OAuth | Exact registered callback URL |
-| LINKEDIN_SESSION_SECRET | Session encryption | Random, unique, at least 32 characters |
-| LINKEDIN_SCOPES | Authorization | Only scopes actually enabled for the app |
-| LINKEDIN_ORGANIZATION_URN | Organisation endpoints | urn:li:organization:<numeric-id> |
-| LINKEDIN_API_VERSION | Versioned REST endpoints | Supported YYYYMM version, updated before sunset |
+The remaining required value is LINKEDIN_CLIENT_SECRET. Set it directly in Vercel as a Sensitive environment variable; do not send it through chat or commit it to GitHub.
 
-The backend project created in Vercel is named mhrp-linkedin-api and uses backend as its Root Directory. Its first deployment and domain assignment are still pending. The callback must therefore be configured as https://<BACKEND_VERCEL_DOMAIN>/api/linkedin/callback only after Vercel assigns the backend's actual domain. Register that exact URI in LinkedIn Developer Portal and set the same value in Vercel. Do not use https://mhrp-beta.vercel.app as the backend callback: that host belongs to the public MHRP frontend project.
+- LINKEDIN_CLIENT_ID: LinkedIn Developer application ID.
+- LINKEDIN_CLIENT_SECRET: secret; Vercel-only.
+- LINKEDIN_REDIRECT_URI: https://mhrp-linkedin-api.vercel.app/api/linkedin/callback.
+- LINKEDIN_SESSION_SECRET: generated and stored as a Vercel Sensitive variable.
+- LINKEDIN_SCOPES: currently openid profile email. Extend only after LinkedIn product approval.
+- LINKEDIN_ORGANIZATION_URN: urn:li:organization:<numeric-id>, only when the Page is administered by the authorising member and access is approved.
+- LINKEDIN_API_VERSION: a currently supported YYYYMM version, updated before sunset.
+
+Register this exact callback URL in LinkedIn Developer Portal and configure the same URL in Vercel. The previous mhrp-beta.vercel.app host belongs to the public MHRP frontend and is not the backend callback.
 
 ## 7. Scope boundaries and product capability
 
@@ -125,11 +126,11 @@ The current code implements profile retrieval and organisation read/analytics ro
 5. **CSRF and origin controls:** add an Origin/Host allowlist and CSRF protection for state-changing endpoints. Keep POST for disconnect and any future publishing actions.
 6. **Operational controls:** add rate limiting, structured redacted audit logs, monitoring, explicit error handling, and automated tests for state mismatch, denied consent, expired/tampered cookies, token exchange failure, missing scopes, and LinkedIn API errors.
 7. **Publishing:** do not advertise publishing as implemented until a server-side POST route, permission checks, request validation, user confirmation, idempotency strategy, and read-back verification exist.
-8. **Deployment verification:** confirm the separate Vercel project, Root Directory, environment variables, production domain, and LinkedIn redirect URI. Source code alone does not prove that the backend is deployed or that live OAuth works end-to-end.
+8. **Deployment verification:** the Vercel project and domain exist, but the first deployment is still pending. The deployment API currently reports the team's free daily deployment quota has been exhausted; retry after the quota reset. Source code alone does not prove that the backend is live or that OAuth works end-to-end.
 
 ## 9. Current repository status
 
-The code contains the separate backend, OAuth start/callback handlers, encrypted-cookie session helpers, status/disconnect endpoints, and organisation read/analytics routes. The root site remains static. This is a functional integration scaffold, but it does not prove that the LinkedIn Developer app has approved scopes, the Vercel environment is configured, or the live OAuth connection has passed an end-to-end test.
+The code contains the separate backend, OAuth start/callback handlers, encrypted-cookie session helpers, status/disconnect endpoints, and organisation read/analytics routes. The separate Vercel project and backend domain are configured. The first deployment is blocked by Vercel's daily deployment API quota, and the LinkedIn client secret and Developer Portal redirect/scope setup remain outstanding. This is a functional integration scaffold, not a completed live OAuth connection.
 
 ## 10. Official references
 
