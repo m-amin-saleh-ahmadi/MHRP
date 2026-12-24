@@ -10,6 +10,7 @@ MHRP is an international knowledge and intelligence portal connecting multi-haza
 
 - News & Events
 - Courses & Professional Training
+- Professional Learning Hub
 - Academic Opportunities & Funding
 - Technologies & Emerging Innovations
 - Software, Tools & Open Data
