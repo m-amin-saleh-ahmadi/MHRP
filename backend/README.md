@@ -10,7 +10,7 @@ Set these as Sensitive or Encrypted values in Vercel for Production (and Preview
 
 - LINKEDIN_CLIENT_ID — LinkedIn Developer app Client ID.
 - LINKEDIN_CLIENT_SECRET — LinkedIn Developer app Client Secret. Never commit or paste this into GitHub.
-- LINKEDIN_REDIRECT_URI — https://mhrp-beta.vercel.app/api/linkedin/callback (must exactly match the redirect URL registered in LinkedIn Developer Portal).
+- LINKEDIN_REDIRECT_URI — https://<BACKEND_VERCEL_DOMAIN>/api/linkedin/callback (replace with the actual domain assigned to the separate backend project; it must exactly match the redirect URL registered in LinkedIn Developer Portal).
 - LINKEDIN_SESSION_SECRET — a random secret of at least 32 characters; use a unique value.
 - LINKEDIN_SCOPES — only scopes enabled for this application. Start with openid profile email; add w_member_social only if member publishing is intended and approved. Add r_organization_social and w_organization_social only after LinkedIn grants the Community Management API access required by the intended organisation features.
 - LINKEDIN_ORGANIZATION_URN — urn:li:organization:YOUR_NUMERIC_ORGANIZATION_ID, only if the page is administered by the authorising member and access is approved.
@@ -18,7 +18,7 @@ Set these as Sensitive or Encrypted values in Vercel for Production (and Preview
 
 ## LinkedIn Developer Portal
 
-Enable Sign In with LinkedIn using OpenID Connect. Add the exact redirect URI above. Enable Share on LinkedIn only if the application needs member-authorised publishing. Organisation reading, publishing, and analytics require Community Management API approval and relevant organisation scopes. Do not request r_member_social; it is restricted and is not a general-purpose member-post history API.
+Enable Sign In with LinkedIn using OpenID Connect. Add the exact backend callback URI above. Enable Share on LinkedIn only if the application needs member-authorised publishing. Organisation reading, publishing, and analytics require Community Management API approval and relevant organisation scopes. Do not request r_member_social; it is restricted and is not a general-purpose member-post history API.
 
 Community Management API access is subject to LinkedIn's current eligibility, organisation verification, product approval, and Page-role requirements. Review current LinkedIn rules before applying.
 
@@ -37,8 +37,9 @@ This is a single-browser session store, not a multi-user database. For multi-use
 
 ## Deployment separation
 
-- Root project: static public MHRP site for GitHub Pages.
-- Backend project: separate Vercel project with Root Directory set to backend.
-- LinkedIn redirect URI: https://mhrp-beta.vercel.app/api/linkedin/callback
+- Root project: static public MHRP site for GitHub Pages; existing Vercel project name: mhrp.
+- Backend project: separate Vercel project name: mhrp-linkedin-api; Root Directory: backend.
+- Backend domain: pending first successful deployment/domain assignment.
+- Callback format: https://<BACKEND_VERCEL_DOMAIN>/api/linkedin/callback.
 
-A successful static GitHub Pages build does not deploy or execute the backend. Verify the backend deployment and environment independently.
+The previous mhrp-beta.vercel.app host belongs to the public MHRP site and must not be assumed to be the backend callback host. A successful static GitHub Pages build does not deploy or execute the backend. Verify the backend deployment and environment independently.
