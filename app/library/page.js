@@ -52,7 +52,8 @@ const resources = [
 
 const filters = ["All", "Hazard", "Method", "Software", "Data", "Standard", "Framework", "Application"];
 
-export default function ScientificLibrary() {\n  useEffect(() => {
+export default function ScientificLibrary() {
+  useEffect(() => {
     const css = document.createElement("link");
     css.rel = "stylesheet";
     css.href = "https://m-amin-saleh-ahmadi.github.io/assets/css/science-api-hub.css";
