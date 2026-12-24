@@ -206,3 +206,18 @@
 .mhrp-resource-mark,.mhrp-icon-fallback{display:inline-grid;place-items:center;flex:0 0 18px;width:18px;height:18px;border:1px solid #477286;border-radius:5px;color:#8ce0cb;font-size:10px;font-weight:800;line-height:1}
 .mhrp-network-social a{min-height:30px}
 .mhrp-network-social a span:last-child{overflow-wrap:anywhere}
+
+
+/* MHRP — editorial knowledge platform finish */
+body{font-family:"DM Sans",Inter,system-ui,sans-serif;line-height:1.72}
+:where(.hero,.hero-photo,.visual-card,.source-item,.opportunity-card,.impact-card){border-radius:18px}
+:where(.hero){position:relative;isolation:isolate}
+:where(.visual-card,.source-item,.opportunity-card,.impact-card){box-shadow:0 12px 34px rgba(16,45,59,.09);transition:transform .22s,border-color .22s,box-shadow .22s}
+:where(.visual-card,.source-item,.opportunity-card):hover{transform:translateY(-3px);border-color:rgba(12,139,130,.5)}
+:where(.section,.visual-showcase,.opportunity-layout,.impact-section){scroll-margin-top:104px}
+:where(button,.button,a[role=button]){min-height:42px}
+:where(input,select,textarea){min-height:42px}
+:where(pre,code,.formula){max-width:100%;overflow-x:auto}
+.mhrp-network-title b{letter-spacing:.02em}
+.mhrp-network-footer{font-family:"DM Sans",Inter,system-ui,sans-serif}
+@media(max-width:620px){.topline{padding-inline:14px!important;letter-spacing:.08em}.hero{padding-block:34px!important}.header{gap:10px}.nav{font-size:11px}}
