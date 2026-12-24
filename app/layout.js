@@ -19,6 +19,8 @@ function NetworkFooter() {
     ["QC", "https://m-amin-saleh-ahmadi.github.io/QC/", "✓"],
     ["CEE", "https://m-amin-saleh-ahmadi.github.io/CEE/", "▤"],
     ["MHRP", "https://m-amin-saleh-ahmadi.github.io/MHRP/", "◎"],
+    ["Fractal · Systems Engineering", "https://m-amin-saleh-ahmadi.github.io/Fractal/", "⌘"],
+    ["Open Scientific API Lab", "https://m-amin-saleh-ahmadi.github.io/open-data-api-lab.html", "⌗"],
     ["Data Hub", "https://m-amin-saleh-ahmadi.github.io/data-hub.html", "⌗"],
     ["Operator Workspace", "https://m-amin-saleh-ahmadi.github.io/operator-workspace.html", "⚙"],
     ["MHRP Calculation Tools", "https://m-amin-saleh-ahmadi.github.io/MHRP/tools/", "∑"]
@@ -35,7 +37,7 @@ function NetworkFooter() {
     ["TikTok", "https://www.tiktok.com/@Disasters_Engineering", "tiktok"],
     ["Mastodon", "https://techhub.social/@Disasters", "mastodon"],
     ["Substack", "https://substack.com/profile/121726981", "substack"],
-    ["Bluesky · Disasters Engineering", "https://bsky.app/profile/disasters-engineer.bsky.social", "bluesky"],
+    ["Bluesky · Disasters Engineering", "https://bsky.app/profile/disasters.bsky.social", "bluesky"],
     ["Academia.edu", "https://tehran.academia.edu/aminsalehahmadiutacir", "academiaedu"],
     ["SlideShare", "https://es.slideshare.net/aminsalehahmadi", "slideshare"]
   ];
