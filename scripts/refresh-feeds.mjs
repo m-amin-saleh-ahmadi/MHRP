@@ -157,12 +157,22 @@ await Promise.all(sources.map(async ([name, fn]) => {
   }
 }));
 
-const unique = [...new Map(items.map((item) => [item.url, item])).values()]
+const ARXIV_RELEVANCE = /multi[- ]hazard|disaster|flood|earthquake|landslide|wildfire|forest fire|drought|cyclone|hurricane|typhoon|tsunami|volcan|heatwave|heat wave|storm surge|early warning|climate risk|climate adaptation|compound event|cascading hazard|risk reduction|geospatial|remote sensing|hydrolog|seismic|extreme precipitation|extreme rainfall|coastal erosion|water scarcity|climate resilience|urban resilience|infrastructure resilience|environmental risk/i;
+const isRelevantArxiv = (item) => item.source !== "arXiv" || ARXIV_RELEVANCE.test((item.title || "") + " " + (item.summary || ""));
+const filteredItems = items.filter(isRelevantArxiv);
+const filteredArxivCount = items.filter((item) => item.source === "arXiv" && !isRelevantArxiv(item)).length;
+const unique = [...new Map(filteredItems.map((item) => [item.url, item])).values()]
   .sort((a, b) => new Date(b.publishedAt || 0).getTime() - new Date(a.publishedAt || 0).getTime());
 
+const arxivStatus = sourceStatus.find((source) => source.source === "arXiv");
+if (arxivStatus) {
+  arxivStatus.filteredOut = filteredArxivCount;
+  arxivStatus.added = Math.max(0, arxivStatus.added - filteredArxivCount);
+}
 await mkdir("data", { recursive: true });
 const previous = JSON.parse(await readFile("data/latest.json", "utf8").catch(() => "{}"));
-const finalItems = unique.length ? unique : (previous.items || []);
+const fallbackItems = previous.items || [];
+const finalItems = (unique.length ? unique : fallbackItems).filter(isRelevantArxiv);
 await writeFile("data/latest.json", JSON.stringify({
   generatedAt: now,
   itemCount: finalItems.length,
