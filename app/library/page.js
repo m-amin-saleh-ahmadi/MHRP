@@ -1,6 +1,6 @@
 'use client';
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 
 const resources = [
   {id:"flood",type:"Hazard",name:"Flood & fluvial inundation",domain:"Hydrometeorological",methods:"HEC-RAS · LISFLOOD-FP · rainfall-runoff · hydraulic modelling",detail:"Riverine, flash, pluvial and coastal flooding; depth, velocity, duration, arrival time and disruption.",url:"https://www.floodmap.net/"},
@@ -52,7 +52,18 @@ const resources = [
 
 const filters = ["All", "Hazard", "Method", "Software", "Data", "Standard", "Framework", "Application"];
 
-export default function ScientificLibrary() {
+export default function ScientificLibrary() {\n  useEffect(() => {
+    const css = document.createElement("link");
+    css.rel = "stylesheet";
+    css.href = "https://m-amin-saleh-ahmadi.github.io/assets/css/science-api-hub.css";
+    document.head.appendChild(css);
+    const script = document.createElement("script");
+    script.src = "https://m-amin-saleh-ahmadi.github.io/assets/js/science-api-hub.js";
+    script.defer = true;
+    document.body.appendChild(script);
+    return () => { css.remove(); script.remove(); };
+  }, []);
+
   const [query, setQuery] = useState("");
   const [filter, setFilter] = useState("All");
   const [domain, setDomain] = useState("All");
@@ -99,6 +110,18 @@ export default function ScientificLibrary() {
       <div className="library-section-head"><div><span>02 / INTEGRATION LOGIC</span><h2>From observation to decision</h2></div><p>A practical architecture for traceable multi-hazard risk intelligence.</p></div>
       <div className="library-flow">{[["01","Observe","EO · in-situ sensors · administrative data"],["02","Harmonise","STAC · OGC APIs · SensorThings · IFC"],["03","Model","Physics · statistics · ML · networks"],["04","Quantify","Probability · uncertainty · scenarios"],["05","Visualise","GIS · 3D · digital twins · dashboards"],["06","Decide","Early warning · investment · planning"]].map((s)=><div key={s[0]}><small>{s[0]}</small><b>{s[1]}</b><span>{s[2]}</span></div>)}</div>
       <div className="library-caveat"><b>Scientific integrity:</b> This is a curated discovery index, not a live warning system or a guarantee of dataset fitness. Before operational use, check provenance, spatial and temporal resolution, coordinate reference system, licence, update latency, uncertainty, geographic coverage and validation evidence. Treat AI outputs as decision support subject to independent evaluation.</div>
+    </section>
+    <section className="masa-api-lab" aria-label="Multi-hazard live data API lab">
+      <div className="api-kicker">M.A.S.A. · DATA INTEROPERABILITY</div>
+      <h2>Multi-Hazard Live Data API Lab</h2>
+      <p className="api-intro">User-triggered public data retrieval for seismic catalogues, near-Earth-object close approaches, biodiversity observations and public-attention time series. No API keys or uploaded datasets are required for these demonstration queries.</p>
+      <div className="masa-api-grid">
+        <article className="masa-api-card" data-api-card><div className="masa-api-meta"><span>Seismic catalogue</span><span>Public API · no key</span></div><h3>USGS Earthquake Catalog</h3><p>GeoJSON events from the previous 30 days, magnitude ≥4.5, with event time, magnitude, location and depth.</p><a href="https://earthquake.usgs.gov/fdsnws/event/1/" target="_blank" rel="noopener noreferrer">Official API documentation ↗</a><br/><button type="button" data-api-run="usgs">Query USGS</button><pre className="masa-api-output" data-api-output aria-live="polite">No request yet. Select the button to retrieve live data.</pre></article>
+        <article className="masa-api-card" data-api-card><div className="masa-api-meta"><span>Astronomical observations</span><span>Public API · no key</span></div><h3>NASA/JPL Close Approaches</h3><p>Near-Earth asteroid/comet approach dates, nominal distances and relative velocities for the next 30 days within 0.05 AU.</p><a href="https://ssd-api.jpl.nasa.gov/doc/cad.html" target="_blank" rel="noopener noreferrer">Official API documentation ↗</a><br/><button type="button" data-api-run="nasa">Query NASA/JPL</button><pre className="masa-api-output" data-api-output aria-live="polite">No request yet. Select the button to retrieve live data.</pre></article>
+        <article className="masa-api-card" data-api-card><div className="masa-api-meta"><span>Biodiversity records</span><span>Public API · no key</span></div><h3>GBIF Occurrence Search</h3><p>Aggregated georeferenced occurrence records for Iran (IR), grouped by month. This provides environmental context, not a population estimate.</p><a href="https://techdocs.gbif.org/en/openapi/v1/occurrence" target="_blank" rel="noopener noreferrer">Official API documentation ↗</a><br/><button type="button" data-api-run="gbif" data-country="IR">Query GBIF</button><pre className="masa-api-output" data-api-output aria-live="polite">No request yet. Select the button to retrieve live data.</pre></article>
+        <article className="masa-api-card" data-api-card><div className="masa-api-meta"><span>Public attention</span><span>Public API · no key</span></div><h3>Wikimedia Pageviews</h3><p>Daily page views for Earthquake, Flood and Climate change articles over the previous 30 days; an information-attention proxy only.</p><a href="https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/" target="_blank" rel="noopener noreferrer">Official API documentation ↗</a><br/><button type="button" data-api-run="wikimedia">Query pageviews</button><pre className="masa-api-output" data-api-output aria-live="polite">No request yet. Select the button to retrieve live data.</pre></article>
+      </div>
+      <div className="masa-api-note"><b>Scientific interpretation:</b> These are observational records, not automatically validated model inputs. Close-approach distance is not impact probability; an earthquake catalogue is not an earthquake prediction; GBIF occurrence records are not population counts; pageviews do not measure hazard, exposure, risk or preparedness. Preserve provider, query parameters, retrieval time, units, CRS, licence, missingness and uncertainty; validate independently before operational decisions.</div>
     </section>
     <footer className="library-footer"><span>MHRP · MULTI-HAZARD RISK PLANNING</span><a href="../">Return to main platform ↑</a></footer>
   </main>;
