@@ -183,3 +183,20 @@
 .mhrp-network-bottom{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:10px;padding-top:9px;border-top:1px solid #29475d;color:#91aaa9;font-size:8px}
 @media(max-width:760px){.mhrp-network-sites{grid-template-columns:repeat(2,minmax(0,1fr))}.mhrp-network-footer{padding:18px 16px 12px}}
 @media(max-width:420px){.mhrp-network-sites{grid-template-columns:1fr}}
+
+
+/* MHRP visual system refinement — knowledge, science and operational impact */
+:root{--mhrp-shadow:0 18px 48px rgba(16,45,59,.09);--mhrp-radius:18px}
+:where(.visual-card,.domain-card,.opportunity-card,.impact-card,.news-card,.course-card,.section-card){border-radius:var(--mhrp-radius);overflow:hidden;transition:transform .24s cubic-bezier(.2,.7,.2,1),box-shadow .24s,border-color .24s}
+:where(.visual-card,.domain-card,.opportunity-card,.impact-card,.news-card,.course-card):hover{transform:translateY(-4px);box-shadow:var(--mhrp-shadow)}
+:where(.visual-card img,.hero-image,.feature-image){display:block;width:100%;object-fit:cover}
+:where(.visual-card img){transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.visual-card:hover img{transform:scale(1.035)}
+.hero-photo{border-radius:24px;overflow:hidden;box-shadow:0 22px 65px rgba(16,45,59,.16)}
+.hero-image-shade{pointer-events:none}
+:where(.section,.visual-showcase,.opportunity-layout,.impact-section){scroll-margin-top:100px}
+:where(button,a,input,select,textarea):focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+:where(.ticker-inner){overflow:hidden}
+@media(max-width:900px){.hero{grid-template-columns:1fr!important;gap:24px!important;padding-block:38px!important}.hero-visual{height:320px!important}.hero h1{font-size:clamp(34px,8vw,52px)!important;letter-spacing:-1.5px!important}.visual-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:620px){.wrap{width:min(100% - 28px,100%)}.header{height:auto;min-height:70px;gap:12px;flex-wrap:wrap;padding-block:12px}.nav{gap:12px;flex-wrap:wrap}.hero-visual{height:270px!important}.visual-card-grid{grid-template-columns:1fr!important}.visual-card-wide{grid-column:auto!important}.section{padding-block:52px!important}.hero-actions{flex-wrap:wrap}.button{justify-content:center}.hero-meta{gap:12px;flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){:where(*,*::before,*::after){scroll-behavior:auto!important;transition:none!important;animation:none!important}}
