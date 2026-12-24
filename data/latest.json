@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T08:50:37.860Z",
-  "itemCount": 115,
+  "generatedAt": "2026-12-24T08:52:29.637Z",
+  "itemCount": 114,
   "items": [
     {
       "source": "GDACS",
@@ -715,14 +715,6 @@
       "summary": "Tropical cyclones devastate cities worldwide, with increased exposure driven by changes in population growth and tropical cyclone intensification due to climate change. Assessing risk attributable to each of these components is essential for climate policy, litigation, and adaptation but has not been possible to date. Here, we developed a novel and validated global tropical cyclone dataset to estimate previously unquantified population- and climate change-attributable change in average annual risk of exposure to category 1+ (>64 knots), category 3+ (>96 knots), and 5+ (>137 knots) tropical cyclones from 1980 to 2020 by city and subnational district. Climate drove a greater proportion of exposure risk as tropical cyclone severity increased and among inland cities and states while population drove exposure in all megacities except for Tokyo, Japan. Exposure attribution varied among cities even within the same state, country, or territory, demonstrating the importance of geographically granular analyses that reflect demographic shifts."
     },
     {
-      "title": "Iceberg B22A",
-      "url": "http://www.scp.byu.edu/data/iceberg/ascat/b22a.ascat",
-      "source": "NASA EONET",
-      "category": "Natural event",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "summary": "Sea and Lake Ice"
-    },
-    {
       "title": "Iceberg A81",
       "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv",
       "source": "NASA EONET",
@@ -944,16 +936,16 @@
       "added": 1
     },
     {
-      "source": "NASA EONET",
-      "status": "ok",
-      "received": 35,
-      "added": 35
-    },
-    {
       "source": "GDACS",
       "status": "ok",
       "received": 193,
       "added": 25
+    },
+    {
+      "source": "NASA EONET",
+      "status": "ok",
+      "received": 35,
+      "added": 35
     }
   ],
   "sourceErrors": [],
