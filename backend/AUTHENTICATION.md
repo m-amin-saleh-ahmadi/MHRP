@@ -104,7 +104,7 @@ Set these in the separate Vercel backend project as encrypted/sensitive server-s
 | LINKEDIN_ORGANIZATION_URN | Organisation endpoints | urn:li:organization:<numeric-id> |
 | LINKEDIN_API_VERSION | Versioned REST endpoints | Supported YYYYMM version, updated before sunset |
 
-The callback currently documented for this backend is https://mhrp-beta.vercel.app/api/linkedin/callback. Register this exact value in LinkedIn Developer Portal and configure the same value in Vercel. The Vercel project must use backend as its Root Directory; the root GitHub Pages build is a separate static application.
+The backend project created in Vercel is named mhrp-linkedin-api and uses backend as its Root Directory. Its first deployment and domain assignment are still pending. The callback must therefore be configured as https://<BACKEND_VERCEL_DOMAIN>/api/linkedin/callback only after Vercel assigns the backend's actual domain. Register that exact URI in LinkedIn Developer Portal and set the same value in Vercel. Do not use https://mhrp-beta.vercel.app as the backend callback: that host belongs to the public MHRP frontend project.
 
 ## 7. Scope boundaries and product capability
 
