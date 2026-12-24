@@ -20,6 +20,7 @@ function NetworkFooter() {
     ["CEE", "https://m-amin-saleh-ahmadi.github.io/CEE/", "▤"],
     ["MHRP", "https://m-amin-saleh-ahmadi.github.io/MHRP/", "◎"],
     ["Data Hub", "https://m-amin-saleh-ahmadi.github.io/data-hub.html", "⌗"],
+    ["Operator Workspace", "https://m-amin-saleh-ahmadi.github.io/operator-workspace.html", "⚙"],
     ["MHRP Calculation Tools", "https://m-amin-saleh-ahmadi.github.io/MHRP/tools/", "∑"]
   ];
   const socials = [
