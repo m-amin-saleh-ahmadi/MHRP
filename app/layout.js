@@ -77,11 +77,11 @@ function NetworkFooter() {
   );
   return (
     <footer className="mhrp-network-footer">
-      <div className="mhrp-network-head"><a href="https://m-amin-saleh-ahmadi.github.io/" className="mhrp-network-brand">M.A.S.A.<small>ENGINEERING · RESEARCH · DIGITAL PLATFORMS</small></a><a href="https://m-amin-saleh-ahmadi.github.io/sites.html">All websites ↗</a></div>
-      <section><div className="mhrp-network-title"><b>Websites & platforms · وب‌سایت‌ها و سکوها</b><span>One connected network · شبکه یکپارچه</span></div><div className="mhrp-network-sites">{websites.map(([name,url,icon])=><a href={url} key={name}><i aria-hidden="true">{icon}</i><span>{name}</span><em>↗</em></a>)}</div></section>
-      <section><div className="mhrp-network-title"><b>Social & professional profiles · شبکه‌های اجتماعی و حرفه‌ای</b><span>Official public channels · کانال‌های عمومی</span></div><div className="mhrp-network-social">{socials.map(([name,url,icon])=><a href={url} key={name} target="_blank" rel="noopener noreferrer"><img src={"https://cdn.simpleicons.org/"+icon+"/dce9f2"} alt="" loading="lazy"/><span>{name}</span></a>)}</div></section>
-      {resourceSection("Scientific databases & authoritative data gateways · پایگاه‌های داده و داده‌های مرجع", dataResources)}
-      {resourceSection("Free specialist learning & credentials · آموزش تخصصی و گواهی‌نامه‌ها", learningResources)}
+      <div className="mhrp-network-head"><a href="https://m-amin-saleh-ahmadi.github.io/" className="mhrp-network-brand">M.A.S.A.<small>ENGINEERING · RESEARCH · DIGITAL PLATFORMS</small></a><a href="https://m-amin-saleh-ahmadi.github.io/sites.html">All Websites ↗</a></div>
+      <section><div className="mhrp-network-title"><b>Websites & Platforms</b><span>One Connected Network</span></div><div className="mhrp-network-sites">{websites.map(([name,url,icon])=><a href={url} key={name}><i aria-hidden="true">{icon}</i><span>{name}</span><em>↗</em></a>)}</div></section>
+      <section><div className="mhrp-network-title"><b>Social & Professional Profiles</b><span>Official Public Channels</span></div><div className="mhrp-network-social">{socials.map(([name,url,icon])=><a href={url} key={name} target="_blank" rel="noopener noreferrer"><img src={"https://cdn.simpleicons.org/"+icon+"/dce9f2"} alt="" loading="lazy"/><span>{name}</span></a>)}</div></section>
+      {resourceSection("Scientific Databases & Authoritative Data", dataResources)}
+      {resourceSection("Specialist Learning & Credentials", learningResources)}
       <div className="mhrp-network-bottom"><span>© M.A.S.A. · Mohammad Amin Saleh Ahmadi</span><span>MHRP · Multi-Hazard Risk Planning</span></div>
     </footer>
   );
