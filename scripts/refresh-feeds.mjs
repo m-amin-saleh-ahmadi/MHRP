@@ -106,7 +106,7 @@ async function fetchNasaEonet() {
   const data = await response.json();
   for (const event of (data.events || []).slice(0, 50)) {
     const geometry = (event.geometry || []).slice(-1)[0];
-    const sourceUrl = (event.sources || []).find((s) => s.url)?.url || event.link;
+    const sourceUrl = (event.sources || []).find((s) => s.url && /^https:\/\//i.test(s.url))?.url || event.link;
     add({
       title: event.title,
       url: sourceUrl,
