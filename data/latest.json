@@ -1,7 +1,55 @@
 {
-  "generatedAt": "2026-12-24T05:58:24.063Z",
-  "itemCount": 115,
+  "generatedAt": "2026-12-24T08:49:27.806Z",
+  "itemCount": 117,
   "items": [
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green flood alert in South Africa",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104330",
+      "publishedAt": "Thu, 24 Dec 2026 08:28:31 GMT",
+      "summary": "On 19/12/2026, a flood started in South Africa, lasting until 21/12/2026 (last update). The flood caused 0 deaths and 0 displaced ."
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in Central African Republic, Chad",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034730",
+      "publishedAt": "Thu, 24 Dec 2026 08:01:35 GMT",
+      "summary": "On 18/12/2026, a forest fire started in Central African Republic, Chad, until 23/12/2026."
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in Australia",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034682",
+      "publishedAt": "Thu, 24 Dec 2026 08:01:12 GMT",
+      "summary": "On 19/12/2026, a forest fire started in Australia, until 21/12/2026."
+    },
+    {
+      "title": "M 4.5 - 83 km ENE of Puerto Ocopa, Peru",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ac",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-24T07:40:46.161Z",
+      "summary": "83 km ENE of Puerto Ocopa, Peru · Magnitude 4.5 · Status: reviewed"
+    },
+    {
+      "title": "M 4.7 - 13 km SSW of Santiago Tepextla, Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8a6",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-24T07:03:57.071Z",
+      "summary": "13 km SSW of Santiago Tepextla, Mexico · Magnitude 4.7 · Status: reviewed"
+    },
+    {
+      "title": "M 5.4 - Pacific-Antarctic Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89z",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-24T05:55:15.373Z",
+      "summary": "Pacific-Antarctic Ridge · Magnitude 5.4 · Status: reviewed"
+    },
     {
       "title": "M 4.8 - 15 km NNE of Netrakona, Bangladesh",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89s",
@@ -37,18 +85,10 @@
     {
       "source": "GDACS",
       "category": "Disaster alert",
-      "title": "Green forest fire notification in Central African Republic, Chad",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034730",
-      "publishedAt": "Thu, 24 Dec 2026 00:02:00 GMT",
-      "summary": "On 18/12/2026, a forest fire started in Central African Republic, Chad, until 23/12/2026."
-    },
-    {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green forest fire notification in Australia",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034682",
-      "publishedAt": "Thu, 24 Dec 2026 00:01:29 GMT",
-      "summary": "On 19/12/2026, a forest fire started in Australia, until 21/12/2026."
+      "title": "Green forest fire notification in Central African Republic",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034731",
+      "publishedAt": "Thu, 24 Dec 2026 00:01:51 GMT",
+      "summary": "On 18/12/2026, a forest fire started in Central African Republic, until 24/12/2026."
     },
     {
       "title": "M 5.0 - 31 km N of Port-Olry, Vanuatu",
@@ -235,14 +275,6 @@
       "summary": "Supply chain disruptions have evolved from an occasional phenomenon to an inherent feature of international business operations; however, research on this topic is marked by a lack of conceptual clarity. This chapter develops a unified perspective of supply chain disruptions, which is organized around four perspectives. First, it defines what a disruption is and discusses why disruption deserves special attention by managers, differentiating this concept from that of supply chain uncertainty. Second, it classifies disruptions by origin, spanning natural disasters, geopolitical and regulatory shocks, technological failures, supplier-side vulnerabilities, and demand-side volatility, using the COVID-19 pandemic, the 2021 Suez Canal blockage, and recent trade tensions as recurring illustrations. Third, it analyzes disruption consequences, differentiating the vertical depth of impact at a disrupted node from the horizontal propagation of impact across the network, the ripple effect. Fourth, and as its central contribution, the chapter critically reviews the metrics used to assess supply chain resilience against disruptions, presenting formal operations research formulations of time-to-recovery, performance loss, and resilience indices, and addressing whether disruption measurement and resilience assessment constitute analytically distinct exercises. The chapter closes by identifying"
     },
     {
-      "title": "M 4.9 - south of the Fiji Islands",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u81e",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-23T07:10:52.179Z",
-      "summary": "south of the Fiji Islands · Magnitude 4.9 · Status: reviewed"
-    },
-    {
       "title": "SPAR-GS: Semantic Prior-Guided Representation Allocation for Satellite Gaussian Splatting",
       "url": "https://arxiv.org/abs/2612.38330v1",
       "source": "arXiv",
@@ -416,7 +448,7 @@
       "title": "Green notification for tropical cyclone ZITA-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0 (0 in Tropical Storm).",
       "url": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001357",
       "publishedAt": "Tue, 22 Dec 2026 08:20:34 GMT",
-      "summary": "From 22/12/2026 to 23/12/2026, a Hurricane/Typhoon > 74 mph (maximum wind speed of 120 km/h) ZITA-26 was active in SEPacific. The cyclone affects these countries: French Polynesia (vulnerability High). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 0 (0 in tropical storm)."
+      "summary": "From 22/12/2026 to 24/12/2026, a Tropical Storm (maximum wind speed of 120 km/h) ZITA-26 was active in SEPacific. The cyclone affects these countries: French Polynesia (vulnerability High). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 0 (0 in tropical storm)."
     },
     {
       "title": "TRACE: Adaptive Multi-Track Verification for Zero-Tuning Open-Vocabulary Remote Sensing Change Detection",
@@ -521,14 +553,6 @@
       "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034681",
       "publishedAt": "Mon, 21 Dec 2026 16:00:48 GMT",
       "summary": "On 20/12/2026, a forest fire started in South Sudan, until 21/12/2026."
-    },
-    {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green forest fire notification in South Sudan",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034676",
-      "publishedAt": "Mon, 21 Dec 2026 12:01:21 GMT",
-      "summary": "On 18/12/2026, a forest fire started in South Sudan, until 20/12/2026."
     },
     {
       "source": "GDACS",
@@ -641,14 +665,6 @@
       "category": "Research preprint",
       "publishedAt": "2026-12-19T22:21:35Z",
       "summary": "Seasonal-to-multiyear wind forecasts could inform maintenance, reserve procurement and hedging, but their skill has been assessed in limited regions and rarely beyond twelve months. We evaluate hindcasts of seasonal-mean 10 m wind speed from the CESM2 Seasonal-to-Multiyear Large Ensemble (SMYLE) against two atmospheric reanalyses. Focusing on hindcasts initialized in 1958-2017, we compare the hindcasts with an uninitialized large ensemble to separate the contribution of initialization from that of external forcing. Initialization adds significant skill at seasonal range in seven of the ten regions. Forecasts are skillful throughout the first year in northeast Brazil and India, with correlations up to 0.77, and in winter along the coast of China. This skill comes mostly from tropical modes that SMYLE predicts well, particularly the El Nino-Southern Oscillation (ENSO). Beyond twelve months, detrended skill persists up to 13-16 months in northeast Brazil and 22 months in India's April-June season. However, more than half of regional capacity lies where the wind is modulated by extratropical modes such as the North Atlantic Oscillation (NAO). SMYLE represents the NAO realistically but does not predict it well. In the ten analysis regions, about two thirds of capacity sit where SMYLE's margin over persistence is too small to detect. A second system, E3SMv2.1-SMYLE, predicts the wint"
-    },
-    {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green forest fire notification in Australia",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034641",
-      "publishedAt": "Sat, 19 Dec 2026 16:01:05 GMT",
-      "summary": "On 18/12/2026, a forest fire started in Australia, until 20/12/2026."
     },
     {
       "source": "GDACS",
@@ -927,8 +943,8 @@
     {
       "source": "USGS Earthquake Hazards Program",
       "status": "ok",
-      "received": 15,
-      "added": 15
+      "received": 17,
+      "added": 17
     },
     {
       "source": "WMO SWIC · Iran Meteorological Organization",
@@ -943,16 +959,16 @@
       "added": 35
     },
     {
-      "source": "GDACS",
-      "status": "ok",
-      "received": 189,
-      "added": 25
-    },
-    {
       "source": "arXiv",
       "status": "ok",
       "received": 80,
       "added": 47
+    },
+    {
+      "source": "GDACS",
+      "status": "ok",
+      "received": 193,
+      "added": 25
     }
   ],
   "sourceErrors": [],
