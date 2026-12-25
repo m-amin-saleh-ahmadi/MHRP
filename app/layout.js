@@ -85,6 +85,14 @@ function NetworkFooter() {
     ["DOAJ", "https://doaj.org/"],
     ["Zenodo", "https://zenodo.org/"]
   ];
+  const relatedPaths = [
+    ["R-D · Hazard science & geospatial methods", "https://m-amin-saleh-ahmadi.github.io/R-D/", "⌘"],
+    ["Risk · Probabilistic analysis & decision support", "https://m-amin-saleh-ahmadi.github.io/Risk/", "◈"],
+    ["QC · Infrastructure asset integrity", "https://m-amin-saleh-ahmadi.github.io/QC/", "✓"],
+    ["CEE · Civil engineering fundamentals", "https://m-amin-saleh-ahmadi.github.io/CEE/", "▤"],
+    ["Fractal · Systems engineering", "https://m-amin-saleh-ahmadi.github.io/Fractal/", "⌘"],
+    ["Main · Engineering Intelligence", "https://m-amin-saleh-ahmadi.github.io/", "⌂"]
+  ];
   const learningResources = [
     ["FAO eLearning · free; badge varies", "https://elearning.fao.org/"],
     ["InforMEA · free certificates on most courses", "https://elearning.informea.org/"],
@@ -156,6 +164,7 @@ function NetworkFooter() {
       <div className="mhrp-network-head"><a href="https://m-amin-saleh-ahmadi.github.io/" className="mhrp-network-brand">M.A.S.A.<small>ENGINEERING · RESEARCH · DIGITAL PLATFORMS</small></a><a href="https://m-amin-saleh-ahmadi.github.io/sites.html">All Websites ↗</a></div>
       <section><div className="mhrp-network-title"><b>Websites & Platforms</b><span>One Connected Network</span></div><div className="mhrp-network-sites">{websites.map(([name,url,icon])=><a href={url} key={name}><i aria-hidden="true">{icon}</i><span>{name}</span><em>↗</em></a>)}</div></section>
       <section className="mhrp-fractal"><div className="mhrp-network-title"><b>Fractal Network Architecture</b><span>Root → domains → sites → repositories / channels</span></div><ul className="mhrp-fractal-tree"><li className="mhrp-fractal-root"><a href={fractalTree.url}>{fractalTree.title}</a><ul>{fractalTree.children.map(renderFractalNode)}</ul></li></ul></section>
+      <section className="mhrp-related-pathways"><div className="mhrp-network-title"><b>Related Technical Pathways</b><span>Reciprocal references across the M.A.S.A. research and engineering network</span></div><div className="mhrp-network-sites">{relatedPaths.map(([name,url,icon])=><a href={url} key={url}><i aria-hidden="true">{icon}</i><span>{name}</span><em>↗</em></a>)}</div><p className="mhrp-related-note">Use these cross-domain links to trace methods, engineering evidence and implementation pathways. Scientific claims and operational decisions must still be supported by the primary sources cited in the relevant page.</p></section>
       <section><div className="mhrp-network-title"><b>Social & Professional Profiles</b><span>Official Public Channels</span></div><div className="mhrp-network-social">{socials.map(([name,url,icon])=><a href={url} key={name} target="_blank" rel="noopener noreferrer"><img src={"https://cdn.simpleicons.org/"+icon+"/dce9f2"} alt="" loading="lazy"/><span>{name}</span></a>)}</div></section>
       {resourceSection("Scientific Databases & Authoritative Data", dataResources)}
       {resourceSection("Specialist Learning & Credentials", learningResources)}
