@@ -11,6 +11,30 @@ export const metadata = {
   }
 };
 
+function NetworkHeader() {
+  const links = [
+    ["Main", "https://m-amin-saleh-ahmadi.github.io/"],
+    ["R&D", "https://m-amin-saleh-ahmadi.github.io/R-D/"],
+    ["Risk", "https://m-amin-saleh-ahmadi.github.io/Risk/"],
+    ["QC", "https://m-amin-saleh-ahmadi.github.io/QC/"],
+    ["CEE", "https://m-amin-saleh-ahmadi.github.io/CEE/"],
+    ["MHRP", "https://m-amin-saleh-ahmadi.github.io/MHRP/"],
+    ["Fractal", "https://m-amin-saleh-ahmadi.github.io/Fractal/"],
+    ["All Websites", "https://m-amin-saleh-ahmadi.github.io/sites.html"]
+  ];
+  return (
+    <div className="masa-networkbar">
+      <div className="masa-networkbar-inner">
+        <a className="masa-network-brand" href="https://m-amin-saleh-ahmadi.github.io/" aria-label="M.A.S.A. home">M.A.S.A.</a>
+        <span className="masa-network-caption">Engineering intelligence · connected specialist network</span>
+        <nav className="masa-network-links" aria-label="M.A.S.A. website network">
+          {links.map(([label, url]) => <a href={url} key={label} aria-current={label === "MHRP" ? "page" : undefined} className={label === "All Websites" ? "masa-network-all" : undefined}>{label}</a>)}
+        </nav>
+      </div>
+    </div>
+  );
+}
+
 function NetworkFooter() {
   const websites = [
     ["M.A.S.A. Portal", "https://m-amin-saleh-ahmadi.github.io/", "⌂"],
@@ -143,7 +167,7 @@ function NetworkFooter() {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body>{children}<NetworkFooter /></body>
+      <body><NetworkHeader />{children}<NetworkFooter /></body>
     </html>
   );
 }
