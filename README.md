@@ -26,7 +26,6 @@ MHRP is an international knowledge and intelligence portal connecting multi-haza
 - React
 - Static export for GitHub Pages compatibility
 - GitHub Actions for scheduled public-feed refresh
-- Vercel project connected to this repository
 
 ## Local development
 
@@ -59,9 +58,11 @@ A production-grade editorial pipeline should add source-specific adapters, rate 
 
 ## Deployment
 
+- Hosting policy: GitHub Pages only; static export; no external or paid hosting.
+- Build workflow: `.github/workflows/pages.yml`
+- Scheduled refresh and Pages deployment: `.github/workflows/daily-refresh.yml`
 - GitHub repository: https://github.com/m-amin-saleh-ahmadi/MHRP
 - GitHub Pages path: https://m-amin-saleh-ahmadi.github.io/MHRP/
-- Vercel project: mhrp
 
 The application is configured for static export. The only supported public deployment target for this project is GitHub Pages. The `pages.yml` workflow builds the static export and deploys it through GitHub Actions. Do not configure or use Vercel, Cloudflare Pages/Workers, Render, Replit hosting, or another external hosting provider for this site.
 
