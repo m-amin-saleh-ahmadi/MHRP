@@ -63,7 +63,7 @@ A production-grade editorial pipeline should add source-specific adapters, rate 
 - GitHub Pages path: https://m-amin-saleh-ahmadi.github.io/MHRP/
 - Vercel project: mhrp
 
-The application is configured for static export. For Vercel, use the generated `out` directory as the output directory or switch to a server deployment before enabling server-only features.
+The application is configured for static export. The only supported public deployment target for this project is GitHub Pages. The `pages.yml` workflow builds the static export and deploys it through GitHub Actions. Do not configure or use Vercel, Cloudflare Pages/Workers, Render, Replit hosting, or another external hosting provider for this site.
 
 ## Editorial principles
 
