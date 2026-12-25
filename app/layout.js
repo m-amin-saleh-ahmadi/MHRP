@@ -20,6 +20,7 @@ function NetworkHeader() {
     ["CEE", "https://m-amin-saleh-ahmadi.github.io/CEE/"],
     ["MHRP", "https://m-amin-saleh-ahmadi.github.io/MHRP/"],
     ["Fractal", "https://m-amin-saleh-ahmadi.github.io/Fractal/"],
+    ["Network Intelligence", "/MHRP/network-intelligence/"],
     ["All Websites", "https://m-amin-saleh-ahmadi.github.io/sites.html"]
   ];
   return (
