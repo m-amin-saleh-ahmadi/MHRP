@@ -71,6 +71,52 @@ function NetworkFooter() {
     ["UN CC:eLearn · free learning; many certificates paid", "https://unccelearn.org/"],
     ["World Bank Open Learning Campus · credential varies", "https://olc.worldbank.org/"]
   ];
+  const fractalTree = {
+    title: "M.A.S.A. · Engineering Intelligence",
+    url: "https://m-amin-saleh-ahmadi.github.io/",
+    children: [
+      { title: "Research & systems science", url: "https://m-amin-saleh-ahmadi.github.io/R-D/", children: [
+        { title: "R-D · Website", url: "https://m-amin-saleh-ahmadi.github.io/R-D/" },
+        { title: "R-D · GitHub source", url: "https://github.com/m-amin-saleh-ahmadi/R-D" },
+        { title: "Risk · Website", url: "https://m-amin-saleh-ahmadi.github.io/Risk/" },
+        { title: "Risk · GitHub source", url: "https://github.com/m-amin-saleh-ahmadi/Risk" },
+        { title: "MHRP · Website", url: "https://m-amin-saleh-ahmadi.github.io/MHRP/" },
+        { title: "MHRP · GitHub source", url: "https://github.com/m-amin-saleh-ahmadi/MHRP" },
+        { title: "Fractal · Systems engineering", url: "https://m-amin-saleh-ahmadi.github.io/Fractal/" }
+      ]},
+      { title: "Applied engineering & professional practice", url: "https://m-amin-saleh-ahmadi.github.io/QC/", children: [
+        { title: "QC · Website", url: "https://m-amin-saleh-ahmadi.github.io/QC/" },
+        { title: "QC · GitHub source", url: "https://github.com/m-amin-saleh-ahmadi/QC" },
+        { title: "CEE · Website", url: "https://m-amin-saleh-ahmadi.github.io/CEE/" },
+        { title: "CEE · GitHub source", url: "https://github.com/m-amin-saleh-ahmadi/CEE" }
+      ]},
+      { title: "Data, software & knowledge infrastructure", url: "https://m-amin-saleh-ahmadi.github.io/data-hub.html", children: [
+        { title: "Open Data & API Hub", url: "https://m-amin-saleh-ahmadi.github.io/data-hub.html" },
+        { title: "Open Scientific API Lab", url: "https://m-amin-saleh-ahmadi.github.io/open-data-api-lab.html" },
+        { title: "Main · GitHub source", url: "https://github.com/m-amin-saleh-ahmadi/m-amin-saleh-ahmadi.github.io" }
+      ]},
+      { title: "Social & professional identity", url: "https://github.com/m-amin-saleh-ahmadi", children: [
+        { title: "GitHub", url: "https://github.com/m-amin-saleh-ahmadi" },
+        { title: "LinkedIn", url: "https://ir.linkedin.com/in/mohammad-amin-saleh-ahmadi-681a10a7" },
+        { title: "Telegram · Disaster Engineering", url: "https://t.me/disaster_engineering" },
+        { title: "Telegram · Rehabilitation", url: "https://t.me/rehabillation" },
+        { title: "Instagram · Disasters Engineering", url: "https://www.instagram.com/disasters.engineering/" },
+        { title: "Instagram · M.A.S.A. QC", url: "https://www.instagram.com/m.a.s.a.qc/" },
+        { title: "TikTok · Disasters Engineering", url: "https://www.tiktok.com/@Disasters_Engineering" },
+        { title: "YouTube", url: "https://www.youtube.com/@mohammad.amin.saleh.ahmadi" },
+        { title: "Mastodon", url: "https://techhub.social/@Disasters" },
+        { title: "Substack", url: "https://substack.com/profile/121726981" },
+        { title: "Bluesky", url: "https://bsky.app/profile/disasters.bsky.social" }
+      ]}
+    ]
+  };
+  const renderFractalNode = (node) => (
+    <li key={node.url + node.title}>
+      <a href={node.url}>{node.title}</a>
+      {node.children?.length ? <ul>{node.children.map(renderFractalNode)}</ul> : null}
+    </li>
+  );
+
   const resourceSection = (title, items) => (
     <section>
       <div className="mhrp-network-title"><b>{title}</b><span>Official data & learning providers</span></div>
@@ -81,6 +127,7 @@ function NetworkFooter() {
     <footer className="mhrp-network-footer">
       <div className="mhrp-network-head"><a href="https://m-amin-saleh-ahmadi.github.io/" className="mhrp-network-brand">M.A.S.A.<small>ENGINEERING · RESEARCH · DIGITAL PLATFORMS</small></a><a href="https://m-amin-saleh-ahmadi.github.io/sites.html">All Websites ↗</a></div>
       <section><div className="mhrp-network-title"><b>Websites & Platforms</b><span>One Connected Network</span></div><div className="mhrp-network-sites">{websites.map(([name,url,icon])=><a href={url} key={name}><i aria-hidden="true">{icon}</i><span>{name}</span><em>↗</em></a>)}</div></section>
+      <section className="mhrp-fractal"><div className="mhrp-network-title"><b>Fractal Network Architecture</b><span>Root → domains → sites → repositories / channels</span></div><ul className="mhrp-fractal-tree"><li className="mhrp-fractal-root"><a href={fractalTree.url}>{fractalTree.title}</a><ul>{fractalTree.children.map(renderFractalNode)}</ul></li></ul></section>
       <section><div className="mhrp-network-title"><b>Social & Professional Profiles</b><span>Official Public Channels</span></div><div className="mhrp-network-social">{socials.map(([name,url,icon])=><a href={url} key={name} target="_blank" rel="noopener noreferrer"><img src={"https://cdn.simpleicons.org/"+icon+"/dce9f2"} alt="" loading="lazy"/><span>{name}</span></a>)}</div></section>
       {resourceSection("Scientific Databases & Authoritative Data", dataResources)}
       {resourceSection("Specialist Learning & Credentials", learningResources)}
