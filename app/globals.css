@@ -259,3 +259,7 @@ body{font-family:"DM Sans",Inter,system-ui,sans-serif;line-height:1.72}
 .mhrp-fractal-tree .mhrp-fractal-root>ul>li>ul>li>a:before{content:"↳";color:#6ed4c9;margin-right:6px}
 @media(max-width:900px){.mhrp-fractal-tree .mhrp-fractal-root>ul{flex-wrap:wrap;gap:10px}.mhrp-fractal-tree .mhrp-fractal-root>ul>li{flex:1 1 42%;max-width:48%}}
 @media(max-width:600px){.mhrp-fractal-tree .mhrp-fractal-root>ul{display:grid;grid-template-columns:1fr;padding-top:18px}.mhrp-fractal-tree .mhrp-fractal-root>ul>li{max-width:none;align-items:stretch;padding-left:13px;border-left:1px solid #4d8998}.mhrp-fractal-tree .mhrp-fractal-root>ul>li:before,.mhrp-fractal-tree .mhrp-fractal-root>ul>li:after{display:none}.mhrp-fractal-tree .mhrp-fractal-root>ul>li>a{justify-content:flex-start}}
+
+/* Reciprocal cross-domain references */
+.mhrp-related-pathways{border-color:rgba(117,208,192,.35)!important;background:linear-gradient(145deg,#102f3a,#0d222c)!important}
+.mhrp-related-note{margin:10px 0 0;color:#91aaa9;font-size:9px;line-height:1.65}
