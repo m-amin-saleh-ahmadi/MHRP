@@ -23,7 +23,9 @@ function NetworkFooter() {
     ["Open Scientific API Lab", "https://m-amin-saleh-ahmadi.github.io/open-data-api-lab.html", "⌗"],
     ["Data Hub", "https://m-amin-saleh-ahmadi.github.io/data-hub.html", "⌗"],
     ["Operator Workspace", "https://m-amin-saleh-ahmadi.github.io/operator-workspace.html", "⚙"],
-    ["MHRP Calculation Tools", "https://m-amin-saleh-ahmadi.github.io/MHRP/tools/", "∑"]
+    ["MHRP Calculation Tools", "https://m-amin-saleh-ahmadi.github.io/MHRP/tools/", "∑"],
+    ["Daily Research & Engineering Brief", "https://m-amin-saleh-ahmadi.github.io/daily-research-news.html", "▣"],
+    ["Research Updates · Atom Feed", "https://m-amin-saleh-ahmadi.github.io/daily-research-feed.xml", "◌"]
   ];
   const socials = [
     ["LinkedIn", "https://ir.linkedin.com/in/mohammad-amin-saleh-ahmadi-681a10a7", "linkedin"],
@@ -78,6 +80,8 @@ function NetworkFooter() {
       { title: "Research & systems science", url: "https://m-amin-saleh-ahmadi.github.io/R-D/", children: [
         { title: "R-D · Website", url: "https://m-amin-saleh-ahmadi.github.io/R-D/" },
         { title: "R-D · GitHub source", url: "https://github.com/m-amin-saleh-ahmadi/R-D" },
+        { title: "Daily Research & Engineering Brief", url: "https://m-amin-saleh-ahmadi.github.io/daily-research-news.html" },
+        { title: "Research Updates · Atom Feed", url: "https://m-amin-saleh-ahmadi.github.io/daily-research-feed.xml" },
         { title: "Risk · Website", url: "https://m-amin-saleh-ahmadi.github.io/Risk/" },
         { title: "Risk · GitHub source", url: "https://github.com/m-amin-saleh-ahmadi/Risk" },
         { title: "MHRP · Website", url: "https://m-amin-saleh-ahmadi.github.io/MHRP/" },
