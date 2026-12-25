@@ -235,3 +235,26 @@ body{font-family:"DM Sans",Inter,system-ui,sans-serif;line-height:1.72}
 .library-literature-note b{color:#174a5a}
 @media(max-width:980px){.library-literature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.library-literature-grid{grid-template-columns:1fr}.library-literature{padding-left:14px;padding-right:14px}}
+
+/* Recursive fractal directory shared with the M.A.S.A. network footer */
+.mhrp-fractal{margin:18px 0;padding:16px;border:1px solid rgba(111,221,211,.25);border-radius:16px;background:radial-gradient(ellipse at 50% 0,rgba(26,86,105,.34),rgba(8,24,39,.72) 70%)}
+.mhrp-fractal-tree,.mhrp-fractal-tree ul{list-style:none;margin:0;padding:0}
+.mhrp-fractal-tree>.mhrp-fractal-root{display:flex;flex-direction:column;align-items:center}
+.mhrp-fractal-tree a{display:inline-flex;align-items:center;justify-content:center;max-width:100%;padding:8px 11px;border:1px solid rgba(113,181,194,.35);border-radius:9px;background:linear-gradient(145deg,#153a50,#10283c);color:#eafaff;text-align:center;text-decoration:none;font-size:11px;font-weight:700;line-height:1.35;transition:transform .16s,border-color .16s}
+.mhrp-fractal-tree a:hover{border-color:#83e5d7;background:#1a5260;color:white;transform:translateY(-1px)}
+.mhrp-fractal-root>a{padding:12px 20px;font-size:13px;letter-spacing:.04em;background:linear-gradient(110deg,#17616a,#1b4260);border-color:#6bc8c5}
+.mhrp-fractal-tree .mhrp-fractal-root>ul{position:relative;display:flex;justify-content:center;align-items:flex-start;gap:12px;width:100%;padding-top:27px;margin-top:8px}
+.mhrp-fractal-tree .mhrp-fractal-root>ul:before{content:"";position:absolute;top:0;left:50%;height:14px;border-left:1px solid #4d8998}
+.mhrp-fractal-tree .mhrp-fractal-root>ul>li{position:relative;display:flex;flex:1 1 0;min-width:0;flex-direction:column;align-items:center;gap:8px}
+.mhrp-fractal-tree .mhrp-fractal-root>ul>li:before{content:"";position:absolute;top:-27px;left:50%;height:13px;border-left:1px solid #4d8998}
+.mhrp-fractal-tree .mhrp-fractal-root>ul>li:after{content:"";position:absolute;top:-14px;left:0;right:0;border-top:1px solid #4d8998}
+.mhrp-fractal-tree .mhrp-fractal-root>ul>li:first-child:after{left:50%}
+.mhrp-fractal-tree .mhrp-fractal-root>ul>li:last-child:after{right:50%}
+.mhrp-fractal-tree .mhrp-fractal-root>ul>li:only-child:after{display:none}
+.mhrp-fractal-tree .mhrp-fractal-root>ul>li>ul{display:flex;flex-direction:column;align-items:stretch;gap:5px;width:100%;padding:8px 0 0 12px;margin:0;border-left:1px dashed #315c70}
+.mhrp-fractal-tree .mhrp-fractal-root>ul>li>ul:before{display:none}
+.mhrp-fractal-tree .mhrp-fractal-root>ul>li>ul>li{display:block}
+.mhrp-fractal-tree .mhrp-fractal-root>ul>li>ul>li>a{display:flex;justify-content:flex-start;width:100%;padding:6px 8px;font-size:10px;background:#0e2638;border-color:#27495e;text-align:left}
+.mhrp-fractal-tree .mhrp-fractal-root>ul>li>ul>li>a:before{content:"↳";color:#6ed4c9;margin-right:6px}
+@media(max-width:900px){.mhrp-fractal-tree .mhrp-fractal-root>ul{flex-wrap:wrap;gap:10px}.mhrp-fractal-tree .mhrp-fractal-root>ul>li{flex:1 1 42%;max-width:48%}}
+@media(max-width:600px){.mhrp-fractal-tree .mhrp-fractal-root>ul{display:grid;grid-template-columns:1fr;padding-top:18px}.mhrp-fractal-tree .mhrp-fractal-root>ul>li{max-width:none;align-items:stretch;padding-left:13px;border-left:1px solid #4d8998}.mhrp-fractal-tree .mhrp-fractal-root>ul>li:before,.mhrp-fractal-tree .mhrp-fractal-root>ul>li:after{display:none}.mhrp-fractal-tree .mhrp-fractal-root>ul>li>a{justify-content:flex-start}}
