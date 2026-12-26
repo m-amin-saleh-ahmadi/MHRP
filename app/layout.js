@@ -25,6 +25,7 @@ function NetworkHeader() {
     ["Control Center", "https://m-amin-saleh-ahmadi.github.io/social/control-center.html"],
     ["Network Map", "https://m-amin-saleh-ahmadi.github.io/network/"],
     ["Research Digest", "https://m-amin-saleh-ahmadi.github.io/social/intelligence.html"],
+    ["Daily Research Brief", "https://m-amin-saleh-ahmadi.github.io/daily-research-news.html"],
     ["All Websites", "https://m-amin-saleh-ahmadi.github.io/sites.html"]
   ];
   return (
@@ -58,6 +59,7 @@ function NetworkFooter() {
     ["Social Intelligence Hub", "https://m-amin-saleh-ahmadi.github.io/social/", "◎"],
     ["Unified Control Center", "https://m-amin-saleh-ahmadi.github.io/social/control-center.html", "⚙"],
     ["Research Intelligence Digest", "https://m-amin-saleh-ahmadi.github.io/social/intelligence.html", "◷"],
+    ["Daily Research & Engineering Brief", "https://m-amin-saleh-ahmadi.github.io/daily-research-news.html", "▣"],
     ["Research Updates · Atom Feed", "https://m-amin-saleh-ahmadi.github.io/daily-research-feed.xml", "◌"]
   ];
   const socials = [
