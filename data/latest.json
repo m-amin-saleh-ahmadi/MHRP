@@ -1,22 +1,126 @@
 {
-  "generatedAt": "2026-12-25T06:00:12.197Z",
-  "itemCount": 110,
+  "generatedAt": "2026-12-26T05:50:35.490Z",
+  "itemCount": 101,
   "items": [
+    {
+      "title": "M 4.6 - 23 km SE of Kushima, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8l1",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-26T01:53:56.838Z",
+      "summary": "23 km SE of Kushima, Japan · Magnitude 4.6 · Status: reviewed"
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green earthquake (Magnitude 5.5M, Depth:35km) in Indonesia 25/12/2026 21:52 UTC, 260 thousand in MMI IV.",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584383",
+      "publishedAt": "Fri, 25 Dec 2026 22:06:14 GMT",
+      "summary": "On 12/25/2026 9:52:23 PM, an earthquake occurred in Indonesia potentially affecting 260 thousand in MMI IV. The earthquake had Magnitude 5.5M, Depth:35km."
+    },
+    {
+      "title": "M 5.5 - 199 km N of Palu, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jv",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-25T21:52:23.612Z",
+      "summary": "199 km N of Palu, Indonesia · Magnitude 5.5 · Status: reviewed"
+    },
     {
       "source": "GDACS",
       "category": "Disaster alert",
       "title": "Green forest fire notification in South Sudan, Central African Republic",
       "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034735",
-      "publishedAt": "Fri, 25 Dec 2026 04:01:46 GMT",
+      "publishedAt": "Fri, 25 Dec 2026 20:01:53 GMT",
       "summary": "On 19/12/2026, a forest fire started in South Sudan, Central African Republic, until 24/12/2026."
     },
     {
       "source": "GDACS",
       "category": "Disaster alert",
-      "title": "Green forest fire notification in Australia",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034682",
-      "publishedAt": "Fri, 25 Dec 2026 04:01:43 GMT",
-      "summary": "On 19/12/2026, a forest fire started in Australia, until 21/12/2026."
+      "title": "Green forest fire notification in Central African Republic",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034749",
+      "publishedAt": "Fri, 25 Dec 2026 20:00:44 GMT",
+      "summary": "On 22/12/2026, a forest fire started in Central African Republic, until 25/12/2026."
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in Brazil",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034748",
+      "publishedAt": "Fri, 25 Dec 2026 20:00:24 GMT",
+      "summary": "On 23/12/2026, a forest fire started in Brazil, until 25/12/2026."
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in Central African Republic",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034747",
+      "publishedAt": "Fri, 25 Dec 2026 16:01:27 GMT",
+      "summary": "On 19/12/2026, a forest fire started in Central African Republic, until 25/12/2026."
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in Central African Republic, South Sudan",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034746",
+      "publishedAt": "Fri, 25 Dec 2026 16:00:33 GMT",
+      "summary": "On 21/12/2026, a forest fire started in Central African Republic, South Sudan, until 25/12/2026."
+    },
+    {
+      "title": "M 4.9 - 135 km SW of Puerto Madero, Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8i2",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-25T15:18:16.354Z",
+      "summary": "135 km SW of Puerto Madero, Mexico · Magnitude 4.9 · Status: reviewed"
+    },
+    {
+      "title": "M 4.5 - 74 km E of Kyzyl-Eshme, Kyrgyzstan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8hq",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-25T14:46:42.817Z",
+      "summary": "74 km E of Kyzyl-Eshme, Kyrgyzstan · Magnitude 4.5 · Status: reviewed"
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in South Sudan",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034734",
+      "publishedAt": "Fri, 25 Dec 2026 12:00:57 GMT",
+      "summary": "On 20/12/2026, a forest fire started in South Sudan, until 25/12/2026."
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in Central African Republic",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034739",
+      "publishedAt": "Fri, 25 Dec 2026 12:00:31 GMT",
+      "summary": "On 21/12/2026, a forest fire started in Central African Republic, until 25/12/2026."
+    },
+    {
+      "title": "M 5.0 - South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8gw",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-25T11:45:56.417Z",
+      "summary": "South Sandwich Islands region · Magnitude 5 · Status: reviewed"
+    },
+    {
+      "title": "M 5.1 - 173 km ESE of Gizo, Solomon Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8fv",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-25T09:16:36.739Z",
+      "summary": "173 km ESE of Gizo, Solomon Islands · Magnitude 5.1 · Status: reviewed"
+    },
+    {
+      "title": "Tropical Cyclone 08P",
+      "url": "https://www.metoc.navy.mil/jtwc/products/sh0827.tcw",
+      "source": "NASA EONET",
+      "category": "Natural event",
+      "publishedAt": "2026-12-25T06:00:00Z",
+      "summary": "Severe Storms"
     },
     {
       "source": "GDACS",
@@ -24,15 +128,7 @@
       "title": "Green forest fire notification in Côte d'Ivoire",
       "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034742",
       "publishedAt": "Fri, 25 Dec 2026 04:01:28 GMT",
-      "summary": "On 19/12/2026, a forest fire started in Côte d'Ivoire, until 24/12/2026."
-    },
-    {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green forest fire notification in South Sudan",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034734",
-      "publishedAt": "Fri, 25 Dec 2026 04:01:20 GMT",
-      "summary": "On 20/12/2026, a forest fire started in South Sudan, until 24/12/2026."
+      "summary": "On 19/12/2026, a forest fire started in Côte d'Ivoire, until 25/12/2026."
     },
     {
       "source": "GDACS",
@@ -40,31 +136,7 @@
       "title": "Green forest fire notification in Senegal",
       "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034740",
       "publishedAt": "Fri, 25 Dec 2026 04:01:14 GMT",
-      "summary": "On 20/12/2026, a forest fire started in Senegal, until 24/12/2026."
-    },
-    {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green forest fire notification in Central African Republic",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034739",
-      "publishedAt": "Fri, 25 Dec 2026 04:00:59 GMT",
-      "summary": "On 21/12/2026, a forest fire started in Central African Republic, until 24/12/2026."
-    },
-    {
-      "title": "M 4.5 - 93 km SSW of Atocha, Bolivia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ep",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-25T03:29:13.181Z",
-      "summary": "93 km SSW of Atocha, Bolivia · Magnitude 4.5 · Status: reviewed"
-    },
-    {
-      "title": "M 4.8 - 17 km WSW of Orkney, South Africa",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ek",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-25T02:47:09.136Z",
-      "summary": "17 km WSW of Orkney, South Africa · Magnitude 4.8 · Status: reviewed"
+      "summary": "On 20/12/2026, a forest fire started in Senegal, until 25/12/2026."
     },
     {
       "source": "GDACS",
@@ -72,7 +144,7 @@
       "title": "Green forest fire notification in Chad",
       "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034741",
       "publishedAt": "Fri, 25 Dec 2026 00:01:44 GMT",
-      "summary": "On 19/12/2026, a forest fire started in Chad, until 24/12/2026."
+      "summary": "On 19/12/2026, a forest fire started in Chad, until 25/12/2026."
     },
     {
       "source": "GDACS",
@@ -80,87 +152,7 @@
       "title": "Green forest fire notification in South Sudan",
       "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034738",
       "publishedAt": "Fri, 25 Dec 2026 00:00:49 GMT",
-      "summary": "On 22/12/2026, a forest fire started in South Sudan, until 24/12/2026."
-    },
-    {
-      "title": "M 4.8 - 2 km S of Yamato, Japan",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8dl",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-24T23:00:23.005Z",
-      "summary": "2 km S of Yamato, Japan · Magnitude 4.8 · Status: reviewed"
-    },
-    {
-      "title": "Tropical Cyclone 08P",
-      "url": "https://www.metoc.navy.mil/jtwc/products/sh0827.tcw",
-      "source": "NASA EONET",
-      "category": "Natural event",
-      "publishedAt": "2026-12-24T18:00:00Z",
-      "summary": "Severe Storms"
-    },
-    {
-      "title": "M 5.0 - Southwest Indian Ridge",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8cg",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-24T17:35:11.036Z",
-      "summary": "Southwest Indian Ridge · Magnitude 5 · Status: reviewed"
-    },
-    {
-      "title": "M 5.1 - 130 km S of Kokopo, Papua New Guinea",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8cb",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-24T16:59:57.192Z",
-      "summary": "130 km S of Kokopo, Papua New Guinea · Magnitude 5.1 · Status: reviewed"
-    },
-    {
-      "title": "M 5.0 - 17 km NNE of Dharamsala, India",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8c3",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-24T16:23:53.844Z",
-      "summary": "17 km NNE of Dharamsala, India · Magnitude 5 · Status: reviewed"
-    },
-    {
-      "title": "M 4.5 - western Indian-Antarctic Ridge",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bu",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-24T15:25:17.666Z",
-      "summary": "western Indian-Antarctic Ridge · Magnitude 4.5 · Status: reviewed"
-    },
-    {
-      "title": "M 4.5 - 17 km ENE of San Clemente, Chile",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bl",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-24T14:41:51.035Z",
-      "summary": "17 km ENE of San Clemente, Chile · Magnitude 4.5 · Status: reviewed"
-    },
-    {
-      "title": "M 5.3 - 76 km SSE of Pondaguitan, Philippines",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bk",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-24T14:37:12.397Z",
-      "summary": "76 km SSE of Pondaguitan, Philippines · Magnitude 5.3 · Status: reviewed"
-    },
-    {
-      "title": "M 5.2 - 78 km WSW of Tuapejat, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bi",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-24T14:22:39.831Z",
-      "summary": "78 km WSW of Tuapejat, Indonesia · Magnitude 5.2 · Status: reviewed"
-    },
-    {
-      "title": "M 5.0 - south of the Fiji Islands",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8b6",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-24T12:47:37.365Z",
-      "summary": "south of the Fiji Islands · Magnitude 5 · Status: reviewed"
+      "summary": "On 22/12/2026, a forest fire started in South Sudan, until 25/12/2026."
     },
     {
       "title": "Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery",
@@ -177,22 +169,6 @@
       "category": "Research preprint",
       "publishedAt": "2026-12-24T11:46:06Z",
       "summary": "The slope of the Gutenberg-Richter law, referred to as the b-value, is central to earthquake forecasting and fault mechanics. Works on its estimation have focused mostly on catalogue incompleteness, but little is known about how estimators behave when the magnitude distribution tapers above a corner magnitude, a condition detected in induced seismicity and during some sequences. Here, we compare five estimators using simulated data where the b-value is known. In complete catalogues, b-positive and b-more-positive, designed for incompleteness, overestimate b more than Aki-Utsu. In incomplete catalogues, however, Aki-Utsu severely underestimates b-value, whereas b-positive and b-more-positive remain more robust. Fitting b and the corner magnitude together (b-tapered) removes the bias in complete catalogues. Adding a detection function (b-tapered incomplete, introduced here) extends this to incomplete catalogues, provided enough events sample both ends of the distribution, but it can underestimate the b-value when detection changes rapidly. Our results suggest that no universal estimator exists and its choice should be based on the completeness and tapering of the catalogue."
-    },
-    {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green flood alert in South Africa",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104330",
-      "publishedAt": "Thu, 24 Dec 2026 08:28:31 GMT",
-      "summary": "On 19/12/2026, a flood started in South Africa, lasting until 21/12/2026 (last update). The flood caused 0 deaths and 0 displaced ."
-    },
-    {
-      "title": "M 4.5 - 83 km ENE of Puerto Ocopa, Peru",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ac",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-24T07:40:46.161Z",
-      "summary": "83 km ENE of Puerto Ocopa, Peru · Magnitude 4.5 · Status: reviewed"
     },
     {
       "title": "Maps as Claims: OpenMapTrust for Verifying Open Vector Maps Against Earth Observation Evidence",
@@ -217,14 +193,6 @@
       "category": "Research preprint",
       "publishedAt": "2026-12-24T07:07:42Z",
       "summary": "Remote-sensing change detection has diverged into four paradigms: binary, semantic, referring, and reasoning, each addressed by specialized models and increasingly driven by natural-language instructions. Existing unified models cover only part of this spectrum, merging binary and semantic detection or coupling detection with question answering, yet none handles all four paradigms in one model. We present InstructCD, an instruction-following framework that recasts every paradigm as one interface and extends referring change detection to simultaneous multi-category queries. A language query produces a set of tokens, and each token decodes to a mask, so the number and meaning of the outputs follow the instruction. A multimodal large language model generates the queries, a Temporal Scale Adapter encodes pre-change, post-change, and difference evidence, and a Flexible Mask Decoder outputs a variable number of masks. To evaluate these tasks, we build directional semantic queries, the multi-category referring set SECOND-Ref, and InstructCD-29K, a four-level reasoning benchmark whose supervision is recomputed deterministically from ground truth. Under a protocol where every baseline uses the same or a larger image encoder, InstructCD achieves the best primary metric on all four paradigms, and one jointly trained model rivals per-task specialists. Per-target evaluation and shuffled que"
-    },
-    {
-      "title": "M 4.7 - 13 km SSW of Santiago Tepextla, Mexico",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8a6",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-24T07:03:57.071Z",
-      "summary": "13 km SSW of Santiago Tepextla, Mexico · Magnitude 4.7 · Status: reviewed"
     },
     {
       "title": "REGISTRAR: Multimodal Remote Sensing Image Registration in the Agentic Era",
@@ -267,28 +235,12 @@
       "summary": "Categorizing ecosystems is an important component of both ecological modeling and conservation decision-making. We introduce VegBench, the first geospatial benchmark to focus on how well models recover hierarchical categorization of ecosystems, from coarse groupings (i.e. forest vs. desert) down to fine-scale vegetation types useful for diverse ecological tasks like protecting threatened species and mitigating wildfire. VegBench standardizes decades of expert-collected vegetation classification and accuracy assessment field surveys across the state of California for the purposes of geospatial model benchmarking, spanning 43,227 surveys of 359 vegetation alliances. We utilize VegBench to compare modern geoFMs against remote sensing and environmental covariate baselines, and find that even the best current models can capture broad ecological structure but fall short as ecological resolution approaches the fine-grained distinctions required for conservation decision-making. VegBench offers the geospatial AI community a much needed testbed to assess whether and when models capture ecologically-meaningful variation. The benchmark and codebase are available at https://vegbench.csail.mit.edu"
     },
     {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green forest fire notification in Central African Republic",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034731",
-      "publishedAt": "Thu, 24 Dec 2026 00:01:51 GMT",
-      "summary": "On 18/12/2026, a forest fire started in Central African Republic, until 25/12/2026."
-    },
-    {
       "title": "Approximating Wildfires with Graph Burning",
       "url": "https://arxiv.org/abs/2612.39958v1",
       "source": "arXiv",
       "category": "Research preprint",
       "publishedAt": "2026-12-23T20:47:29Z",
       "summary": "Wildfires are an increasingly devastating natural disaster worldwide, posing significant threats to ecosystems, infrastructure, and human life. One key attribute in determining a forest's susceptibility to wildfire is its dryness. In this paper, we propose a new information diffusion framework, the Wildfire Burning Model. This model combines approaches from the graph-burning and linear-threshold models. In Wildfire Burning, each vertex is initially assigned a dryness attribute between 0 and 1. The ignition threshold for a vertex depends on the fraction of its burning neighbours in comparison to its dryness. We define the fire-spreading number of a graph to be the number of timesteps it takes to completely burn the graph. When dryness is assigned randomly, this parameter is a random variable. We study the parameter in both random and deterministic settings, providing theoretical upper and lower bounds in the deterministic case. Through random simulations, we evaluate this model on Watts-Strogatz, $G(n,p)$, Preferential Attachment, and Duplication Divergence graphs to assess the impact of network topology on the time it takes to fully burn the graph."
-    },
-    {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green forest fire notification in Ghana",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034729",
-      "publishedAt": "Wed, 23 Dec 2026 20:01:28 GMT",
-      "summary": "On 18/12/2026, a forest fire started in Ghana, until 23/12/2026."
     },
     {
       "title": "Effects of Density Changes on a Novel Graph Burning Algorithm",
@@ -320,7 +272,7 @@
       "title": "Green forest fire notification in Central African Republic",
       "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034726",
       "publishedAt": "Wed, 23 Dec 2026 16:00:57 GMT",
-      "summary": "On 20/12/2026, a forest fire started in Central African Republic, until 23/12/2026."
+      "summary": "On 20/12/2026, a forest fire started in Central African Republic, until 25/12/2026."
     },
     {
       "source": "GDACS",
@@ -328,7 +280,7 @@
       "title": "Green forest fire notification in Central African Republic",
       "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034725",
       "publishedAt": "Wed, 23 Dec 2026 16:00:47 GMT",
-      "summary": "On 20/12/2026, a forest fire started in Central African Republic, until 23/12/2026."
+      "summary": "On 20/12/2026, a forest fire started in Central African Republic, until 25/12/2026."
     },
     {
       "source": "GDACS",
@@ -352,7 +304,7 @@
       "title": "Green forest fire notification in Central African Republic, Chad",
       "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034717",
       "publishedAt": "Wed, 23 Dec 2026 12:01:26 GMT",
-      "summary": "On 19/12/2026, a forest fire started in Central African Republic, Chad, until 23/12/2026."
+      "summary": "On 19/12/2026, a forest fire started in Central African Republic, Chad, until 25/12/2026."
     },
     {
       "title": "DCSTD: Degradation-Conditioned Scale-Transition Distillation for Remote Sensing Image Dehazing",
@@ -424,7 +376,7 @@
       "title": "Green forest fire notification in Cameroon",
       "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034718",
       "publishedAt": "Tue, 22 Dec 2026 20:01:04 GMT",
-      "summary": "On 19/12/2026, a forest fire started in Cameroon, until 23/12/2026."
+      "summary": "On 19/12/2026, a forest fire started in Cameroon, until 25/12/2026."
     },
     {
       "title": "Solar photovoltaic modules as optical sensors for lightning detection",
@@ -461,10 +413,18 @@
     {
       "source": "GDACS",
       "category": "Disaster alert",
+      "title": "Green forest fire notification in South Sudan",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034689",
+      "publishedAt": "Tue, 22 Dec 2026 12:01:05 GMT",
+      "summary": "On 18/12/2026, a forest fire started in South Sudan, until 23/12/2026."
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
       "title": "Green forest fire notification in Central African Republic",
       "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034688",
       "publishedAt": "Tue, 22 Dec 2026 12:00:29 GMT",
-      "summary": "On 19/12/2026, a forest fire started in Central African Republic, until 22/12/2026."
+      "summary": "On 19/12/2026, a forest fire started in Central African Republic, until 24/12/2026."
     },
     {
       "source": "GDACS",
@@ -536,7 +496,7 @@
       "title": "Green notification for tropical cyclone ZITA-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0 (0 in Tropical Storm).",
       "url": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001357",
       "publishedAt": "Tue, 22 Dec 2026 08:20:34 GMT",
-      "summary": "From 22/12/2026 to 24/12/2026, a Tropical Storm (maximum wind speed of 120 km/h) ZITA-26 was active in SEPacific. The cyclone affects these countries: French Polynesia (vulnerability High). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 0 (0 in tropical storm)."
+      "summary": "From 22/12/2026 to 25/12/2026, a Tropical Storm (maximum wind speed of 120 km/h) ZITA-26 was active in SEPacific. The cyclone affects these countries: French Polynesia (vulnerability High). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 0 (0 in tropical storm)."
     },
     {
       "title": "TRACE: Adaptive Multi-Track Verification for Zero-Tuning Open-Vocabulary Remote Sensing Change Detection",
@@ -595,14 +555,6 @@
       "summary": "GNSS and AIS messages are prone to spoofing, man-in-the-middle, or replay attacks. Protection against rogue vessels flooding AIS messages remains a challenge. Furthermore, vessels currently lack an accountability mechanism for their reported coordinates. Consequently, a vessel with malicious intent or one that has been compromised may potentially provide false positional information, thereby disrupting maritime operations. Solutions such as Galileo OSNMA provide signal authentication but fail to assure the signal origin. To address this issue, the Signal Authentication Service (SAS) is introduced, which assures the origin of the signal is a Galileo satellite. However, for the SAS to work, it requires certain artifacts to be made available in advance before verification can begin. These artifacts are time-bound and their generation beyond a certain timeframe is considered to be insecure. The delivery of these artifacts to vessels operating offshore is a challenge. At the same time, direct dependency on the Galileo GSC server is a privacy risk. Thus, a secure decentralized data delivery system is required. In this work, we propose an AIS-based data delivery system. We use a decentralized identity (DID) to authenticate AIS messages, provide replay protection, and the delivery of SAS artifacts. This work relies on LEO constellations for data delivery and falls back to peer-to-peer "
     },
     {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green earthquake (Magnitude 5.5M, Depth:118.503km) in United States 21/12/2026 20:47 UTC, Few people affected in MMI III.",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583745",
-      "publishedAt": "Mon, 21 Dec 2026 20:53:31 GMT",
-      "summary": "On 12/21/2026 8:47:04 PM, an earthquake occurred in United States potentially affecting Few people affected in MMI III. The earthquake had Magnitude 5.5M, Depth:118.503km."
-    },
-    {
       "title": "Optimizing the Restoration of Stranded Electric Vehicles Using Mobile Energy Storage Systems and Vehicle-to-Vehicle Charging",
       "url": "https://arxiv.org/abs/2612.35828v1",
       "source": "arXiv",
@@ -633,14 +585,6 @@
       "category": "Research preprint",
       "publishedAt": "2026-12-21T17:28:33Z",
       "summary": "Light-absorbing carbon materials (LAC) are major components of fires, soils, atmospheric haze, lakes, and oceans. Their light absorption can heat the atmosphere, melt snow, and be exploited in remote sensing to map the carbon burden of atmospheres, oceans, and even interstellar dust. This light absorption is commonly observed to be broadband at visible/near-infrared wavelengths, with a wavelength dependence, $w$, that results in brown or black colours. Empirical correlations have consistently shown that browner LAC (with higher $w$) are less light absorbing than black LAC (with low $w$). Here, we propose a physically based theory based on the Tauc model that explains this correlation. We modify Tauc theory from a two-parameter model to a single-parameter model (optical bandgap, $λ_g$) by anchoring the second Tauc parameter to a reference LAC material, chosen here as mature soot. The resulting model shows excellent agreement with a compilation of literature data spanning flame soot, biomass-burning and wildfire smoke, secondary organic aerosols, and soluble carbon in soils and rivers (humic and fulvic acids). The proposed theory provides a physics-based, fully differentiable formulation of LAC optical properties that can be directly implemented into Earth system models, field-data interpretation, and remote sensing retrieval algorithms."
-    },
-    {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green forest fire notification in South Sudan",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034681",
-      "publishedAt": "Mon, 21 Dec 2026 16:00:48 GMT",
-      "summary": "On 20/12/2026, a forest fire started in South Sudan, until 21/12/2026."
     },
     {
       "title": "FGSC-RSCIR: Fine-Grained Semantic Composition for Remote Sensing Composed Image Retrieval",
@@ -859,22 +803,6 @@
       "summary": "Volcanoes"
     },
     {
-      "title": "Wildfire Dugger, Cleburne, Alabama",
-      "url": "https://irwin.doi.gov/observer/incidents/2026-ALALF-000537",
-      "source": "NASA EONET",
-      "category": "Natural event",
-      "publishedAt": "2026-11-25T10:43:00Z",
-      "summary": "5 Miles SE from Piedmont, AL · Wildfires"
-    },
-    {
-      "title": "Krakatau Volcano, Indonesia",
-      "url": "https://volcano.si.edu/volcano.cfm?vn=262000",
-      "source": "NASA EONET",
-      "category": "Natural event",
-      "publishedAt": "2026-11-25T00:00:00Z",
-      "summary": "Volcanoes"
-    },
-    {
       "source": "WMO SWIC · Iran Meteorological Organization",
       "category": "Official weather warning",
       "title": "Yellow Marine Weather Warning NO.79",
@@ -887,8 +815,8 @@
     {
       "source": "USGS Earthquake Hazards Program",
       "status": "ok",
-      "received": 13,
-      "added": 13
+      "received": 6,
+      "added": 6
     },
     {
       "source": "WMO SWIC · Iran Meteorological Organization",
@@ -897,16 +825,16 @@
       "added": 1
     },
     {
-      "source": "GDACS",
-      "status": "ok",
-      "received": 167,
-      "added": 25
-    },
-    {
       "source": "NASA EONET",
       "status": "ok",
-      "received": 35,
-      "added": 35
+      "received": 33,
+      "added": 33
+    },
+    {
+      "source": "GDACS",
+      "status": "ok",
+      "received": 151,
+      "added": 25
     },
     {
       "source": "arXiv",
