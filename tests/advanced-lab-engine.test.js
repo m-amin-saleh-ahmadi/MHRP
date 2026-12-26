@@ -31,3 +31,5 @@ test('AHP reciprocal matrix returns weights and consistency ratio',()=>{const r=
 test('Entropy weights are normalized',()=>{const w=E.entropyWeights([[1,3],[2,2],[3,1]],['benefit','benefit']);assert.ok(Math.abs(w.reduce((a,b)=>a+b,0)-1)<1e-10);});
 test('Pareto front excludes dominated alternatives',()=>{assert.deepEqual(E.paretoFront([[9,4],[8,5],[6,7]],['benefit','cost']),[1]);});
 test('VIKOR returns a complete ordered ranking',()=>{const r=E.vikor([[9,2],[6,5],[7,4]],[.5,.5],['benefit','cost']);assert.equal(r.length,3);assert.ok(r[0].Q<=r[1].Q&&r[1].Q<=r[2].Q);});
+
+test('VIKOR outputs non-negative normalized regrets',()=>{const r=E.vikor([[9,2],[6,5],[7,4]],[.5,.5],['benefit','cost']);assert.ok(r.every(x=>x.S>=0&&x.R>=0&&x.Q>=0&&x.Q<=1));});
