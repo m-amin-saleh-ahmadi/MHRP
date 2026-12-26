@@ -27,6 +27,7 @@ function NetworkHeader() {
     ["Network Map", "https://m-amin-saleh-ahmadi.github.io/network/"],
     ["Research Digest", "https://m-amin-saleh-ahmadi.github.io/social/intelligence.html"],
     ["Daily Research Brief", "https://m-amin-saleh-ahmadi.github.io/daily-research-news.html"],
+    ["Live Research Search", "https://m-amin-saleh-ahmadi.github.io/intelligence/"],
     ["All Websites", "https://m-amin-saleh-ahmadi.github.io/sites.html"]
   ];
   return (
@@ -56,6 +57,7 @@ function NetworkFooter() {
     ["Operator Workspace", "https://m-amin-saleh-ahmadi.github.io/operator-workspace.html", "⚙"],
     ["MHRP Calculation Tools", "https://m-amin-saleh-ahmadi.github.io/MHRP/tools/", "∑"],
     ["Daily Research & Engineering Brief", "https://m-amin-saleh-ahmadi.github.io/daily-research-news.html", "▣"],
+    ["Live Research & Opportunity Search", "https://m-amin-saleh-ahmadi.github.io/intelligence/", "⌕"],
     ["Network Map", "https://m-amin-saleh-ahmadi.github.io/network/", "⌘"],
     ["Social Intelligence Hub", "https://m-amin-saleh-ahmadi.github.io/social/", "◎"],
     ["Unified Control Center", "https://m-amin-saleh-ahmadi.github.io/social/control-center.html", "⚙"],
