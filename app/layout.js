@@ -1,3 +1,4 @@
+import Script from "next/script";
 import "./globals.css";
 
 export const metadata = {
@@ -190,7 +191,8 @@ function NetworkFooter() {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body><NetworkHeader />{children}<NetworkFooter /></body>
+      <body><NetworkHeader />{children}<NetworkFooter /><Script src="https://m-amin-saleh-ahmadi.github.io/assets/js/masa-dynamic-network.js" strategy="afterInteractive" />
+    </body>
     </html>
   );
 }
