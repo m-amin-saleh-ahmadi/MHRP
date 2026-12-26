@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 
 const resources = [
+  {id:"natech2026",type:"Article",name:"Knowledge-based decision support for multi-hazard and cascading NaTech risk (2026)",domain:"Multi-hazard risk & decision support",methods:"Knowledge-based systems · hazard taxonomies · cascade logic · expert elicitation · MCDA",detail:"Peer-reviewed systematic review of 27 multi-hazard and NaTech frameworks. Compares scientific robustness, EU geospatial interoperability and operational readiness; Mediterranean wildfire-NaTech focus requires local validation before transfer.",url:"/MHRP/articles/natech-kbs-2026.html"},
   {id:"flood",type:"Hazard",name:"Flood & fluvial inundation",domain:"Hydrometeorological",methods:"HEC-RAS · LISFLOOD-FP · rainfall-runoff · hydraulic modelling",detail:"Riverine, flash, pluvial and coastal flooding; depth, velocity, duration, arrival time and disruption.",url:"https://www.floodmap.net/"},
   {id:"drought",type:"Hazard",name:"Drought & water scarcity",domain:"Hydroclimatic",methods:"SPI · SPEI · soil-moisture anomalies · water balance",detail:"Meteorological, agricultural and hydrological drought, persistence, propagation and water-system stress.",url:"https://droughtmonitor.unl.edu/"},
   {id:"heat",type:"Hazard",name:"Extreme heat & heatwaves",domain:"Climatic",methods:"Heat index · WBGT · UTCI · exposure modelling",detail:"Heat hazard, urban heat islands, population exposure, health vulnerability and compound heat–drought events.",url:"https://climate.copernicus.eu/climate-indicators/heat-stress"},
@@ -50,7 +51,7 @@ const resources = [
   {id:"reliefweb",type:"Application",name:"ReliefWeb",domain:"Humanitarian information",methods:"Situation reports · maps · updates",detail:"Humanitarian information service for reports, maps and operational updates.",url:"https://reliefweb.int/"}
 ];
 
-const filters = ["All", "Hazard", "Method", "Software", "Data", "Standard", "Framework", "Application"];
+const filters = ["All", "Hazard", "Method", "Software", "Data", "Standard", "Framework", "Application", "Article"];
 
 export default function ScientificLibrary() {
   useEffect(() => {
