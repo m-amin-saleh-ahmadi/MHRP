@@ -21,6 +21,10 @@ function NetworkHeader() {
     ["MHRP", "https://m-amin-saleh-ahmadi.github.io/MHRP/"],
     ["Fractal", "https://m-amin-saleh-ahmadi.github.io/Fractal/"],
     ["Network Intelligence", "/MHRP/network-intelligence/"],
+    ["Social Hub", "https://m-amin-saleh-ahmadi.github.io/social/"],
+    ["Control Center", "https://m-amin-saleh-ahmadi.github.io/social/control-center.html"],
+    ["Network Map", "https://m-amin-saleh-ahmadi.github.io/network/"],
+    ["Research Digest", "https://m-amin-saleh-ahmadi.github.io/social/intelligence.html"],
     ["All Websites", "https://m-amin-saleh-ahmadi.github.io/sites.html"]
   ];
   return (
@@ -50,6 +54,10 @@ function NetworkFooter() {
     ["Operator Workspace", "https://m-amin-saleh-ahmadi.github.io/operator-workspace.html", "⚙"],
     ["MHRP Calculation Tools", "https://m-amin-saleh-ahmadi.github.io/MHRP/tools/", "∑"],
     ["Daily Research & Engineering Brief", "https://m-amin-saleh-ahmadi.github.io/daily-research-news.html", "▣"],
+    ["Network Map", "https://m-amin-saleh-ahmadi.github.io/network/", "⌘"],
+    ["Social Intelligence Hub", "https://m-amin-saleh-ahmadi.github.io/social/", "◎"],
+    ["Unified Control Center", "https://m-amin-saleh-ahmadi.github.io/social/control-center.html", "⚙"],
+    ["Research Intelligence Digest", "https://m-amin-saleh-ahmadi.github.io/social/intelligence.html", "◷"],
     ["Research Updates · Atom Feed", "https://m-amin-saleh-ahmadi.github.io/daily-research-feed.xml", "◌"]
   ];
   const socials = [
@@ -130,6 +138,9 @@ function NetworkFooter() {
       { title: "Data, software & knowledge infrastructure", url: "https://m-amin-saleh-ahmadi.github.io/data-hub.html", children: [
         { title: "Open Data & API Hub", url: "https://m-amin-saleh-ahmadi.github.io/data-hub.html" },
         { title: "Open Scientific API Lab", url: "https://m-amin-saleh-ahmadi.github.io/open-data-api-lab.html" },
+        { title: "Network Map", url: "https://m-amin-saleh-ahmadi.github.io/network/" },
+        { title: "Social Intelligence Hub", url: "https://m-amin-saleh-ahmadi.github.io/social/" },
+        { title: "Unified Control Center", url: "https://m-amin-saleh-ahmadi.github.io/social/control-center.html" },
         { title: "Main · GitHub source", url: "https://github.com/m-amin-saleh-ahmadi/m-amin-saleh-ahmadi.github.io" }
       ]},
       { title: "Social & professional identity", url: "https://github.com/m-amin-saleh-ahmadi", children: [
