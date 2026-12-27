@@ -15,6 +15,7 @@ export const metadata = {
 function NetworkHeader() {
   const links = [
     ["Main", "https://m-amin-saleh-ahmadi.github.io/"],
+    ["Singular Control Hub", "https://m-amin-saleh-ahmadi.github.io/hub/"],
     ["R&D", "https://m-amin-saleh-ahmadi.github.io/R-D/"],
     ["Risk", "https://m-amin-saleh-ahmadi.github.io/Risk/"],
     ["QC", "https://m-amin-saleh-ahmadi.github.io/QC/"],
@@ -25,6 +26,7 @@ function NetworkHeader() {
     ["Social Hub", "https://m-amin-saleh-ahmadi.github.io/social/"],
     ["Control Center", "https://m-amin-saleh-ahmadi.github.io/social/control-center.html"],
     ["Network Map", "https://m-amin-saleh-ahmadi.github.io/network/"],
+    ["Network Tree", "https://m-amin-saleh-ahmadi.github.io/network/tree.html"],
     ["Research Digest", "https://m-amin-saleh-ahmadi.github.io/social/intelligence.html"],
     ["Daily Research Brief", "https://m-amin-saleh-ahmadi.github.io/daily-research-news.html"],
     ["Live Research Search", "https://m-amin-saleh-ahmadi.github.io/intelligence/"],
@@ -46,6 +48,7 @@ function NetworkHeader() {
 function NetworkFooter() {
   const websites = [
     ["M.A.S.A. Portal", "https://m-amin-saleh-ahmadi.github.io/", "⌂"],
+    ["Singular Control Hub", "https://m-amin-saleh-ahmadi.github.io/hub/", "◎"],
     ["R-D · Research", "https://m-amin-saleh-ahmadi.github.io/R-D/", "⌘"],
     ["Risk", "https://m-amin-saleh-ahmadi.github.io/Risk/", "◈"],
     ["QC", "https://m-amin-saleh-ahmadi.github.io/QC/", "✓"],
@@ -59,6 +62,7 @@ function NetworkFooter() {
     ["Daily Research & Engineering Brief", "https://m-amin-saleh-ahmadi.github.io/daily-research-news.html", "▣"],
     ["Live Research & Opportunity Search", "https://m-amin-saleh-ahmadi.github.io/intelligence/", "⌕"],
     ["Network Map", "https://m-amin-saleh-ahmadi.github.io/network/", "⌘"],
+    ["Fractal Website & Repository Tree", "https://m-amin-saleh-ahmadi.github.io/network/tree.html", "⌘"],
     ["Social Intelligence Hub", "https://m-amin-saleh-ahmadi.github.io/social/", "◎"],
     ["Unified Control Center", "https://m-amin-saleh-ahmadi.github.io/social/control-center.html", "⚙"],
     ["Research Intelligence Digest", "https://m-amin-saleh-ahmadi.github.io/social/intelligence.html", "◷"],
