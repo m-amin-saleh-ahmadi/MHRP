@@ -26,6 +26,7 @@ function NetworkHeader() {
     ["Social Hub", "https://m-amin-saleh-ahmadi.github.io/social/"],
     ["Control Center", "https://m-amin-saleh-ahmadi.github.io/social/control-center.html"],
     ["Network Map", "https://m-amin-saleh-ahmadi.github.io/network/"],
+    ["Relations Explorer", "https://m-amin-saleh-ahmadi.github.io/network/relations.html"],
     ["Network Tree", "https://m-amin-saleh-ahmadi.github.io/network/tree.html"],
     ["Research Digest", "https://m-amin-saleh-ahmadi.github.io/social/intelligence.html"],
     ["Daily Research Brief", "https://m-amin-saleh-ahmadi.github.io/daily-research-news.html"],
@@ -55,6 +56,7 @@ function NetworkFooter() {
     ["CEE", "https://m-amin-saleh-ahmadi.github.io/CEE/", "▤"],
     ["MHRP", "https://m-amin-saleh-ahmadi.github.io/MHRP/", "◎"],
     ["Fractal · Systems Engineering", "https://m-amin-saleh-ahmadi.github.io/Fractal/", "⌘"],
+    ["Fractal Relations Explorer", "https://m-amin-saleh-ahmadi.github.io/network/relations.html", "⌘"],
     ["Open Scientific API Lab", "https://m-amin-saleh-ahmadi.github.io/open-data-api-lab.html", "⌗"],
     ["Data Hub", "https://m-amin-saleh-ahmadi.github.io/data-hub.html", "⌗"],
     ["Operator Workspace", "https://m-amin-saleh-ahmadi.github.io/operator-workspace.html", "⚙"],
@@ -109,6 +111,7 @@ function NetworkFooter() {
     ["QC · Infrastructure asset integrity", "https://m-amin-saleh-ahmadi.github.io/QC/", "✓"],
     ["CEE · Civil engineering fundamentals", "https://m-amin-saleh-ahmadi.github.io/CEE/", "▤"],
     ["Fractal · Systems engineering", "https://m-amin-saleh-ahmadi.github.io/Fractal/", "⌘"],
+    ["Relations Explorer · Cross-site dependency graph", "https://m-amin-saleh-ahmadi.github.io/network/relations.html", "⌘"],
     ["Main · Engineering Intelligence", "https://m-amin-saleh-ahmadi.github.io/", "⌂"]
   ];
   const learningResources = [
@@ -148,6 +151,7 @@ function NetworkFooter() {
         { title: "Open Data & API Hub", url: "https://m-amin-saleh-ahmadi.github.io/data-hub.html" },
         { title: "Open Scientific API Lab", url: "https://m-amin-saleh-ahmadi.github.io/open-data-api-lab.html" },
         { title: "Network Map", url: "https://m-amin-saleh-ahmadi.github.io/network/" },
+        { title: "Fractal Relations Explorer", url: "https://m-amin-saleh-ahmadi.github.io/network/relations.html" },
         { title: "Social Intelligence Hub", url: "https://m-amin-saleh-ahmadi.github.io/social/" },
         { title: "Unified Control Center", url: "https://m-amin-saleh-ahmadi.github.io/social/control-center.html" },
         { title: "Main · GitHub source", url: "https://github.com/m-amin-saleh-ahmadi/m-amin-saleh-ahmadi.github.io" }
