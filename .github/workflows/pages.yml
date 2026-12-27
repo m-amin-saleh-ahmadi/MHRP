@@ -34,6 +34,24 @@ jobs:
         run: npm run build
         env:
           GITHUB_PAGES: "true"
+      - name: Inject canonical Fractal explorer into every exported HTML page
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          tag = '<script src="https://m-amin-saleh-ahmadi.github.io/assets/js/masa-domain-explorer.js" defer></script>'
+          changed = 0
+          for page in Path('out').rglob('*.html'):
+              source = page.read_text(encoding='utf-8')
+              if 'masa-domain-explorer.js' in source:
+                  continue
+              if '</body>' in source:
+                  source = source.replace('</body>', tag + '\\n</body>', 1)
+              else:
+                  source += '\\n' + tag + '\\n'
+              page.write_text(source, encoding='utf-8')
+              changed += 1
+          print(f'Fractal explorer injected into {changed} exported HTML pages.')
+          PY
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
