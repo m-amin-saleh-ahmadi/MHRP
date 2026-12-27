@@ -14,14 +14,14 @@ export const metadata = {
 
 function NetworkHeader() {
   const links = [
-    ["Main", "https://m-amin-saleh-ahmadi.github.io/"],
+    ["Fractal", "https://m-amin-saleh-ahmadi.github.io/"],
     ["Singular Control Hub", "https://m-amin-saleh-ahmadi.github.io/hub/"],
     ["R&D", "https://m-amin-saleh-ahmadi.github.io/R-D/"],
     ["Risk", "https://m-amin-saleh-ahmadi.github.io/Risk/"],
     ["QC", "https://m-amin-saleh-ahmadi.github.io/QC/"],
     ["CEE", "https://m-amin-saleh-ahmadi.github.io/CEE/"],
     ["MHRP", "https://m-amin-saleh-ahmadi.github.io/MHRP/"],
-    ["Fractal", "https://m-amin-saleh-ahmadi.github.io/Fractal/"],
+    ["Systems Lab", "https://m-amin-saleh-ahmadi.github.io/Fractal/"],
     ["Network Intelligence", "/MHRP/network-intelligence/"],
     ["Social Hub", "https://m-amin-saleh-ahmadi.github.io/social/"],
     ["Control Center", "https://m-amin-saleh-ahmadi.github.io/social/control-center.html"],
@@ -56,7 +56,7 @@ function NetworkFooter() {
     ["CEE", "https://m-amin-saleh-ahmadi.github.io/CEE/", "▤"],
     ["MHRP", "https://m-amin-saleh-ahmadi.github.io/MHRP/", "◎"],
     ["Fractal · Systems Engineering", "https://m-amin-saleh-ahmadi.github.io/Fractal/", "⌘"],
-    ["Fractal Relations Explorer", "https://m-amin-saleh-ahmadi.github.io/network/relations.html", "⌘"],
+    ["Fractal Relations Explorer", "https://m-amin-saleh-ahmadi.github.io/network/relations.html", "⌘"],\n    ["Fractal Federation Architecture", "https://m-amin-saleh-ahmadi.github.io/docs/FRACTAL_FEDERATION_ARCHITECTURE.md", "⌘"],\n    ["Fractal Flow Model", "https://m-amin-saleh-ahmadi.github.io/data/fractal-flow-model.json", "⌘"],
     ["Open Scientific API Lab", "https://m-amin-saleh-ahmadi.github.io/open-data-api-lab.html", "⌗"],
     ["Data Hub", "https://m-amin-saleh-ahmadi.github.io/data-hub.html", "⌗"],
     ["Operator Workspace", "https://m-amin-saleh-ahmadi.github.io/operator-workspace.html", "⚙"],
