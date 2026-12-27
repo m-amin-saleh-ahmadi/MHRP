@@ -48,7 +48,7 @@ function NetworkHeader() {
 
 function NetworkFooter() {
   const websites = [
-    ["M.A.S.A. Portal", "https://m-amin-saleh-ahmadi.github.io/", "⌂"],
+    ["Fractal Core · Canonical Portal", "https://m-amin-saleh-ahmadi.github.io/", "⌘"],
     ["Singular Control Hub", "https://m-amin-saleh-ahmadi.github.io/hub/", "◎"],
     ["R-D · Research", "https://m-amin-saleh-ahmadi.github.io/R-D/", "⌘"],
     ["Risk", "https://m-amin-saleh-ahmadi.github.io/Risk/", "◈"],
@@ -114,7 +114,7 @@ function NetworkFooter() {
     ["CEE · Civil engineering fundamentals", "https://m-amin-saleh-ahmadi.github.io/CEE/", "▤"],
     ["Fractal · Systems engineering", "https://m-amin-saleh-ahmadi.github.io/Fractal/", "⌘"],
     ["Relations Explorer · Cross-site dependency graph", "https://m-amin-saleh-ahmadi.github.io/network/relations.html", "⌘"],
-    ["Main · Engineering Intelligence", "https://m-amin-saleh-ahmadi.github.io/", "⌂"]
+    ["Fractal · Engineering Intelligence", "https://m-amin-saleh-ahmadi.github.io/", "⌘"]
   ];
   const learningResources = [
     ["FAO eLearning · free; badge varies", "https://elearning.fao.org/"],
@@ -129,7 +129,7 @@ function NetworkFooter() {
     ["World Bank Open Learning Campus · credential varies", "https://olc.worldbank.org/"]
   ];
   const fractalTree = {
-    title: "M.A.S.A. · Engineering Intelligence",
+    title: "M.A.S.A. · Singular Fractal Core",
     url: "https://m-amin-saleh-ahmadi.github.io/",
     children: [
       { title: "Research & systems science", url: "https://m-amin-saleh-ahmadi.github.io/R-D/", children: [
@@ -203,7 +203,7 @@ function NetworkFooter() {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body><NetworkHeader />{children}<NetworkFooter /><Script src="https://m-amin-saleh-ahmadi.github.io/assets/js/masa-dynamic-network.js" strategy="afterInteractive" /><Script src="https://m-amin-saleh-ahmadi.github.io/assets/js/masa-federation-bridge.js" strategy="afterInteractive" /><Script src="https://m-amin-saleh-ahmadi.github.io/assets/js/masa-apify-feed.js" strategy="afterInteractive" data-apify-feed="" data-site="mhrp" />
+      <body><NetworkHeader />{children}<NetworkFooter /><Script id="mhrp-canonical-fractal-tree" strategy="afterInteractive">{\`(function(){const base="https://m-amin-saleh-ahmadi.github.io/";const esc=function(v){return String(v??"").replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\\"":"&quot;","'":"&#39;"}[c]})};const render=function(n){const title=n.label||n.id||"Node";const link=n.url?'<a href="'+esc(n.url)+'">'+esc(title)+'</a>':'<span class="mhrp-tree-label">'+esc(title)+'</span>';const status=n.status?'<small class="mhrp-tree-status">'+esc(n.status)+'</small>':"";const repo=n.repository?'<small class="mhrp-tree-repo">'+esc(n.repository)+'</small>':"";const children=n.children&&n.children.length?'<ul>'+n.children.map(render).join("")+'</ul>':"";return '<li class="mhrp-tree-node">'+link+status+repo+children+'</li>'};fetch(base+"data/network-tree.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(function(data){const host=document.querySelector(".mhrp-fractal-tree");if(!host)return;const root=data.root;host.innerHTML='<li class="mhrp-fractal-root"><a href="'+esc(root.url)+'">'+esc(root.label)+'</a><ul>'+root.children.map(render).join("")+'</ul></li>';const subtitle=document.querySelector(".mhrp-fractal .mhrp-network-title span");if(subtitle)subtitle.textContent="Canonical registry · all public, private and reserved repositories"}).catch(function(e){console.warn("M.A.S.A. canonical tree fallback",e)})})();\`}</Script><Script src="https://m-amin-saleh-ahmadi.github.io/assets/js/masa-dynamic-network.js" strategy="afterInteractive" /><Script src="https://m-amin-saleh-ahmadi.github.io/assets/js/masa-federation-bridge.js" strategy="afterInteractive" /><Script src="https://m-amin-saleh-ahmadi.github.io/assets/js/masa-apify-feed.js" strategy="afterInteractive" data-apify-feed="" data-site="mhrp" />
     </body>
     </html>
   );
