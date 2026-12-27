@@ -46,6 +46,7 @@ function NetworkHeader() {
 function NetworkFooter() {
   const websites = [
     ["M.A.S.A. Portal", "https://m-amin-saleh-ahmadi.github.io/", "⌂"],
+    ["Daily Research Brief", "https://m-amin-saleh-ahmadi.github.io/daily-research-news.html", "◷"],
     ["R-D · Research", "https://m-amin-saleh-ahmadi.github.io/R-D/", "⌘"],
     ["Risk", "https://m-amin-saleh-ahmadi.github.io/Risk/", "◈"],
     ["QC", "https://m-amin-saleh-ahmadi.github.io/QC/", "✓"],
@@ -141,6 +142,8 @@ function NetworkFooter() {
         { title: "CEE · GitHub source", url: "https://github.com/m-amin-saleh-ahmadi/CEE" }
       ]},
       { title: "Data, software & knowledge infrastructure", url: "https://m-amin-saleh-ahmadi.github.io/data-hub.html", children: [
+        { title: "Daily Research & Engineering Brief", url: "https://m-amin-saleh-ahmadi.github.io/daily-research-news.html" },
+        { title: "Research updates · Atom feed", url: "https://m-amin-saleh-ahmadi.github.io/daily-research-feed.xml" },
         { title: "Open Data & API Hub", url: "https://m-amin-saleh-ahmadi.github.io/data-hub.html" },
         { title: "Open Scientific API Lab", url: "https://m-amin-saleh-ahmadi.github.io/open-data-api-lab.html" },
         { title: "Network Map", url: "https://m-amin-saleh-ahmadi.github.io/network/" },
