@@ -1,14 +1,182 @@
 {
-  "generatedAt": "2026-12-26T05:50:35.490Z",
-  "itemCount": 101,
+  "generatedAt": "2026-12-27T05:52:33.696Z",
+  "itemCount": 107,
   "items": [
     {
-      "title": "M 4.6 - 23 km SE of Kushima, Japan",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8l1",
+      "title": "M 4.5 - 235 km WSW of Tual, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ry",
       "source": "USGS Earthquake Hazards Program",
       "category": "Earthquake",
-      "publishedAt": "2026-12-26T01:53:56.838Z",
-      "summary": "23 km SE of Kushima, Japan · Magnitude 4.6 · Status: reviewed"
+      "publishedAt": "2026-12-27T04:49:56.998Z",
+      "summary": "235 km WSW of Tual, Indonesia · Magnitude 4.5 · Status: reviewed"
+    },
+    {
+      "title": "M 5.4 - 124 km WNW of Ambon, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rs",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-27T04:03:08.377Z",
+      "summary": "124 km WNW of Ambon, Indonesia · Magnitude 5.4 · Status: reviewed"
+    },
+    {
+      "title": "M 4.7 - 30 km SE of Camiña, Chile",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rj",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-27T03:28:22.772Z",
+      "summary": "30 km SE of Camiña, Chile · Magnitude 4.7 · Status: reviewed"
+    },
+    {
+      "title": "M 5.1 - 115 km E of Sarangani, Philippines",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ra",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-27T02:30:34.799Z",
+      "summary": "115 km E of Sarangani, Philippines · Magnitude 5.1 · Status: reviewed"
+    },
+    {
+      "title": "M 4.5 - 147 km NNE of Lospalos, Timor Leste",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8r8",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-27T01:59:25.597Z",
+      "summary": "147 km NNE of Lospalos, Timor Leste · Magnitude 4.5 · Status: reviewed"
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in Central African Republic",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034758",
+      "publishedAt": "Sun, 27 Dec 2026 00:02:13 GMT",
+      "summary": "On 20/12/2026, a forest fire started in Central African Republic, until 26/12/2026."
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in Australia",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034760",
+      "publishedAt": "Sun, 27 Dec 2026 00:01:48 GMT",
+      "summary": "On 22/12/2026, a forest fire started in Australia, until 26/12/2026."
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in Central African Republic",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034757",
+      "publishedAt": "Sun, 27 Dec 2026 00:01:28 GMT",
+      "summary": "On 23/12/2026, a forest fire started in Central African Republic, until 26/12/2026."
+    },
+    {
+      "title": "M 4.6 - 250 km E of Kuril’sk, Russia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8qf",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-26T22:31:30.477Z",
+      "summary": "250 km E of Kuril’sk, Russia · Magnitude 4.6 · Status: reviewed"
+    },
+    {
+      "title": "M 5.3 - South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8pv",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-26T21:29:20.884Z",
+      "summary": "South Sandwich Islands region · Magnitude 5.3 · Status: reviewed"
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green earthquake (Magnitude 5.5M, Depth:639.433km) in Indonesia 26/12/2026 21:08 UTC, Few people affected in 100km.",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584496",
+      "publishedAt": "Sat, 26 Dec 2026 21:18:59 GMT",
+      "summary": "On 12/26/2026 9:08:37 PM, an earthquake occurred in Indonesia potentially affecting Few people affected in 100km. The earthquake had Magnitude 5.5M, Depth:639.433km."
+    },
+    {
+      "title": "M 5.5 - 190 km SSE of Baubau, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8pf",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-26T21:08:37.510Z",
+      "summary": "190 km SSE of Baubau, Indonesia · Magnitude 5.5 · Status: reviewed"
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in South Sudan, Central African Republic",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034755",
+      "publishedAt": "Sat, 26 Dec 2026 16:00:58 GMT",
+      "summary": "On 23/12/2026, a forest fire started in South Sudan, Central African Republic, until 26/12/2026."
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in Australia",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034754",
+      "publishedAt": "Sat, 26 Dec 2026 16:00:43 GMT",
+      "summary": "On 24/12/2026, a forest fire started in Australia, until 26/12/2026."
+    },
+    {
+      "title": "M 5.0 - 77 km WNW of Diego de Almagro, Chile",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8nl",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-26T14:57:32.650Z",
+      "summary": "77 km WNW of Diego de Almagro, Chile · Magnitude 5 · Status: reviewed"
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Orange earthquake (Magnitude 5.1M, Depth:10km) in China 26/12/2026 08:58 UTC, 20 million in 100km.",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584449",
+      "publishedAt": "Sat, 26 Dec 2026 09:18:16 GMT",
+      "summary": "On 12/26/2026 8:58:07 AM, an earthquake occurred in China potentially affecting 20 million in 100km. The earthquake had Magnitude 5.1M, Depth:10km."
+    },
+    {
+      "title": "M 5.1 - 0 km WNW of Yunjin, China",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mq",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-26T08:58:07.116Z",
+      "summary": "0 km WNW of Yunjin, China · Magnitude 5.1 · Status: reviewed"
+    },
+    {
+      "title": "M 4.6 - 49 km NNE of Chamba, India",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mn",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-26T08:56:05.974Z",
+      "summary": "49 km NNE of Chamba, India · Magnitude 4.6 · Status: reviewed"
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in Australia",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034753",
+      "publishedAt": "Sat, 26 Dec 2026 08:00:42 GMT",
+      "summary": "On 22/12/2026, a forest fire started in Australia, until 26/12/2026."
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in Australia",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034752",
+      "publishedAt": "Sat, 26 Dec 2026 08:00:35 GMT",
+      "summary": "On 23/12/2026, a forest fire started in Australia, until 26/12/2026."
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in Australia",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034751",
+      "publishedAt": "Sat, 26 Dec 2026 08:00:23 GMT",
+      "summary": "On 24/12/2026, a forest fire started in Australia, until 26/12/2026."
+    },
+    {
+      "title": "M 4.9 - Mid-Indian Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mi",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-26T07:41:39.381Z",
+      "summary": "Mid-Indian Ridge · Magnitude 4.9 · Status: reviewed"
     },
     {
       "source": "GDACS",
@@ -19,28 +187,12 @@
       "summary": "On 12/25/2026 9:52:23 PM, an earthquake occurred in Indonesia potentially affecting 260 thousand in MMI IV. The earthquake had Magnitude 5.5M, Depth:35km."
     },
     {
-      "title": "M 5.5 - 199 km N of Palu, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jv",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-25T21:52:23.612Z",
-      "summary": "199 km N of Palu, Indonesia · Magnitude 5.5 · Status: reviewed"
-    },
-    {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green forest fire notification in South Sudan, Central African Republic",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034735",
-      "publishedAt": "Fri, 25 Dec 2026 20:01:53 GMT",
-      "summary": "On 19/12/2026, a forest fire started in South Sudan, Central African Republic, until 24/12/2026."
-    },
-    {
       "source": "GDACS",
       "category": "Disaster alert",
       "title": "Green forest fire notification in Central African Republic",
       "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034749",
       "publishedAt": "Fri, 25 Dec 2026 20:00:44 GMT",
-      "summary": "On 22/12/2026, a forest fire started in Central African Republic, until 25/12/2026."
+      "summary": "On 22/12/2026, a forest fire started in Central African Republic, until 26/12/2026."
     },
     {
       "source": "GDACS",
@@ -53,34 +205,10 @@
     {
       "source": "GDACS",
       "category": "Disaster alert",
-      "title": "Green forest fire notification in Central African Republic",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034747",
-      "publishedAt": "Fri, 25 Dec 2026 16:01:27 GMT",
-      "summary": "On 19/12/2026, a forest fire started in Central African Republic, until 25/12/2026."
-    },
-    {
-      "source": "GDACS",
-      "category": "Disaster alert",
       "title": "Green forest fire notification in Central African Republic, South Sudan",
       "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034746",
       "publishedAt": "Fri, 25 Dec 2026 16:00:33 GMT",
-      "summary": "On 21/12/2026, a forest fire started in Central African Republic, South Sudan, until 25/12/2026."
-    },
-    {
-      "title": "M 4.9 - 135 km SW of Puerto Madero, Mexico",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8i2",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-25T15:18:16.354Z",
-      "summary": "135 km SW of Puerto Madero, Mexico · Magnitude 4.9 · Status: reviewed"
-    },
-    {
-      "title": "M 4.5 - 74 km E of Kyzyl-Eshme, Kyrgyzstan",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8hq",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-25T14:46:42.817Z",
-      "summary": "74 km E of Kyzyl-Eshme, Kyrgyzstan · Magnitude 4.5 · Status: reviewed"
+      "summary": "On 21/12/2026, a forest fire started in Central African Republic, South Sudan, until 26/12/2026."
     },
     {
       "source": "GDACS",
@@ -88,7 +216,7 @@
       "title": "Green forest fire notification in South Sudan",
       "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034734",
       "publishedAt": "Fri, 25 Dec 2026 12:00:57 GMT",
-      "summary": "On 20/12/2026, a forest fire started in South Sudan, until 25/12/2026."
+      "summary": "On 20/12/2026, a forest fire started in South Sudan, until 26/12/2026."
     },
     {
       "source": "GDACS",
@@ -96,23 +224,7 @@
       "title": "Green forest fire notification in Central African Republic",
       "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034739",
       "publishedAt": "Fri, 25 Dec 2026 12:00:31 GMT",
-      "summary": "On 21/12/2026, a forest fire started in Central African Republic, until 25/12/2026."
-    },
-    {
-      "title": "M 5.0 - South Sandwich Islands region",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8gw",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-25T11:45:56.417Z",
-      "summary": "South Sandwich Islands region · Magnitude 5 · Status: reviewed"
-    },
-    {
-      "title": "M 5.1 - 173 km ESE of Gizo, Solomon Islands",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8fv",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-25T09:16:36.739Z",
-      "summary": "173 km ESE of Gizo, Solomon Islands · Magnitude 5.1 · Status: reviewed"
+      "summary": "On 21/12/2026, a forest fire started in Central African Republic, until 26/12/2026."
     },
     {
       "title": "Tropical Cyclone 08P",
@@ -125,26 +237,10 @@
     {
       "source": "GDACS",
       "category": "Disaster alert",
-      "title": "Green forest fire notification in Côte d'Ivoire",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034742",
-      "publishedAt": "Fri, 25 Dec 2026 04:01:28 GMT",
-      "summary": "On 19/12/2026, a forest fire started in Côte d'Ivoire, until 25/12/2026."
-    },
-    {
-      "source": "GDACS",
-      "category": "Disaster alert",
       "title": "Green forest fire notification in Senegal",
       "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034740",
       "publishedAt": "Fri, 25 Dec 2026 04:01:14 GMT",
-      "summary": "On 20/12/2026, a forest fire started in Senegal, until 25/12/2026."
-    },
-    {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green forest fire notification in Chad",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034741",
-      "publishedAt": "Fri, 25 Dec 2026 00:01:44 GMT",
-      "summary": "On 19/12/2026, a forest fire started in Chad, until 25/12/2026."
+      "summary": "On 20/12/2026, a forest fire started in Senegal, until 26/12/2026."
     },
     {
       "source": "GDACS",
@@ -152,7 +248,7 @@
       "title": "Green forest fire notification in South Sudan",
       "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034738",
       "publishedAt": "Fri, 25 Dec 2026 00:00:49 GMT",
-      "summary": "On 22/12/2026, a forest fire started in South Sudan, until 25/12/2026."
+      "summary": "On 22/12/2026, a forest fire started in South Sudan, until 26/12/2026."
     },
     {
       "title": "Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery",
@@ -235,6 +331,22 @@
       "summary": "Categorizing ecosystems is an important component of both ecological modeling and conservation decision-making. We introduce VegBench, the first geospatial benchmark to focus on how well models recover hierarchical categorization of ecosystems, from coarse groupings (i.e. forest vs. desert) down to fine-scale vegetation types useful for diverse ecological tasks like protecting threatened species and mitigating wildfire. VegBench standardizes decades of expert-collected vegetation classification and accuracy assessment field surveys across the state of California for the purposes of geospatial model benchmarking, spanning 43,227 surveys of 359 vegetation alliances. We utilize VegBench to compare modern geoFMs against remote sensing and environmental covariate baselines, and find that even the best current models can capture broad ecological structure but fall short as ecological resolution approaches the fine-grained distinctions required for conservation decision-making. VegBench offers the geospatial AI community a much needed testbed to assess whether and when models capture ecologically-meaningful variation. The benchmark and codebase are available at https://vegbench.csail.mit.edu"
     },
     {
+      "title": "Iceberg A84",
+      "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv",
+      "source": "NASA EONET",
+      "category": "Natural event",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "summary": "Sea and Lake Ice"
+    },
+    {
+      "title": "Iceberg A76C",
+      "url": "https://usicecenter.gov/Products/AntarcIcebergs",
+      "source": "NASA EONET",
+      "category": "Natural event",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "summary": "Sea and Lake Ice"
+    },
+    {
       "title": "Approximating Wildfires with Graph Burning",
       "url": "https://arxiv.org/abs/2612.39958v1",
       "source": "arXiv",
@@ -272,7 +384,7 @@
       "title": "Green forest fire notification in Central African Republic",
       "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034726",
       "publishedAt": "Wed, 23 Dec 2026 16:00:57 GMT",
-      "summary": "On 20/12/2026, a forest fire started in Central African Republic, until 25/12/2026."
+      "summary": "On 20/12/2026, a forest fire started in Central African Republic, until 26/12/2026."
     },
     {
       "source": "GDACS",
@@ -280,7 +392,7 @@
       "title": "Green forest fire notification in Central African Republic",
       "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034725",
       "publishedAt": "Wed, 23 Dec 2026 16:00:47 GMT",
-      "summary": "On 20/12/2026, a forest fire started in Central African Republic, until 25/12/2026."
+      "summary": "On 20/12/2026, a forest fire started in Central African Republic, until 26/12/2026."
     },
     {
       "source": "GDACS",
@@ -288,7 +400,7 @@
       "title": "Green forest fire notification in South Sudan, Central African Republic",
       "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034724",
       "publishedAt": "Wed, 23 Dec 2026 16:00:38 GMT",
-      "summary": "On 20/12/2026, a forest fire started in South Sudan, Central African Republic, until 25/12/2026."
+      "summary": "On 20/12/2026, a forest fire started in South Sudan, Central African Republic, until 26/12/2026."
     },
     {
       "title": "AttEv-DE: A dataset on the attention to climate-related events abroad in German news from 2000 to 2024",
@@ -297,14 +409,6 @@
       "category": "Research preprint",
       "publishedAt": "2026-12-23T12:39:57Z",
       "summary": "This paper releases AttEv-DE, a novel dataset of attention to worldwide climate-related events in German news. It comprises time series of daily observations from 250+ news outlets for (wild)fires, floods and landslides in 209 countries from 2000 to 2024, grouped into more than 23k news events and various attention measures. With this contribution, we offer the community a ready-to-use resource that does not require the creation or replication of elaborate text processing pipelines. The paper describes the dataset construction procedure, which can be generalised to other news databases and hazards, and presents a multi-hazard descriptive analysis of the main properties of attention measures. AttEv-DE is a valuable resource to support studies on the relationship between media attention and international aid, political decision making and public discourse in Germany, a major player in the response to climate events worldwide. AttEv-DE can yield global, longitudinal studies on how attention patterns vary or evolve by hazard, period, region and groups of news outlets, as well as on the interaction between countries' features (e.g.~susceptibility to a hazard and socio-economic indicators) and coverage."
-    },
-    {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green forest fire notification in Central African Republic, Chad",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034717",
-      "publishedAt": "Wed, 23 Dec 2026 12:01:26 GMT",
-      "summary": "On 19/12/2026, a forest fire started in Central African Republic, Chad, until 25/12/2026."
     },
     {
       "title": "DCSTD: Degradation-Conditioned Scale-Transition Distillation for Remote Sensing Image Dehazing",
@@ -371,14 +475,6 @@
       "summary": "Abrupt regime shifts, often called tipping points or critical transitions, occur across physical, biological, and engineered dynamical systems, yet the mathematical theory used to define and analyze them remains fragmented across subdisciplines. Conflating distinct dynamical mechanisms obscures both risk assessment and the design of reliable diagnostics. This review bridges these gaps by establishing a unified framework for the five principal drivers of critical transitions: bifurcation, rate, noise, phase, and frequency. We integrate tools from dynamical systems, including normal forms, perturbation theory, and large deviation theory, to emphasize that tipping risk is governed not only by local linear stability but by basin geometry, transient pathways, and forcing time scales, which also determine when classical early warning signals are expected to fail, particularly in high-dimensional or rate-dependent systems, and address the diagnostic challenge of distinguishing genuine stable states from \"long transients\" (e.g., ghost attractors) that mimic stability. We propose complementary machine learning strategies to resolve these ambiguities. Through selected case studies, we illustrate the practical implications of basin geometry and transient mimicry. We conclude with open mathematical and computational problems, providing applied mathematicians and domain researchers with a c"
     },
     {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green forest fire notification in Cameroon",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034718",
-      "publishedAt": "Tue, 22 Dec 2026 20:01:04 GMT",
-      "summary": "On 19/12/2026, a forest fire started in Cameroon, until 25/12/2026."
-    },
-    {
       "title": "Solar photovoltaic modules as optical sensors for lightning detection",
       "url": "https://arxiv.org/abs/2612.37816v1",
       "source": "arXiv",
@@ -414,22 +510,6 @@
       "source": "GDACS",
       "category": "Disaster alert",
       "title": "Green forest fire notification in South Sudan",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034689",
-      "publishedAt": "Tue, 22 Dec 2026 12:01:05 GMT",
-      "summary": "On 18/12/2026, a forest fire started in South Sudan, until 23/12/2026."
-    },
-    {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green forest fire notification in Central African Republic",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034688",
-      "publishedAt": "Tue, 22 Dec 2026 12:00:29 GMT",
-      "summary": "On 19/12/2026, a forest fire started in Central African Republic, until 24/12/2026."
-    },
-    {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green forest fire notification in South Sudan",
       "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034687",
       "publishedAt": "Tue, 22 Dec 2026 12:00:15 GMT",
       "summary": "On 20/12/2026, a forest fire started in South Sudan, until 23/12/2026."
@@ -457,14 +537,6 @@
       "category": "Research preprint",
       "publishedAt": "2026-12-22T10:25:12Z",
       "summary": "Scientific imaging increasingly relies on foundation models pretrained on domain-specific data. Yet such datasets are costly to assemble, and since channels vary in number and meaning even within a field, the resulting models do not always transfer across datasets. We revisit the question of whether domain-specific pretraining is necessary at all by adapting a single foundation model pretrained on natural images, which are far more abundant. Such models expect three color channels, and we find that the fusion depth, i.e. where in the backbone the channels of a scientific image are combined, decides whether the adaptation works. In controlled experiments, early fusion breaks down as channels are added, and late fusion as tasks require reasoning across channels. We therefore propose multichannel DINO (mcDINO), which adapts DINOv3 through mid fusion: the first blocks process each channel separately, the remaining blocks process them jointly. Channel representations are most aligned near the best fusion depth, which gives a label-free starting point for choosing it on new datasets. Without any domain-specific pretraining, mcDINO is best or within one point of the best specialized model on 14 of 16 multichannel benchmarks across microscopy, remote sensing and radiology. In radiology, it also outperforms the best entries with published methods on the hidden test sets of the PI-CAI an"
-    },
-    {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green flood alert in Democratic Republic of Congo",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104329",
-      "publishedAt": "Tue, 22 Dec 2026 10:04:30 GMT",
-      "summary": "On 20/12/2026, a flood started in Democratic Republic of Congo, lasting until 22/12/2026 (last update). The flood caused 21 deaths and 0 displaced ."
     },
     {
       "title": "Can We Merge Multiple MLLMs for Comprehensive Earth Observation? A Benchmark of Model Merging in Remote Sensing",
@@ -611,36 +683,12 @@
       "summary": "To meet its legislated net-zero emissions target, Aotearoa New Zealand will need to significantly expand wind and solar generation. However, greater reliance on these resources increases exposure to resource droughts, when wind speed, solar irradiance, or both are low. We examine the frequency, intensity, duration and spatial extent of daily wind, solar and compound droughts across New Zealand using a convection-permitting, 1.5-km regional atmospheric reanalysis. Regions with frequent solar droughts generally experience fewer wind droughts, with wind droughts most frequent in the central North Island and solar droughts in the southernmost part of the South Island. Widespread wind droughts occur year-round, typically under high surface pressure with cooler temperatures and below-normal rainfall, and are usually short-lived. Widespread solar droughts occur most frequently in winter, typically under low surface pressure centred west of New Zealand with warmer, wetter conditions; they usually last around five days but can persist for weeks. Widespread compound droughts are comparatively rare, occurring mainly in winter under high surface pressure centred south of the country with easterly flow, and almost never affect all regions simultaneously. Daily wind anomalies are weakly correlated between northern and southern New Zealand, solar anomalies are weakly anticorrelated between th"
     },
     {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green forest fire notification in South Sudan",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034642",
-      "publishedAt": "Sat, 19 Dec 2026 16:00:26 GMT",
-      "summary": "On 19/12/2026, a forest fire started in South Sudan, until 23/12/2026."
-    },
-    {
       "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
       "url": "https://irwin.doi.gov/observer/incidents/2026-TXTXS-2610510",
       "source": "NASA EONET",
       "category": "Natural event",
       "publishedAt": "2026-12-19T11:11:00Z",
       "summary": "Wildfires"
-    },
-    {
-      "title": "Iceberg A81",
-      "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv",
-      "source": "NASA EONET",
-      "category": "Natural event",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "summary": "Sea and Lake Ice"
-    },
-    {
-      "title": "Iceberg A76C",
-      "url": "https://usicecenter.gov/Products/AntarcIcebergs",
-      "source": "NASA EONET",
-      "category": "Natural event",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "summary": "Sea and Lake Ice"
     },
     {
       "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
@@ -815,8 +863,8 @@
     {
       "source": "USGS Earthquake Hazards Program",
       "status": "ok",
-      "received": 6,
-      "added": 6
+      "received": 12,
+      "added": 12
     },
     {
       "source": "WMO SWIC · Iran Meteorological Organization",
@@ -825,23 +873,23 @@
       "added": 1
     },
     {
-      "source": "NASA EONET",
-      "status": "ok",
-      "received": 33,
-      "added": 33
-    },
-    {
-      "source": "GDACS",
-      "status": "ok",
-      "received": 151,
-      "added": 25
-    },
-    {
       "source": "arXiv",
       "status": "ok",
       "received": 80,
       "added": 45,
       "filteredOut": 2
+    },
+    {
+      "source": "GDACS",
+      "status": "ok",
+      "received": 136,
+      "added": 25
+    },
+    {
+      "source": "NASA EONET",
+      "status": "ok",
+      "received": 33,
+      "added": 33
     }
   ],
   "sourceErrors": [],
