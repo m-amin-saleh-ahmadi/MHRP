@@ -193,7 +193,7 @@ function NetworkFooter() {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body><NetworkHeader />{children}<NetworkFooter /><Script src="https://m-amin-saleh-ahmadi.github.io/assets/js/masa-dynamic-network.js" strategy="afterInteractive" />
+      <body><NetworkHeader />{children}<NetworkFooter /><Script src="https://m-amin-saleh-ahmadi.github.io/assets/js/masa-dynamic-network.js" strategy="afterInteractive" /><Script src="https://m-amin-saleh-ahmadi.github.io/assets/js/masa-federation-bridge.js" strategy="afterInteractive" />
     </body>
     </html>
   );

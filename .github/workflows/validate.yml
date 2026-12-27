@@ -24,6 +24,8 @@ jobs:
           node-version: 20
       - name: Install dependencies
         run: npm install
+      - name: Validate local Singularity result exchange
+        run: node tests/federation-exchange.test.cjs
       - name: Build static export
         run: npm run build
         env:

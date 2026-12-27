@@ -1,0 +1,12 @@
+'use strict';
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const page=fs.readFileSync('app/page.js','utf8');
+const layout=fs.readFileSync('app/layout.js','utf8');
+assert.match(layout,/masa-federation-bridge\.js/,'MHRP root layout does not load federation bridge');
+assert.match(page,/Share knowledge feed locally/,'MHRP knowledge-feed share control missing');
+assert.match(page,/masa:result-ready/,'MHRP result-ready event missing');
+assert.match(page,/source_site: "mhrp"/,'MHRP source identity missing');
+assert.match(page,/latestData\.items/,'MHRP curated items are not included in the exchange payload');
+assert.match(page,/validation_status: "pending"/,'MHRP feed must remain pending review');
+console.log('MHRP federation exchange validation passed: curated feed share, explicit confirmation handoff and source identity.');
