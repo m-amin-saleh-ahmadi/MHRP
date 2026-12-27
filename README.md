@@ -80,3 +80,10 @@ The application is configured for static export. The only supported public deplo
 - Distinguish verified information from preliminary findings and editorial interpretation.
 - Never fabricate breaking-news items, funding amounts or application deadlines.
 - Mark expired opportunities and preserve archived records.
+
+
+## Fractal federation node
+
+This repository is an autonomous specialist node in the M.A.S.A. fractal federation. Its machine-readable boundary and interfaces are documented in [`data/masa-node.json`](data/masa-node.json). The shared root architecture is [Fractal Federation Architecture](https://github.com/m-amin-saleh-ahmadi/m-amin-saleh-ahmadi.github.io/blob/main/docs/FRACTAL_FEDERATION_ARCHITECTURE.md), with the [network flow model](https://github.com/m-amin-saleh-ahmadi/m-amin-saleh-ahmadi.github.io/blob/main/data/fractal-flow-model.json).
+
+The node keeps its specialist scope, local calculations, tests and deployment independent. Shared navigation is discovery-only; data transfers require an explicit adapter or a reviewed, provenance-preserving hand-off. No navigation link grants write access or publication approval.
