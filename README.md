@@ -56,6 +56,13 @@ Current automated coverage includes five source adapters: GDACS disaster alerts,
 
 A production-grade editorial pipeline should add source-specific adapters, rate limits, provenance metadata, deduplication, publication-date checks, expiry rules for opportunities, and human review for sensitive or high-impact claims. A successful scheduled workflow is not a guarantee that every source has published new content.
 
+## Connected M.A.S.A. network
+
+- [Central portal](https://m-amin-saleh-ahmadi.github.io/)
+- [Fractal website and repository tree](https://m-amin-saleh-ahmadi.github.io/network/tree.html)
+- [Interactive network map](https://m-amin-saleh-ahmadi.github.io/network/)
+- MHRP remains an autonomous specialist branch; shared navigation is for discovery and does not imply shared databases or publication permissions.
+
 ## Deployment
 
 - Hosting policy: GitHub Pages only; static export; no external or paid hosting.
