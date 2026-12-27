@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0.0",
+  "node_id": "mhrp",
+  "kind": "specialist-site",
+  "repository": "m-amin-saleh-ahmadi/MHRP",
+  "url": "https://m-amin-saleh-ahmadi.github.io/MHRP/",
+  "parent": "research-domain",
+  "domain": "research-and-systems-science",
+  "scope": "Multi-hazard risk reduction, disaster resilience, global knowledge, impact pathways, early-warning intelligence and research discovery.",
+  "non_scope": [
+    "QC project quality records",
+    "CEE examination authority",
+    "Unverified breaking-news claims",
+    "Automatic social publishing"
+  ],
+  "capabilities": [
+    "multi-hazard knowledge integration",
+    "disaster alerts and public intelligence",
+    "resilience and DRR planning",
+    "research and opportunity discovery",
+    "impact pathways",
+    "technology and open-data discovery",
+    "professional learning resources"
+  ],
+  "children": [
+    "news-and-events",
+    "courses-and-training",
+    "academic-opportunities",
+    "technology",
+    "software-and-open-data",
+    "systems-thinking",
+    "research-articles",
+    "knowledge-and-impacts",
+    "social-intelligence"
+  ],
+  "inputs": [
+    "GDACS and public disaster alerts",
+    "USGS earthquake catalogue",
+    "WMO warning sources",
+    "NASA EONET natural events",
+    "scholarly metadata and preprints",
+    "reviewed R&D and Risk outputs"
+  ],
+  "outputs": [
+    "source-attributed intelligence records",
+    "research and opportunity briefs",
+    "knowledge-to-action pathways",
+    "learning resources",
+    "impact and resilience summaries"
+  ],
+  "lateral_routes": [
+    {
+      "target": "rd",
+      "rationale": "hazard science and geospatial evidence",
+      "mode": "curated-reference-or-reviewed-handoff"
+    },
+    {
+      "target": "risk",
+      "rationale": "risk prioritisation and mitigation decisions",
+      "mode": "curated-reference-or-reviewed-handoff"
+    },
+    {
+      "target": "qc",
+      "rationale": "industrial and infrastructure resilience topics",
+      "mode": "curated-reference-or-reviewed-handoff"
+    },
+    {
+      "target": "cee",
+      "rationale": "civil engineering learning pathways",
+      "mode": "curated-reference-or-reviewed-handoff"
+    }
+  ],
+  "flow_roles": {
+    "inbound": [
+      "scheduled public-source feeds",
+      "curated research records",
+      "reviewed specialist evidence"
+    ],
+    "outbound": [
+      "research briefs",
+      "source-attributed alert summaries",
+      "planning knowledge",
+      "human-reviewed content candidates"
+    ],
+    "feedback": [
+      "validation findings",
+      "method or source corrections",
+      "versioned review outcomes"
+    ]
+  },
+  "governance": {
+    "deployment": "independent GitHub Pages workflow",
+    "shared_navigation": "discovery-only",
+    "cross_site_writes": "not enabled by navigation",
+    "secrets": "never commit credentials or tokens",
+    "approval": "required for public or social publication"
+  },
+  "validation": {
+    "status": "describe-per-module",
+    "scientific_validation": "must be documented per method; repository structure tests are not scientific validation"
+  }
+}
