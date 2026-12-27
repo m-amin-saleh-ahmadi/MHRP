@@ -21,6 +21,7 @@ function NetworkHeader() {
     ["QC", "https://m-amin-saleh-ahmadi.github.io/QC/"],
     ["CEE", "https://m-amin-saleh-ahmadi.github.io/CEE/"],
     ["MHRP", "https://m-amin-saleh-ahmadi.github.io/MHRP/"],
+    ["Site Admin", "/MHRP/control/"],
     ["Systems Lab", "https://m-amin-saleh-ahmadi.github.io/Fractal/"],
     ["Network Intelligence", "/MHRP/network-intelligence/"],
     ["Social Hub", "https://m-amin-saleh-ahmadi.github.io/social/"],
