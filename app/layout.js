@@ -15,6 +15,7 @@ export const metadata = {
 function NetworkHeader() {
   const links = [
     ["Main", "https://m-amin-saleh-ahmadi.github.io/"],
+    ["Singular Control Hub", "https://m-amin-saleh-ahmadi.github.io/hub/"],
     ["R&D", "https://m-amin-saleh-ahmadi.github.io/R-D/"],
     ["Risk", "https://m-amin-saleh-ahmadi.github.io/Risk/"],
     ["QC", "https://m-amin-saleh-ahmadi.github.io/QC/"],
@@ -47,6 +48,7 @@ function NetworkHeader() {
 function NetworkFooter() {
   const websites = [
     ["M.A.S.A. Portal", "https://m-amin-saleh-ahmadi.github.io/", "⌂"],
+    ["Singular Control Hub", "https://m-amin-saleh-ahmadi.github.io/hub/", "◎"],
     ["R-D · Research", "https://m-amin-saleh-ahmadi.github.io/R-D/", "⌘"],
     ["Risk", "https://m-amin-saleh-ahmadi.github.io/Risk/", "◈"],
     ["QC", "https://m-amin-saleh-ahmadi.github.io/QC/", "✓"],
