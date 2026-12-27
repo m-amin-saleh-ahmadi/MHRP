@@ -263,3 +263,10 @@ body{font-family:"DM Sans",Inter,system-ui,sans-serif;line-height:1.72}
 /* Reciprocal cross-domain references */
 .mhrp-related-pathways{border-color:rgba(117,208,192,.35)!important;background:linear-gradient(145deg,#102f3a,#0d222c)!important}
 .mhrp-related-note{margin:10px 0 0;color:#91aaa9;font-size:9px;line-height:1.65}
+
+/* Canonical fractal tree metadata loaded from the central repository registry */
+.mhrp-fractal-tree .mhrp-tree-label{display:inline-flex;align-items:center;justify-content:flex-start;padding:7px 10px;border:1px solid rgba(113,181,194,.35);border-radius:8px;background:#10283c;color:#eafaff;font-size:10px;font-weight:700;overflow-wrap:anywhere}
+.mhrp-fractal-tree .mhrp-tree-status,.mhrp-fractal-tree .mhrp-tree-repo{display:block;color:#a9c5d5;font-size:8px;line-height:1.4;margin-top:3px;overflow-wrap:anywhere}
+.mhrp-fractal-tree .mhrp-tree-status{display:inline-block;border:1px solid rgba(113,181,194,.35);border-radius:99px;padding:2px 6px;color:#b9e3cb}
+.mhrp-fractal-tree .mhrp-tree-node>ul{list-style:none;margin:7px 0 0 12px;padding:0 0 0 12px;border-left:1px dashed #315c70}
+.mhrp-fractal-tree .mhrp-tree-node>ul>li{margin:5px 0}
