@@ -133,7 +133,9 @@ function NetworkFooter() {
     ["Bluesky · Disasters Engineering", "https://bsky.app/profile/disasters.bsky.social", "bluesky"],
     ["Academia.edu", "https://tehran.academia.edu/aminsalehahmadiutacir", "academiaedu"],
     ["SlideShare", "https://es.slideshare.net/aminsalehahmadi", "slideshare"],
-    ["GitHub Pages · M.A.S.A. Network", "https://m-amin-saleh-ahmadi.github.io/", "github"]
+    ["GitHub Pages · M.A.S.A. Network", "https://m-amin-saleh-ahmadi.github.io/", "github"],
+    ["Publons · Researcher Profile", "https://publons.com/researcher/1611609/mohammad-amin-saleh-ahmadi/", "publons"],
+    ["DRI Connect · Professional Profile", "https://driconnect.cdri.world/my-profile/849-mohammad-amin-saleh-ahmadi", "link"]
   ];
   const dataResources = [
     ["EM-DAT · Disaster database", "https://public.emdat.be/"],
@@ -222,7 +224,9 @@ function NetworkFooter() {
         { title: "ResearchGate", url: "https://www.researchgate.net/profile/Mohammad_Amin_Saleh_Ahmadi" },
         { title: "Academia.edu", url: "https://tehran.academia.edu/aminsalehahmadiutacir" },
         { title: "SlideShare", url: "https://es.slideshare.net/aminsalehahmadi" },
-        { title: "GitHub Pages · M.A.S.A. Network", url: "https://m-amin-saleh-ahmadi.github.io/" }
+        { title: "GitHub Pages · M.A.S.A. Network", url: "https://m-amin-saleh-ahmadi.github.io/" },
+        { title: "Publons · Researcher Profile", url: "https://publons.com/researcher/1611609/mohammad-amin-saleh-ahmadi/" },
+        { title: "DRI Connect · Professional Profile", url: "https://driconnect.cdri.world/my-profile/849-mohammad-amin-saleh-ahmadi" }
       ]}
     ]
   };
@@ -258,7 +262,7 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <body><NetworkHeader />{children}<NetworkFooter /><Script id="mhrp-canonical-fractal-tree" strategy="afterInteractive">{`(function(){
 const base="https://m-amin-saleh-ahmadi.github.io/";
-const allowed=["github.com","linkedin.com","t.me","instagram.com","youtube.com","tiktok.com","techhub.social","substack.com","bsky.app","researchgate.net","academia.edu","slideshare.net"];
+const allowed=["github.com","linkedin.com","t.me","instagram.com","youtube.com","tiktok.com","techhub.social","substack.com","bsky.app","researchgate.net","academia.edu","slideshare.net","publons.com","cdri.world"];
 const esc=function(v){return String(v??"").replace(/[&<>"]/g,function(c){return c==="&"?"&amp;":c==="<"?"&lt;":c===">"?"&gt;":"&quot;"})};
 const safe=function(raw){try{const u=new URL(raw,base);if(u.protocol!=="https:")return "";const internal=u.hostname==="m-amin-saleh-ahmadi.github.io";const external=allowed.some(function(d){return u.hostname===d||u.hostname.endsWith("."+d)});return internal||external?u.href:""}catch(_){return ""}};
 const render=function(n){
