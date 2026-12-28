@@ -54,6 +54,27 @@
       ],
       "physics": [],
       "learning_mode": "statistical"
+    },
+    {
+      "id": "structural-resilience-and-recovery",
+      "name": "Structural performance, multi-hazard fragility and asset recovery",
+      "statistical": [
+        "lognormal_fragility_screening",
+        "dependence_analysis",
+        "scenario_ensembles",
+        "uncertainty_analysis",
+        "recovery_curve_estimation",
+        "robust_multi_criteria_ranking"
+      ],
+      "physics": [
+        "elasticity_1d",
+        "euler_bernoulli_beam_1d",
+        "shallow_water_2d",
+        "darcy_seepage_2d",
+        "terzaghi_consolidation_1d",
+        "wave_equation_1d"
+      ],
+      "learning_mode": "physics-informed-evidence-fusion-with-explicit-proxy-governance"
     }
   ],
   "statistical_core": [

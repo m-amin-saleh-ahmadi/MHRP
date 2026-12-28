@@ -6,7 +6,7 @@
   "url": "https://m-amin-saleh-ahmadi.github.io/MHRP/",
   "parent": "research-domain",
   "domain": "research-and-systems-science",
-  "scope": "Multi-hazard risk reduction, disaster resilience, global knowledge, impact pathways, early-warning intelligence and research discovery.",
+  "scope": "Multi-hazard risk reduction, disaster resilience, structural performance and asset functionality, site-specific hazard evidence, recovery pathways and research discovery.",
   "non_scope": [
     "QC project quality records",
     "CEE examination authority",
@@ -20,7 +20,11 @@
     "research and opportunity discovery",
     "impact pathways",
     "technology and open-data discovery",
-    "professional learning resources"
+    "professional learning resources",
+    "structural resilience screening and performance evidence hand-off with SDE",
+    "hazard-specific demand-capacity and fragility evidence synthesis",
+    "asset functionality and recovery pathway screening",
+    "GeoJSON site geometry intake with local provenance summary"
   ],
   "children": [
     "news-and-events",
@@ -31,7 +35,8 @@
     "systems-thinking",
     "research-articles",
     "knowledge-and-impacts",
-    "social-intelligence"
+    "social-intelligence",
+    "structural-resilience-and-recovery"
   ],
   "inputs": [
     "GDACS and public disaster alerts",
@@ -39,14 +44,19 @@
     "WMO warning sources",
     "NASA EONET natural events",
     "scholarly metadata and preprints",
-    "reviewed R&D and Risk outputs"
+    "reviewed R&D and Risk outputs",
+    "reviewed SDE structural-system, load, resistance and performance-based design outputs",
+    "site-specific hazard scenarios and geospatial evidence from R&D and Risk"
   ],
   "outputs": [
     "source-attributed intelligence records",
     "research and opportunity briefs",
     "knowledge-to-action pathways",
     "learning resources",
-    "impact and resilience summaries"
+    "impact and resilience summaries",
+    "multi-hazard structural resilience screening records",
+    "hazard-specific demand-capacity and exceedance proxy tables",
+    "asset functionality and recovery planning indicators"
   ],
   "lateral_routes": [
     {
@@ -68,6 +78,21 @@
       "target": "cee",
       "rationale": "civil engineering learning pathways",
       "mode": "curated-reference-or-reviewed-handoff"
+    },
+    {
+      "target": "sde",
+      "rationale": "structural systems, performance-based design, resistance checks and engineering response",
+      "mode": "versioned-project-evidence-handoff"
+    },
+    {
+      "target": "rd",
+      "rationale": "site investigation, terrain, flood hydraulics and geospatial hazard layers",
+      "mode": "curated-reference-or-reviewed-handoff"
+    },
+    {
+      "target": "risk",
+      "rationale": "fragility, dependence, uncertainty and risk prioritisation",
+      "mode": "reviewed-parameter-and-scenario-handoff"
     }
   ],
   "flow_roles": {
