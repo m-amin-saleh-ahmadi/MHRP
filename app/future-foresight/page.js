@@ -62,7 +62,7 @@ export default function FutureForesightPage(){
  },[scenarios]);
  const priorTotal=scenarios.reduce((a,s)=>a+Number(s.prior||0),0);
  const result=useMemo(()=>analyse(options,posterior,weights),[options,posterior,weights]);
- const updateScenario=(id,key,value)=>setScenarios(old=>old.map(s=>s.id===id?{...s,[key:value]}:s));
+ const updateScenario=(id,key,value)=>setScenarios(old=>old.map(s=>s.id===id?{...s,[key]:value}:s));
  const updateOption=(id,key,value)=>setOptions(old=>old.map(o=>o.id===id?{...o,values:{...o.values,[key]:clamp(value)}}:o));
  const updateReduction=(id,index,value)=>setOptions(old=>old.map(o=>o.id===id?{...o,reduction:o.reduction.map((v,i)=>i===index?clamp(value):v)}:o));
  const updateWeight=(id,value)=>setWeights(old=>({...old,[id]:Math.max(0,Number(value)||0)}));
