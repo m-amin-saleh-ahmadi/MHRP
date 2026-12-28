@@ -157,6 +157,7 @@ function NetworkFooter() {
       { title: "Data, software & knowledge infrastructure", url: "https://m-amin-saleh-ahmadi.github.io/data-hub.html", children: [
         { title: "Autonomous Fractal Engineering Agent", url: "https://m-amin-saleh-ahmadi.github.io/agent/" },
         { title: "Bilingual Intelligent Site Search", url: "https://m-amin-saleh-ahmadi.github.io/hub/#search" },
+        { title: "Versioned Specialist Skill Registry", url: "https://m-amin-saleh-ahmadi.github.io/data/agent-skills.json" },
         { title: "Open Data & API Hub", url: "https://m-amin-saleh-ahmadi.github.io/data-hub.html" },
         { title: "Open Scientific API Lab", url: "https://m-amin-saleh-ahmadi.github.io/open-data-api-lab.html" },
         { title: "Network Map", url: "https://m-amin-saleh-ahmadi.github.io/network/" },
