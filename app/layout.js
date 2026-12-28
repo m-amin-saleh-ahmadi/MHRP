@@ -119,7 +119,7 @@ function NetworkFooter() {
     ["Research Updates · Atom Feed", "https://m-amin-saleh-ahmadi.github.io/daily-research-feed.xml", "◌"]
   ];
   const socials = [
-    ["LinkedIn", "https://ir.linkedin.com/in/mohammad-amin-saleh-ahmadi-681a10a7", "linkedin"],
+    ["LinkedIn", "https://www.linkedin.com/in/mohammad-amin-saleh-ahmadi-681a10a7", "linkedin"],
     ["GitHub", "https://github.com/m-amin-saleh-ahmadi", "github"],
     ["Instagram · Disasters", "https://www.instagram.com/disasters.engineering/", "instagram"],
     ["Instagram · M.A.S.A. QC", "https://www.instagram.com/m.a.s.a.qc/", "instagram"],
@@ -132,7 +132,8 @@ function NetworkFooter() {
     ["Substack", "https://substack.com/profile/121726981", "substack"],
     ["Bluesky · Disasters Engineering", "https://bsky.app/profile/disasters.bsky.social", "bluesky"],
     ["Academia.edu", "https://tehran.academia.edu/aminsalehahmadiutacir", "academiaedu"],
-    ["SlideShare", "https://es.slideshare.net/aminsalehahmadi", "slideshare"]
+    ["SlideShare", "https://es.slideshare.net/aminsalehahmadi", "slideshare"],
+    ["GitHub Pages · M.A.S.A. Network", "https://m-amin-saleh-ahmadi.github.io/", "github"]
   ];
   const dataResources = [
     ["EM-DAT · Disaster database", "https://public.emdat.be/"],
@@ -208,7 +209,7 @@ function NetworkFooter() {
       ]},
       { title: "Social & professional identity", url: "https://github.com/m-amin-saleh-ahmadi", children: [
         { title: "GitHub", url: "https://github.com/m-amin-saleh-ahmadi" },
-        { title: "LinkedIn", url: "https://ir.linkedin.com/in/mohammad-amin-saleh-ahmadi-681a10a7" },
+        { title: "LinkedIn", url: "https://www.linkedin.com/in/mohammad-amin-saleh-ahmadi-681a10a7" },
         { title: "Telegram · Disaster Engineering", url: "https://t.me/disaster_engineering" },
         { title: "Telegram · Rehabilitation", url: "https://t.me/rehabillation" },
         { title: "Instagram · Disasters Engineering", url: "https://www.instagram.com/disasters.engineering/" },
@@ -217,7 +218,11 @@ function NetworkFooter() {
         { title: "YouTube", url: "https://www.youtube.com/@mohammad.amin.saleh.ahmadi" },
         { title: "Mastodon", url: "https://techhub.social/@Disasters" },
         { title: "Substack", url: "https://substack.com/profile/121726981" },
-        { title: "Bluesky", url: "https://bsky.app/profile/disasters.bsky.social" }
+        { title: "Bluesky", url: "https://bsky.app/profile/disasters.bsky.social" },
+        { title: "ResearchGate", url: "https://www.researchgate.net/profile/Mohammad_Amin_Saleh_Ahmadi" },
+        { title: "Academia.edu", url: "https://tehran.academia.edu/aminsalehahmadiutacir" },
+        { title: "SlideShare", url: "https://es.slideshare.net/aminsalehahmadi" },
+        { title: "GitHub Pages · M.A.S.A. Network", url: "https://m-amin-saleh-ahmadi.github.io/" }
       ]}
     ]
   };
@@ -251,7 +256,26 @@ function NetworkFooter() {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body><NetworkHeader />{children}<NetworkFooter /><Script id="mhrp-canonical-fractal-tree" strategy="afterInteractive">{`(function(){const base="https://m-amin-saleh-ahmadi.github.io/";const esc=function(v){return String(v??"").replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\\"":"&quot;","'":"&#39;"}[c]})};const render=function(n){const title=n.label||n.id||"Node";const link=n.url?'<a href="'+esc(n.url)+'">'+esc(title)+'</a>':'<span class="mhrp-tree-label">'+esc(title)+'</span>';const status=n.status?'<small class="mhrp-tree-status">'+esc(n.status)+'</small>':"";const repo=n.repository?'<small class="mhrp-tree-repo">'+esc(n.repository)+'</small>':"";const children=n.children&&n.children.length?'<ul>'+n.children.map(render).join("")+'</ul>':"";return '<li class="mhrp-tree-node">'+link+status+repo+children+'</li>'};fetch(base+"data/network-tree.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(function(data){const host=document.querySelector(".mhrp-fractal-tree");if(!host)return;const root=data.root;host.innerHTML='<li class="mhrp-fractal-root"><a href="'+esc(root.url)+'">'+esc(root.label)+'</a><ul>'+root.children.map(render).join("")+'</ul></li>';const subtitle=document.querySelector(".mhrp-fractal .mhrp-network-title span");if(subtitle)subtitle.textContent="Canonical registry · all public, private and reserved repositories"}).catch(function(e){console.warn("M.A.S.A. canonical tree fallback",e)})})();`}</Script><Script src="https://m-amin-saleh-ahmadi.github.io/assets/js/masa-domain-explorer.js" strategy="afterInteractive" />
+      <body><NetworkHeader />{children}<NetworkFooter /><Script id="mhrp-canonical-fractal-tree" strategy="afterInteractive">{`(function(){
+const base="https://m-amin-saleh-ahmadi.github.io/";
+const allowed=["github.com","linkedin.com","t.me","instagram.com","youtube.com","tiktok.com","techhub.social","substack.com","bsky.app","researchgate.net","academia.edu","slideshare.net"];
+const esc=function(v){return String(v??"").replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\\"":"&quot;","'":"&#39;"}[c]})};
+const safe=function(raw){try{const u=new URL(raw,base);if(u.protocol!=="https:")return "";const internal=u.hostname==="m-amin-saleh-ahmadi.github.io";const external=allowed.some(function(d){return u.hostname===d||u.hostname.endsWith("."+d)});return internal||external?u.href:""}catch(_){return ""}};
+const render=function(n){
+ const title=n.label||n.id||"Node";
+ const href=safe(n.url)||safe(n.site_url);
+ const link=href?'<a href="'+esc(href)+'" title="'+(n.url?"Open registered route":"Open owning specialist website")+'">'+esc(title)+' ↗</a>':'<span class="mhrp-tree-label">'+esc(title)+'</span>';
+ const status=n.status?'<small class="mhrp-tree-status">'+esc(n.status)+'</small>':"";
+ const repo=n.repository||n.site_repository?'<small class="mhrp-tree-repo">'+esc(n.repository||n.site_repository)+'</small>':"";
+ const children=n.children&&n.children.length?'<ul>'+n.children.map(render).join("")+'</ul>':"";
+ return '<li class="mhrp-tree-node">'+link+status+repo+children+'</li>';
+};
+fetch(base+"data/network-tree.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(function(data){
+ const host=document.querySelector(".mhrp-fractal-tree");if(!host)return;
+ const root=data.root;host.innerHTML='<li class="mhrp-fractal-root"><a href="'+esc(safe(root.url)||base)+'">'+esc(root.label)+'</a><ul>'+root.children.map(render).join("")+'</ul></li>';
+ const subtitle=document.querySelector(".mhrp-fractal .mhrp-network-title span");if(subtitle)subtitle.textContent="Canonical registry · all sites, modules, repositories and social channels";
+}).catch(function(e){console.warn("M.A.S.A. canonical tree fallback",e)});
+})();`}</Script><Script src="https://m-amin-saleh-ahmadi.github.io/assets/js/masa-domain-explorer.js" strategy="afterInteractive" />
     <Script src="https://m-amin-saleh-ahmadi.github.io/assets/js/masa-singularity-contracts.js" strategy="afterInteractive" />
     <Script src="https://m-amin-saleh-ahmadi.github.io/assets/js/masa-singularity-core.js" strategy="afterInteractive" />
     <Script src="https://m-amin-saleh-ahmadi.github.io/assets/js/masa-dynamic-network.js" strategy="afterInteractive" /><Script src="https://m-amin-saleh-ahmadi.github.io/assets/js/masa-federation-bridge.js" strategy="afterInteractive" />
