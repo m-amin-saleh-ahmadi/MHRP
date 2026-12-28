@@ -12,7 +12,7 @@ const { chromium } = require('playwright');
         riskChanges: {
           risk: { payload: { annualAverageLoss: 1000000, currency: 'USD', priceYear: 2026, exposedAssetValue: 2500000, exposedPopulation: 420, exposureFraction: 0.4 } },
           exposure: { payload: { assetCount: 20, exposedAssetCount: 8, missingValues: 0 } },
-          uncertainty: { payload: { trials: 500, mean: 1000000, sd: 120000 } },
+          uncertainty: { payload: { trials: 500, mean: 1000000, sd: 120000, quantiles: { p05: 700000, p50: 980000, p95: 1300000 } } },
           resilience: { payload: { method: 'smoke-fixture' } }
         },
         events: []
@@ -26,6 +26,7 @@ const { chromium } = require('playwright');
     if (await page.locator('.scenario').count() < 5) throw new Error('Expected five future-scenario cards.');
     if (!(await page.getByText('1,000,000 USD').count())) throw new Error('RiskChanges AAL was not imported from the shared study bus.');
     if (!(await page.getByText('500', { exact: true }).count())) throw new Error('RiskChanges uncertainty metadata was not imported.');
+    if (!(await page.getByText(/700,000–1,300,000 USD/).count())) throw new Error('RiskChanges Monte Carlo AAL uncertainty quantiles were not imported.');
     if (await page.locator('table tbody tr').count() < 7) throw new Error('Expected intervention alternatives in the decision matrix.');
     const exportButton = page.getByRole('button', { name: /Export decision record/i });
     if (await exportButton.isDisabled()) throw new Error('Export should be enabled for the default 100% prior distribution.');
