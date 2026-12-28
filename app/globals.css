@@ -270,3 +270,24 @@ body{font-family:"DM Sans",Inter,system-ui,sans-serif;line-height:1.72}
 .mhrp-fractal-tree .mhrp-tree-status{display:inline-block;border:1px solid rgba(113,181,194,.35);border-radius:99px;padding:2px 6px;color:#b9e3cb}
 .mhrp-fractal-tree .mhrp-tree-node>ul{list-style:none;margin:7px 0 0 12px;padding:0 0 0 12px;border-left:1px dashed #315c70}
 .mhrp-fractal-tree .mhrp-tree-node>ul>li{margin:5px 0}
+
+
+/* Shared accessible accordion network navigation */
+.masa-networkbar{position:relative;z-index:10020;width:100%;background:rgba(5,16,29,.97);border-bottom:1px solid rgba(85,213,199,.28);color:#edf5fb}
+.masa-networkbar *{box-sizing:border-box}
+.masa-networkbar-inner{width:min(1480px,100%);margin:0 auto;padding:9px clamp(14px,3vw,34px);display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.masa-network-brand{color:#55d5c7;font-weight:900;letter-spacing:.16em;text-decoration:none;white-space:nowrap}
+.masa-network-caption{color:#8da7ba;font:10px/1.4 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase}
+.masa-network-links{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-left:auto}
+.masa-network-menu{position:relative;display:inline-flex;align-items:center;flex:0 0 auto}
+.masa-network-menu>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:7px 10px;border:1px solid #294b61;border-radius:9px;color:#d4e4ee;background:#102638;font-size:11px;font-weight:750;white-space:nowrap}
+.masa-network-menu>summary::-webkit-details-marker{display:none}
+.masa-network-menu>summary:after{content:"⌄";color:#78cfc7;font-size:12px}
+.masa-network-menu>summary:hover,.masa-network-menu>summary:focus-visible{border-color:#69bdb8;background:#16394e;color:#fff;outline-offset:3px}
+.masa-network-menu[open]>summary{border-color:#65c7bd;background:#17445a;color:#fff;border-radius:9px 9px 0 0}
+.masa-network-menu .masa-rd-panel{position:absolute;top:calc(100% + 1px);right:0;z-index:10030;display:grid;grid-template-columns:repeat(2,minmax(170px,1fr));gap:5px;width:min(470px,calc(100vw - 24px));padding:12px;border:1px solid #356477;border-radius:11px;background:rgba(7,21,34,.98);box-shadow:0 16px 42px #0008}
+.masa-network-menu .masa-rd-heading{grid-column:1/-1;padding:2px 5px 7px;color:#79d8d0;font:9px/1.4 ui-monospace,monospace;letter-spacing:.14em}
+.masa-network-menu .masa-rd-panel a{display:flex;align-items:center;min-height:36px;padding:8px 10px;border:1px solid #203f53;border-radius:7px;background:#102638;color:#d4e5ee;text-decoration:none;font-size:11px}
+.masa-network-menu .masa-rd-panel a:hover{background:#17445a;border-color:#65c7bd;color:#fff}
+@media(max-width:720px){.masa-networkbar-inner{align-items:flex-start}.masa-network-caption{display:none}.masa-network-links{width:100%;margin-left:0;display:flex;flex-wrap:nowrap;overflow-x:auto;overflow-y:visible;padding:3px 1px 8px;scrollbar-width:thin}.masa-network-menu>summary{font-size:10px;padding:7px 9px}.masa-network-menu .masa-rd-panel{position:fixed;top:auto;right:10px;left:10px;width:auto;max-height:70vh;overflow:auto;grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){.masa-network-menu .masa-rd-panel{grid-template-columns:1fr}}
