@@ -15,7 +15,10 @@
       "physics": [
         "shallow_water_2d",
         "elasticity_1d",
-        "heat_diffusion_1d"
+        "heat_diffusion_1d",
+        "terzaghi_consolidation_1d",
+        "darcy_seepage_2d",
+        "wave_equation_1d"
       ],
       "learning_mode": "hybrid-through-domain-plugins"
     },
@@ -67,7 +70,10 @@
   "physics_plugins": [
     "shallow_water_2d",
     "elasticity_1d",
-    "heat_diffusion_1d"
+    "heat_diffusion_1d",
+    "terzaghi_consolidation_1d",
+    "darcy_seepage_2d",
+    "wave_equation_1d"
   ],
   "governance": {
     "training_status": "framework-and-tests-only",
