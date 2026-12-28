@@ -259,12 +259,13 @@ export default function RootLayout({ children }) {
       <body><NetworkHeader />{children}<NetworkFooter /><Script id="mhrp-canonical-fractal-tree" strategy="afterInteractive">{`(function(){
 const base="https://m-amin-saleh-ahmadi.github.io/";
 const allowed=["github.com","linkedin.com","t.me","instagram.com","youtube.com","tiktok.com","techhub.social","substack.com","bsky.app","researchgate.net","academia.edu","slideshare.net"];
-const esc=function(v){return String(v??"").replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\\"":"&quot;","'":"&#39;"}[c]})};
+const esc=function(v){return String(v??"").replace(/[&<>"]/g,function(c){return c==="&"?"&amp;":c==="<"?"&lt;":c===">"?"&gt;":"&quot;"})};
 const safe=function(raw){try{const u=new URL(raw,base);if(u.protocol!=="https:")return "";const internal=u.hostname==="m-amin-saleh-ahmadi.github.io";const external=allowed.some(function(d){return u.hostname===d||u.hostname.endsWith("."+d)});return internal||external?u.href:""}catch(_){return ""}};
 const render=function(n){
  const title=n.label||n.id||"Node";
  const href=safe(n.url)||safe(n.site_url);
- const link=href?'<a href="'+esc(href)+'" title="'+(n.url?"Open registered route":"Open owning specialist website")+'">'+esc(title)+' ↗</a>':'<span class="mhrp-tree-label">'+esc(title)+'</span>';
+ const external=href&&!href.startsWith(base);
+ const link=href?'<a href="'+esc(href)+'" title="'+(n.url?"Open registered route":"Open owning specialist website")+'"'+(external?' target="_blank" rel="noopener noreferrer"':'')+'>'+esc(title)+' ↗</a>':'<span class="mhrp-tree-label">'+esc(title)+'</span>';
  const status=n.status?'<small class="mhrp-tree-status">'+esc(n.status)+'</small>':"";
  const repo=n.repository||n.site_repository?'<small class="mhrp-tree-repo">'+esc(n.repository||n.site_repository)+'</small>':"";
  const children=n.children&&n.children.length?'<ul>'+n.children.map(render).join("")+'</ul>':"";
