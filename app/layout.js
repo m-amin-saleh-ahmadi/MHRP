@@ -16,6 +16,8 @@ function NetworkHeader() {
   const links = [
     ["Fractal", "https://m-amin-saleh-ahmadi.github.io/"],
     ["Singular Control Hub", "https://m-amin-saleh-ahmadi.github.io/hub/"],
+    ["Autonomous Fractal Agent", "https://m-amin-saleh-ahmadi.github.io/agent/"],
+    ["Intelligent Site Search", "https://m-amin-saleh-ahmadi.github.io/hub/#search"],
     ["R&D", "https://m-amin-saleh-ahmadi.github.io/R-D/"],
     ["Risk", "https://m-amin-saleh-ahmadi.github.io/Risk/"],
     ["QC", "https://m-amin-saleh-ahmadi.github.io/QC/"],
@@ -51,6 +53,8 @@ function NetworkFooter() {
   const websites = [
     ["Fractal Core · Canonical Portal", "https://m-amin-saleh-ahmadi.github.io/", "⌘"],
     ["Singular Control Hub", "https://m-amin-saleh-ahmadi.github.io/hub/", "◎"],
+    ["Autonomous Fractal Agent", "https://m-amin-saleh-ahmadi.github.io/agent/", "✧"],
+    ["Bilingual Intelligent Search", "https://m-amin-saleh-ahmadi.github.io/hub/#search", "⌕"],
     ["R-D · Research", "https://m-amin-saleh-ahmadi.github.io/R-D/", "⌘"],
     ["Risk", "https://m-amin-saleh-ahmadi.github.io/Risk/", "◈"],
     ["QC", "https://m-amin-saleh-ahmadi.github.io/QC/", "✓"],
@@ -151,6 +155,9 @@ function NetworkFooter() {
         { title: "CEE · GitHub source", url: "https://github.com/m-amin-saleh-ahmadi/CEE" }
       ]},
       { title: "Data, software & knowledge infrastructure", url: "https://m-amin-saleh-ahmadi.github.io/data-hub.html", children: [
+        { title: "Autonomous Fractal Engineering Agent", url: "https://m-amin-saleh-ahmadi.github.io/agent/" },
+        { title: "Bilingual Intelligent Site Search", url: "https://m-amin-saleh-ahmadi.github.io/hub/#search" },
+        { title: "Versioned Specialist Skill Registry", url: "https://m-amin-saleh-ahmadi.github.io/data/agent-skills.json" },
         { title: "Open Data & API Hub", url: "https://m-amin-saleh-ahmadi.github.io/data-hub.html" },
         { title: "Open Scientific API Lab", url: "https://m-amin-saleh-ahmadi.github.io/open-data-api-lab.html" },
         { title: "Network Map", url: "https://m-amin-saleh-ahmadi.github.io/network/" },
