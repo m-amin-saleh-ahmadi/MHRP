@@ -71,7 +71,7 @@ export default function FutureForesightPage(){
   const url=URL.createObjectURL(new Blob([JSON.stringify(payload,null,2)],{type:"application/json"}));
   const a=document.createElement("a");a.href=url;a.download="mhrp-probabilistic-futures-mcda.json";a.click();URL.revokeObjectURL(url);
  };
- const valid=Math.abs(priorTotal-100)<1e-8&&posterior.every(Number.isFinite)&&options.length>1&&Object.values(weights).some(v=>Number(v)>0);
+ const valid=Math.abs(priorTotal-100)<1e-8&&scenarios.every(s=>Number(s.prior)>=0&&Number(s.prior)<=100&&Number(s.likelihood)>=0&&Number(s.likelihood)<=10)&&posterior.every(Number.isFinite)&&Math.abs(posterior.reduce((a,b)=>a+b,0)-1)<1e-8&&options.length>1&&Object.values(weights).some(v=>Number(v)>0);
  return <main className="ff-page">
   <style jsx>{`
   .ff-page{min-height:100vh;background:#f3f7f6;color:#17313a;padding:25px max(16px,calc((100vw - 1220px)/2)) 70px;font-family:Inter,Arial,sans-serif}
