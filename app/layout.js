@@ -19,6 +19,7 @@ function NetworkHeader() {
       ["Systems workspace", "https://m-amin-saleh-ahmadi.github.io/Fractal/"],
       ["Network map", "https://m-amin-saleh-ahmadi.github.io/network/"],
       ["Network tree", "https://m-amin-saleh-ahmadi.github.io/network/tree.html"],
+      ["Fractal Creation Tree · PINN & Planning", "https://m-amin-saleh-ahmadi.github.io/network/creation-tree.html"],
       ["Autonomous Fractal Agent", "https://m-amin-saleh-ahmadi.github.io/agent/"],
       ["Singular Control Hub", "https://m-amin-saleh-ahmadi.github.io/hub/"]
     ]],
@@ -106,6 +107,7 @@ function NetworkFooter() {
     ["Live Research & Opportunity Search", "https://m-amin-saleh-ahmadi.github.io/intelligence/", "⌕"],
     ["Network Map", "https://m-amin-saleh-ahmadi.github.io/network/", "⌘"],
     ["Fractal Website & Repository Tree", "https://m-amin-saleh-ahmadi.github.io/network/tree.html", "⌘"],
+    ["Fractal Creation Tree · PINN & Planning", "https://m-amin-saleh-ahmadi.github.io/network/creation-tree.html", "⌘"],
     ["Social Intelligence Hub", "https://m-amin-saleh-ahmadi.github.io/social/", "◎"],
     ["Unified Control Center", "https://m-amin-saleh-ahmadi.github.io/social/control-center.html", "⚙"],
     ["Research Intelligence Digest", "https://m-amin-saleh-ahmadi.github.io/social/intelligence.html", "◷"],
@@ -246,6 +248,8 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body><NetworkHeader />{children}<NetworkFooter /><Script id="mhrp-canonical-fractal-tree" strategy="afterInteractive">{`(function(){const base="https://m-amin-saleh-ahmadi.github.io/";const esc=function(v){return String(v??"").replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\\"":"&quot;","'":"&#39;"}[c]})};const render=function(n){const title=n.label||n.id||"Node";const link=n.url?'<a href="'+esc(n.url)+'">'+esc(title)+'</a>':'<span class="mhrp-tree-label">'+esc(title)+'</span>';const status=n.status?'<small class="mhrp-tree-status">'+esc(n.status)+'</small>':"";const repo=n.repository?'<small class="mhrp-tree-repo">'+esc(n.repository)+'</small>':"";const children=n.children&&n.children.length?'<ul>'+n.children.map(render).join("")+'</ul>':"";return '<li class="mhrp-tree-node">'+link+status+repo+children+'</li>'};fetch(base+"data/network-tree.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(function(data){const host=document.querySelector(".mhrp-fractal-tree");if(!host)return;const root=data.root;host.innerHTML='<li class="mhrp-fractal-root"><a href="'+esc(root.url)+'">'+esc(root.label)+'</a><ul>'+root.children.map(render).join("")+'</ul></li>';const subtitle=document.querySelector(".mhrp-fractal .mhrp-network-title span");if(subtitle)subtitle.textContent="Canonical registry · all public, private and reserved repositories"}).catch(function(e){console.warn("M.A.S.A. canonical tree fallback",e)})})();`}</Script><Script src="https://m-amin-saleh-ahmadi.github.io/assets/js/masa-domain-explorer.js" strategy="afterInteractive" />
+    <Script src="https://m-amin-saleh-ahmadi.github.io/assets/js/masa-singularity-contracts.js" strategy="afterInteractive" />
+    <Script src="https://m-amin-saleh-ahmadi.github.io/assets/js/masa-singularity-core.js" strategy="afterInteractive" />
     <Script src="https://m-amin-saleh-ahmadi.github.io/assets/js/masa-dynamic-network.js" strategy="afterInteractive" /><Script src="https://m-amin-saleh-ahmadi.github.io/assets/js/masa-federation-bridge.js" strategy="afterInteractive" /><Script src="https://m-amin-saleh-ahmadi.github.io/assets/js/masa-apify-feed.js" strategy="afterInteractive" data-apify-feed="" data-site="mhrp" />
     </body>
     </html>
