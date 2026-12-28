@@ -45,7 +45,9 @@ function NetworkHeader() {
     ["MHRP", [
       ["MHRP overview", "https://m-amin-saleh-ahmadi.github.io/MHRP/"],
       ["Methodology Lab", "https://m-amin-saleh-ahmadi.github.io/MHRP/methodology-lab.html"],
-      ["Planning guide", "https://m-amin-saleh-ahmadi.github.io/MHRP/mhrp-planning-guide.html"]
+      ["Planning guide", "https://m-amin-saleh-ahmadi.github.io/MHRP/mhrp-planning-guide.html"],
+      ["Structural Resilience & Multi-Hazard Fusion", "https://m-amin-saleh-ahmadi.github.io/MHRP/structural-resilience/"],
+      ["SDE Structural Engineering", "https://m-amin-saleh-ahmadi.github.io/SDE/"]
     ]],
     ["Intelligence", [
       ["All Websites", "https://m-amin-saleh-ahmadi.github.io/sites.html"],
@@ -95,6 +97,8 @@ function NetworkFooter() {
     ["QC", "https://m-amin-saleh-ahmadi.github.io/QC/", "✓"],
     ["CEE", "https://m-amin-saleh-ahmadi.github.io/CEE/", "▤"],
     ["MHRP", "https://m-amin-saleh-ahmadi.github.io/MHRP/", "◎"],
+    ["Structural Resilience & Multi-Hazard Fusion", "https://m-amin-saleh-ahmadi.github.io/MHRP/structural-resilience/", "⌘"],
+    ["SDE · Structural Engineering", "https://m-amin-saleh-ahmadi.github.io/SDE/", "⌂"],
     ["Fractal · Systems Engineering", "https://m-amin-saleh-ahmadi.github.io/Fractal/", "⌘"],
     ["Fractal Relations Explorer", "https://m-amin-saleh-ahmadi.github.io/network/relations.html", "⌘"],
     ["Fractal Federation Architecture", "https://m-amin-saleh-ahmadi.github.io/docs/FRACTAL_FEDERATION_ARCHITECTURE.md", "⌘"],
