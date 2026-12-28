@@ -6,7 +6,7 @@ const { chromium } = require('playwright');
   page.on('pageerror', e => errors.push(e.message));
   try {
     await page.goto('http://127.0.0.1:4173/future-foresight/', { waitUntil: 'networkidle' });
-    await page.getByRole('heading', { name: /Probabilistic Futures & Multi-Criteria Decision Lab/i }).waitFor();
+    await page.getByRole('heading', { name: /Probabilistic Futures & Multi-Criteria Risk Reduction Lab/i }).waitFor();
     if (await page.locator('.scenario').count() < 5) throw new Error('Expected five future-scenario cards.');
     if (await page.locator('table tbody tr').count() < 7) throw new Error('Expected intervention alternatives in the decision matrix.');
     const exportButton = page.getByRole('button', { name: /Export decision record/i });
