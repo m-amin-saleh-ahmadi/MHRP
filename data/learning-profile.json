@@ -75,6 +75,19 @@
         "wave_equation_1d"
       ],
       "learning_mode": "physics-informed-evidence-fusion-with-explicit-proxy-governance"
+    },
+    {
+      "id": "probabilistic-futures-and-decisions",
+      "name": "Probabilistic futures, anticipatory planning and multi-objective decisions",
+      "statistical": [
+        "bayesian_evidence_fusion",
+        "scenario_ensembles",
+        "uncertainty_analysis",
+        "robust_multi_criteria_ranking",
+        "ranking"
+      ],
+      "physics": [],
+      "learning_mode": "probabilistic-scenario-evidence-fusion-and-transparent-multi-criteria-decision-support"
     }
   ],
   "statistical_core": [
