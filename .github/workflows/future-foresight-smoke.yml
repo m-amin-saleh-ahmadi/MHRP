@@ -1,0 +1,39 @@
+name: Probabilistic futures decision lab smoke
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: mhrp-futures-smoke-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  future-foresight-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install application and browser test dependencies
+        run: |
+          npm install
+          npm install --no-save --no-package-lock playwright
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Start Next.js development server
+        run: |
+          npm run dev -- --hostname 127.0.0.1 --port 4173 > /tmp/futures.log 2>&1 &
+          echo $! > /tmp/futures.pid
+          for i in $(seq 1 60); do
+            if curl --fail --silent http://127.0.0.1:4173/future-foresight/ > /dev/null; then exit 0; fi
+            sleep 2
+          done
+          cat /tmp/futures.log
+          exit 1
+      - name: Exercise probabilistic futures and decision workflow
+        run: node tests/future-foresight-smoke.cjs

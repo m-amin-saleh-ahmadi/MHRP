@@ -75,6 +75,23 @@
         "wave_equation_1d"
       ],
       "learning_mode": "physics-informed-evidence-fusion-with-explicit-proxy-governance"
+    },
+    {
+      "id": "probabilistic-futures-and-decisions",
+      "name": "Probabilistic futures, anticipatory planning and multi-objective decisions",
+      "statistical": [
+        "bayesian_evidence_fusion",
+        "scenario_ensembles",
+        "uncertainty_analysis",
+        "robust_multi_criteria_ranking",
+        "ranking",
+        "riskchanges_aal_transfer",
+        "spatial_exposure_fraction",
+        "monte_carlo_uncertainty_propagation",
+        "scenario_conditional_avoided_loss"
+      ],
+      "physics": [],
+      "learning_mode": "riskchanges-evidence-fusion-with-probabilistic-scenario-foresight-and-transparent-multi-criteria-decision-support"
     }
   ],
   "statistical_core": [
@@ -94,13 +111,16 @@
     "heat_diffusion_1d",
     "terzaghi_consolidation_1d",
     "darcy_seepage_2d",
-    "wave_equation_1d"
+    "wave_equation_1d",
+    "euler_bernoulli_beam_1d"
   ],
   "governance": {
     "training_status": "framework-and-tests-only",
     "trained_weights": false,
     "field_validated": false,
     "automatic_promotion": false,
-    "server_side_event_bus": false
+    "server_side_event_bus": false,
+    "shared_data_bus": "same-origin-browser-local-only",
+    "riskchanges_integration": "contract-tested; real-study transfer requires same-browser manual validation"
   }
 }
