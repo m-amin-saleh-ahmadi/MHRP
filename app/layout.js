@@ -13,36 +13,70 @@ export const metadata = {
 };
 
 function NetworkHeader() {
-  const links = [
-    ["Fractal", "https://m-amin-saleh-ahmadi.github.io/"],
-    ["Singular Control Hub", "https://m-amin-saleh-ahmadi.github.io/hub/"],
-    ["Autonomous Fractal Agent", "https://m-amin-saleh-ahmadi.github.io/agent/"],
-    ["Intelligent Site Search", "https://m-amin-saleh-ahmadi.github.io/hub/#search"],
-    ["R&D", "https://m-amin-saleh-ahmadi.github.io/R-D/"],
-    ["Risk", "https://m-amin-saleh-ahmadi.github.io/Risk/"],
-    ["QC", "https://m-amin-saleh-ahmadi.github.io/QC/"],
-    ["CEE", "https://m-amin-saleh-ahmadi.github.io/CEE/"],
-    ["MHRP", "https://m-amin-saleh-ahmadi.github.io/MHRP/"],
-    ["Site Admin", "/MHRP/control/"],
-    ["Systems Lab", "https://m-amin-saleh-ahmadi.github.io/Fractal/"],
-    ["Network Intelligence", "/MHRP/network-intelligence/"],
-    ["Social Hub", "https://m-amin-saleh-ahmadi.github.io/social/"],
-    ["Control Center", "https://m-amin-saleh-ahmadi.github.io/social/control-center.html"],
-    ["Network Map", "https://m-amin-saleh-ahmadi.github.io/network/"],
-    ["Relations Explorer", "https://m-amin-saleh-ahmadi.github.io/network/relations.html"],
-    ["Network Tree", "https://m-amin-saleh-ahmadi.github.io/network/tree.html"],
-    ["Research Digest", "https://m-amin-saleh-ahmadi.github.io/social/intelligence.html"],
-    ["Daily Research Brief", "https://m-amin-saleh-ahmadi.github.io/daily-research-news.html"],
-    ["Live Research Search", "https://m-amin-saleh-ahmadi.github.io/intelligence/"],
-    ["All Websites", "https://m-amin-saleh-ahmadi.github.io/sites.html"]
+  const groups = [
+    ["Fractal", [
+      ["Main portal", "https://m-amin-saleh-ahmadi.github.io/"],
+      ["Systems workspace", "https://m-amin-saleh-ahmadi.github.io/Fractal/"],
+      ["Network map", "https://m-amin-saleh-ahmadi.github.io/network/"],
+      ["Network tree", "https://m-amin-saleh-ahmadi.github.io/network/tree.html"],
+      ["Autonomous Fractal Agent", "https://m-amin-saleh-ahmadi.github.io/agent/"],
+      ["Singular Control Hub", "https://m-amin-saleh-ahmadi.github.io/hub/"]
+    ]],
+    ["R&D", [
+      ["R&D overview", "https://m-amin-saleh-ahmadi.github.io/R-D/"],
+      ["Field Methods", "https://m-amin-saleh-ahmadi.github.io/R-D/field-methods.html"],
+      ["Research operations", "https://m-amin-saleh-ahmadi.github.io/R-D/research-operations.html"]
+    ]],
+    ["Risk", [
+      ["Risk overview", "https://m-amin-saleh-ahmadi.github.io/Risk/"],
+      ["Decision Lab", "https://m-amin-saleh-ahmadi.github.io/Risk/decision-lab.html"],
+      ["RiskChanges GIS", "https://m-amin-saleh-ahmadi.github.io/riskchanges/"]
+    ]],
+    ["QC", [
+      ["QC engineering", "https://m-amin-saleh-ahmadi.github.io/QC/"],
+      ["Coating Science Lab", "https://m-amin-saleh-ahmadi.github.io/QC/coating-science-lab.html"]
+    ]],
+    ["CEE", [
+      ["CEE examination workspace", "https://m-amin-saleh-ahmadi.github.io/CEE/"],
+      ["Technical guide & equations", "https://m-amin-saleh-ahmadi.github.io/CEE/guide.html"],
+      ["Worked examples", "https://m-amin-saleh-ahmadi.github.io/CEE/worked-examples.html"]
+    ]],
+    ["MHRP", [
+      ["MHRP overview", "https://m-amin-saleh-ahmadi.github.io/MHRP/"],
+      ["Methodology Lab", "https://m-amin-saleh-ahmadi.github.io/MHRP/methodology-lab.html"],
+      ["Planning guide", "https://m-amin-saleh-ahmadi.github.io/MHRP/mhrp-planning-guide.html"]
+    ]],
+    ["Intelligence", [
+      ["All Websites", "https://m-amin-saleh-ahmadi.github.io/sites.html"],
+      ["Network architecture", "https://m-amin-saleh-ahmadi.github.io/network/"],
+      ["Relations Explorer", "https://m-amin-saleh-ahmadi.github.io/network/relations.html"],
+      ["Site Search", "https://m-amin-saleh-ahmadi.github.io/hub/#search"],
+      ["Data & API Hub", "https://m-amin-saleh-ahmadi.github.io/data-hub.html"],
+      ["Site Admin", "/MHRP/control/"],
+      ["Network Intelligence", "/MHRP/network-intelligence/"]
+    ]],
+    ["Research", [
+      ["Live Research Search", "https://m-amin-saleh-ahmadi.github.io/intelligence/"],
+      ["Daily Research Brief", "https://m-amin-saleh-ahmadi.github.io/daily-research-news.html"],
+      ["Research Digest", "https://m-amin-saleh-ahmadi.github.io/social/intelligence.html"],
+      ["Scientific Data Hub", "https://m-amin-saleh-ahmadi.github.io/data-hub-science.html"]
+    ]]
   ];
   return (
     <div className="masa-networkbar">
       <div className="masa-networkbar-inner">
         <a className="masa-network-brand" href="https://m-amin-saleh-ahmadi.github.io/" aria-label="M.A.S.A. home">M.A.S.A.</a>
         <span className="masa-network-caption">Engineering intelligence · connected specialist network</span>
-        <nav className="masa-network-links" aria-label="M.A.S.A. website network">
-          {links.map(([label, url]) => <a href={url} key={label} aria-current={label === "MHRP" ? "page" : undefined} className={label === "All Websites" ? "masa-network-all" : undefined}>{label}</a>)}
+        <nav className="masa-network-links" aria-label="M.A.S.A. accordion navigation">
+          {groups.map(([label, items]) => (
+            <details className="masa-network-menu" name="masa-top-navigation" key={label}>
+              <summary>{label}</summary>
+              <div className="masa-rd-panel" aria-label={label + " menu"}>
+                <span className="masa-rd-heading">{label.toUpperCase()} · NETWORK PATHWAYS</span>
+                {items.map(([title, url]) => <a href={url} key={title}>{title}</a>)}
+              </div>
+            </details>
+          ))}
         </nav>
       </div>
     </div>
