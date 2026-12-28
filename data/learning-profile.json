@@ -84,10 +84,14 @@
         "scenario_ensembles",
         "uncertainty_analysis",
         "robust_multi_criteria_ranking",
-        "ranking"
+        "ranking",
+        "riskchanges_aal_transfer",
+        "spatial_exposure_fraction",
+        "monte_carlo_uncertainty_propagation",
+        "scenario_conditional_avoided_loss"
       ],
       "physics": [],
-      "learning_mode": "probabilistic-scenario-evidence-fusion-and-transparent-multi-criteria-decision-support"
+      "learning_mode": "riskchanges-evidence-fusion-with-probabilistic-scenario-foresight-and-transparent-multi-criteria-decision-support"
     }
   ],
   "statistical_core": [
@@ -115,6 +119,8 @@
     "trained_weights": false,
     "field_validated": false,
     "automatic_promotion": false,
-    "server_side_event_bus": false
+    "server_side_event_bus": false,
+    "shared_data_bus": "same-origin-browser-local-only",
+    "riskchanges_integration": "contract-tested; real-study transfer requires same-browser manual validation"
   }
 }
