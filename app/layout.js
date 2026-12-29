@@ -286,7 +286,7 @@ fetch(base+"data/network-tree.json",{cache:"no-store"}).then(function(r){if(!r.o
     <Script src="https://m-amin-saleh-ahmadi.github.io/assets/js/masa-singularity-core.js" strategy="afterInteractive" />
     <Script src="https://m-amin-saleh-ahmadi.github.io/assets/js/masa-dynamic-network.js" strategy="afterInteractive" /><Script src="https://m-amin-saleh-ahmadi.github.io/assets/js/masa-federation-bridge.js" strategy="afterInteractive" />
     <Script src="https://m-amin-saleh-ahmadi.github.io/assets/js/masa-learning-fabric.js" strategy="afterInteractive" />
-    <Script src="https://m-amin-saleh-ahmadi.github.io/assets/js/masa-cognitive-core.js" strategy="afterInteractive" /><Script src="https://m-amin-saleh-ahmadi.github.io/assets/js/masa-apify-feed.js" strategy="afterInteractive" data-apify-feed="" data-site="mhrp" />
+    <Script src="https://m-amin-saleh-ahmadi.github.io/assets/js/masa-cognitive-core.js" strategy="afterInteractive" /><Script src="https://m-amin-saleh-ahmadi.github.io/assets/js/masa-federated-site.js" strategy="afterInteractive" /><Script src="https://m-amin-saleh-ahmadi.github.io/assets/js/masa-apify-feed.js" strategy="afterInteractive" data-apify-feed="" data-site="mhrp" />
     </body>
     </html>
   );
