@@ -32,3 +32,5 @@ jobs:
         env:
           WORKBENCH_PATH: intelligence-systems-workbench.html
         run: node tests/workbench-smoke.cjs
+      - name: Exercise singular PINN and statistical risk engine
+        run: node tests/singular-engine-browser-smoke.cjs
