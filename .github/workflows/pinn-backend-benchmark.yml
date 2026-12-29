@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "research/pinn/**"
+      - "tests/test_research_integrations.py"
       - ".github/workflows/pinn-backend-benchmark.yml"
   workflow_dispatch:
 
