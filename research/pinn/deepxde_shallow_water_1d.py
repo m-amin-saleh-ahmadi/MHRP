@@ -69,7 +69,7 @@ def saint_venant_residual(config: ShallowWaterConfig):
         q_t = dde.grad.jacobian(y, x, i=1, j=1)
         q_x = dde.grad.jacobian(y, x, i=1, j=0)
 
-        flux_x = (2.0 * q / h) * q_x + g * h * h_x
+        flux_x = (2.0 * q / h) * q_x - (q ** 2 / (h ** 2)) * h_x + g * h * h_x
         friction_slope = n ** 2 * q * dde.backend.abs(q) / (h ** (10.0 / 3.0))
         continuity = h_t + q_x
         momentum = q_t + flux_x - g * h * (s0 - friction_slope)
