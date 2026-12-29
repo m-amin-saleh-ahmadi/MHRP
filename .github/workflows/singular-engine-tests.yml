@@ -10,6 +10,8 @@ on:
       - "tests/sde-decision-kernel.test.cjs"
       - "public/singular-risk-engine/**"
       - "tests/mhrp-singular-engine.test.cjs"
+      - "tests/test_probabilistic_scenario.py"
+      - "research/statistical/probabilistic_scenario.py"
       - "scripts/validate-singular-engine.mjs"
       - "data/singular-risk-engine.json"
       - "data/masa-node.json"
