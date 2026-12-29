@@ -19,11 +19,11 @@ function simulate(input){
  const hazards=input.hazards||[],scenarios=input.scenarios||[],options=input.interventions||[];
  if(!hazards.length||!scenarios.length||!options.length)throw new Error("At least one hazard, scenario and intervention are required.");
  uniqueIds(hazards,"Hazard");uniqueIds(scenarios,"Scenario");uniqueIds(options,"Intervention");
- scenarios.forEach(s=>{const m=finite(s.lossMultiplier??1,"Scenario loss multiplier");if(m<0)throw new Error("Scenario loss multipliers must be non-negative.");Object.values(s.hazardMultipliers||{}).forEach(v=>{if(finite(v,"Scenario hazard multiplier")<0)throw new Error("Scenario hazard multipliers must be non-negative.");});});
- options.forEach(o=>{const cost=finite(o.cost,"Intervention cost");if(cost<0)throw new Error("Intervention costs must be non-negative.");Object.values(o.effects||{}).forEach(v=>{const x=finite(v,"Intervention effect");if(x<0||x>1)throw new Error("Intervention effects must be between 0 and 1.");});for(const k of ["equity","ecosystem","feasibility"])if(o[k]!==undefined){const x=finite(o[k],k);if(x<0||x>100)throw new Error(k+" must be between 0 and 100.");}});
+ scenarios.forEach(s=>{const m=finite(s.lossMultiplier??1,"Scenario loss multiplier");if(m<0)throw new Error("Scenario loss multipliers must be non-negative.");Object.entries(s.hazardMultipliers||{}).forEach(([hazardId,v])=>{if(!hazards.some(h=>h.id===hazardId))throw new Error("Scenario multiplier references an unknown hazard: "+hazardId);if(finite(v,"Scenario hazard multiplier")<0)throw new Error("Scenario hazard multipliers must be non-negative.");});});
+ options.forEach(o=>{const cost=finite(o.cost,"Intervention cost");if(cost<0)throw new Error("Intervention costs must be non-negative.");Object.entries(o.effects||{}).forEach(([hazardId,v])=>{if(!hazards.some(h=>h.id===hazardId))throw new Error("Intervention effect references an unknown hazard: "+hazardId);const x=finite(v,"Intervention effect");if(x<0||x>1)throw new Error("Intervention effects must be between 0 and 1.");});for(const k of ["equity","ecosystem","feasibility"])if(o[k]!==undefined){const x=finite(o[k],k);if(x<0||x>100)throw new Error(k+" must be between 0 and 100.");}});
  if(options.length>12)throw new Error("The exhaustive portfolio demonstrator supports at most 12 intervention options.");
  const probs=normalize(scenarios.map(s=>s.probability));
- hazards.forEach(h=>{if(!Number.isFinite(h.annualProbability)||h.annualProbability<0||h.annualProbability>1||!Number.isFinite(h.annualLoss)||h.annualLoss<0)throw new Error("Hazard probabilities must be 0–1 and annual losses non-negative.");});
+ hazards.forEach(h=>{if(!Number.isFinite(h.annualProbability)||h.annualProbability<0||h.annualProbability>1||!Number.isFinite(h.annualLoss)||h.annualLoss<0)throw new Error("Hazard probabilities must be 0–1 and annual losses non-negative.");const exposureMultiplier=finite(h.exposureMultiplier??1,"Hazard exposure multiplier");if(exposureMultiplier<0)throw new Error("Hazard exposure multipliers must be non-negative.");});
  const budget=Number(input.budget);if(!Number.isFinite(budget)||budget<0)throw new Error("Budget must be a non-negative number.");
  const iterations=Math.max(500,Math.min(50000,Math.floor(input.iterations||5000))),random=rng(input.seed||20261229);
  const scenarioMultiplier=s=>Number(s.lossMultiplier??1);
@@ -40,9 +40,9 @@ function simulate(input){
   const expectedResidual=sum(residualByScenario.map((v,i)=>v*probs[i]));
   const avoided=Math.max(0,expectedBaseline-expectedResidual);
   const reduction=expectedBaseline>0?100*avoided/expectedBaseline:0;
-  const equity=chosen.length?sum(chosen.map(o=>Number(o.equity||50)))/chosen.length:40;
-  const ecosystem=chosen.length?sum(chosen.map(o=>Number(o.ecosystem||50)))/chosen.length:40;
-  const feasibility=chosen.length?sum(chosen.map(o=>Number(o.feasibility||50)))/chosen.length:100;
+  const equity=chosen.length?sum(chosen.map(o=>Number(o.equity??50)))/chosen.length:40;
+  const ecosystem=chosen.length?sum(chosen.map(o=>Number(o.ecosystem??50)))/chosen.length:40;
+  const feasibility=chosen.length?sum(chosen.map(o=>Number(o.feasibility??50)))/chosen.length:100;
   const costEfficiency=cost>0?Math.min(100,avoided/cost*100):0;
   const worstReduction=Math.min(...scenarios.map((s,i)=>baselineByScenario[i]>0?100*(baselineByScenario[i]-residualByScenario[i])/baselineByScenario[i]:0));
   const scenarioReductionPct=Object.fromEntries(scenarios.map((s,i)=>[s.id,baselineByScenario[i]>0?100*(baselineByScenario[i]-residualByScenario[i])/baselineByScenario[i]:0]));

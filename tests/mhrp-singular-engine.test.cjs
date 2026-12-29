@@ -54,6 +54,22 @@ test('portfolio rejects negative probabilities, costs, and intervention effects'
  assert.throws(()=>E.simulate({...base,interventions:[{id:'i',name:'I',cost:1,effects:{flood:1.2}}]}),/between 0 and 1/);
 });
 
+
+test('portfolio validation rejects invalid exposure multipliers and unknown hazard references',()=>{
+ const base={hazards:[{id:'flood',annualProbability:.1,annualLoss:1000}],scenarios:[{id:'base',probability:1}],interventions:[{id:'i',name:'I',cost:10,effects:{flood:.2}}],budget:100,iterations:500,seed:1};
+ assert.throws(()=>E.simulate({...base,hazards:[{...base.hazards[0],exposureMultiplier:-.1}]}),/exposure multipliers/);
+ assert.throws(()=>E.simulate({...base,scenarios:[{id:'base',probability:1,hazardMultipliers:{earthquake:1.2}}]}),/unknown hazard/);
+ assert.throws(()=>E.simulate({...base,interventions:[{...base.interventions[0],effects:{earthquake:.2}}]}),/unknown hazard/);
+});
+test('explicit zero equity, ecosystem and feasibility scores are preserved',()=>{
+ const r=E.simulate({hazards:[{id:'flood',annualProbability:.1,annualLoss:100}],scenarios:[{id:'base',probability:1}],interventions:[{id:'zero',name:'Zero-scored option',cost:1,effects:{flood:0},equity:0,ecosystem:0,feasibility:0}],budget:10,iterations:500,seed:7});
+ const option=r.rankedPortfolios.find(x=>x.id==='zero');
+ assert.ok(option);
+ assert.equal(option.equity,0);
+ assert.equal(option.ecosystem,0);
+ assert.equal(option.feasibility,0);
+});
+
 test('invalid hazard probabilities, budgets and cascade references fail closed',()=>{
  assert.throws(()=>E.simulate({hazards:[{id:'x',annualProbability:2,annualLoss:1}],scenarios:[{id:'s',probability:1}],interventions:[{id:'i',cost:1,effects:{}}],budget:1}),/probabilities/);
  assert.throws(()=>E.simulate({hazards:[{id:'x',annualProbability:.1,annualLoss:1}],scenarios:[{id:'s',probability:1}],interventions:[{id:'i',cost:1,effects:{}}],budget:-1}),/Budget/);

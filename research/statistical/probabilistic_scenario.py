@@ -10,8 +10,8 @@ def _normalise(values: Sequence[float]) -> list[float]:
     if not vals or any(not math.isfinite(v) or v < 0 for v in vals):
         raise ValueError("Probabilities/weights must be finite and non-negative.")
     total = sum(vals)
-    if total <= 0:
-        raise ValueError("At least one probability/weight must be positive.")
+    if not math.isfinite(total) or total <= 0:
+        raise ValueError("Probability/weight sum must be positive and finite.")
     return [v / total for v in vals]
 
 
@@ -34,28 +34,33 @@ def sequential_update(priors: Sequence[float], evidence_likelihoods: Sequence[Se
     if any(len(row) != n for row in evidence_likelihoods):
         raise ValueError("Each evidence likelihood vector must match the scenario count.")
     p = _normalise(priors)
-    log_weights = [math.log(max(v, 1e-300)) for v in p]
+    log_weights = [math.log(v) if v > 0 else -math.inf for v in p]
     for likelihoods in evidence_likelihoods:
         for i, likelihood in enumerate(likelihoods):
             value = float(likelihood)
             if not math.isfinite(value) or value < 0:
                 raise ValueError("Likelihoods must be finite and non-negative.")
-            log_weights[i] += math.log(max(value, 1e-300))
+            if value == 0:
+                log_weights[i] = -math.inf
+            elif log_weights[i] != -math.inf:
+                log_weights[i] += math.log(value)
     peak = max(log_weights)
-    return _normalise([math.exp(v - peak) for v in log_weights])
+    if not math.isfinite(peak):
+        raise ValueError("Evidence assigns zero posterior probability to every scenario.")
+    return _normalise([math.exp(v - peak) if math.isfinite(v) else 0.0 for v in log_weights])
 
 
 def multiclass_brier_score(probabilities: Sequence[float], observed_index: int) -> float:
     p = _normalise(probabilities)
-    if not 0 <= observed_index < len(p):
-        raise ValueError("Observed scenario index is out of range.")
+    if not isinstance(observed_index, int) or isinstance(observed_index, bool) or not 0 <= observed_index < len(p):
+        raise ValueError("Observed scenario index must be an integer within range.")
     return sum((value - (1.0 if i == observed_index else 0.0)) ** 2 for i, value in enumerate(p))
 
 
 def logarithmic_score(probabilities: Sequence[float], observed_index: int) -> float:
     p = _normalise(probabilities)
-    if not 0 <= observed_index < len(p):
-        raise ValueError("Observed scenario index is out of range.")
+    if not isinstance(observed_index, int) or isinstance(observed_index, bool) or not 0 <= observed_index < len(p):
+        raise ValueError("Observed scenario index must be an integer within range.")
     return -math.log(max(p[observed_index], 1e-300))
 
 
@@ -75,9 +80,12 @@ def quantile(values: Sequence[float], probability: float) -> float:
     if not values:
         raise ValueError("Cannot calculate a quantile from an empty sample.")
     q = float(probability)
-    if not 0 <= q <= 1:
-        raise ValueError("Quantile probability must be between 0 and 1.")
-    data = sorted(float(v) for v in values)
+    if not math.isfinite(q) or not 0 <= q <= 1:
+        raise ValueError("Quantile probability must be finite and between 0 and 1.")
+    data = [float(v) for v in values]
+    if any(not math.isfinite(v) for v in data):
+        raise ValueError("Quantile values must be finite.")
+    data.sort()
     position = q * (len(data) - 1)
     lower = int(math.floor(position))
     upper = min(lower + 1, len(data) - 1)
