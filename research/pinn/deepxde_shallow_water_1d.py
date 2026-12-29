@@ -130,10 +130,18 @@ def build_model(
         "tanh",
         "Glorot normal",
     )
+    # DeepXDE's JAX backend omits exp from its public tensor API; use jax.numpy
+    # directly for this backend while keeping the same transform for all others.
+    if dde.backend.backend_name == "jax":
+        import jax.numpy as jnp
+        positive_exp = jnp.exp
+    else:
+        positive_exp = dde.backend.exp
+
     # Represent log-depth internally; physical depth remains strictly positive.
     net.apply_output_transform(
         lambda x, y: dde.backend.concat(
-            [dde.backend.exp(y[:, 0:1]), y[:, 1:2]], axis=1
+            [positive_exp(y[:, 0:1]), y[:, 1:2]], axis=1
         )
     )
     model = dde.Model(data, net)
