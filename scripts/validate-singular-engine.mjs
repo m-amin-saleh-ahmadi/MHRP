@@ -5,7 +5,7 @@ const html=fs.readFileSync("public/singular-risk-engine/index.html","utf8");
 const registry=JSON.parse(fs.readFileSync("data/singular-risk-engine.json","utf8"));
 const node=JSON.parse(fs.readFileSync("data/masa-node.json","utf8"));
 for(const name of ["updateScenarioProbabilities","cascadeRisk","physicsResiduals","physicsConstrainedAssimilation","paretoFront","topsis","simulate"])assert.ok(engine.includes("function "+name)||engine.includes(name+"="),`Missing engine function: ${name}`);
-assert.ok(html.includes('/MHRP/assets/js/mhrp-singular-engine.js'));
+assert.ok(html.includes('../assets/js/mhrp-singular-engine.js'));
 assert.ok(html.includes('id="importRisk"'));
 assert.ok(html.includes('id="cascade"'));
 assert.ok(html.includes('id="export"'));
