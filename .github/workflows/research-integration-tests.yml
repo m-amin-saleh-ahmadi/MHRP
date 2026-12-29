@@ -27,4 +27,4 @@ jobs:
         with:
           python-version: "3.11"
       - name: Validate research catalogue and Python syntax
-        run: python -m unittest tests.test_research_integrations -v
+        run: python tests/test_research_integrations.py -v
