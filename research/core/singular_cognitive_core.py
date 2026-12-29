@@ -53,7 +53,7 @@ class EventLedger:
         if self.path:
             self.path.parent.mkdir(parents=True, exist_ok=True)
             with self.path.open("a", encoding="utf-8") as f:
-                f.write(json.dumps(event, sort_keys=True, ensure_ascii=False) + "\\n")
+                f.write(json.dumps(event, sort_keys=True, ensure_ascii=False) + "\n")
         self.events.append(event); self.head = digest
         return event
 
