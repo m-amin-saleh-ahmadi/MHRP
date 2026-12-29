@@ -88,6 +88,25 @@ class ResearchIntegrationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "40-character commit SHA"):
             module.validate_entry(unpinned)
 
+    def test_langgraph_pipeline_requires_human_approval(self):
+        try:
+            from research.agents.mhrp_graph import STAGES, build_mhrp_graph
+        except ImportError:
+            self.skipTest("LangGraph optional dependency is not installed")
+        result = {
+            "evidence": [{"source": "synthetic-test"}],
+            "model_version": "test-0.1",
+            "assumptions": ["synthetic input"],
+            "warnings": [],
+            "validation_status": "screening_only",
+        }
+        handlers = {name: (lambda state, value=result: value) for name, _ in STAGES}
+        graph = build_mhrp_graph(handlers)
+        pending = graph.invoke({"inputs": {}, "human_approval": False})
+        self.assertEqual(pending["status"], "awaiting_human_approval")
+        approved = graph.invoke({"inputs": {}, "human_approval": True})
+        self.assertEqual(approved["status"], "reviewed_with_human_approval")
+
 
 if __name__ == "__main__":
     unittest.main()
