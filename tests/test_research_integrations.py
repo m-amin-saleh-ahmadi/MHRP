@@ -44,6 +44,50 @@ class ResearchIntegrationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Missing required MHRP handlers"):
             module.build_mhrp_graph({})
 
+    def test_agent_output_contract_requires_traceability(self):
+        import importlib.util
+
+        path = ROOT / "research/agents/mhrp_graph.py"
+        spec = importlib.util.spec_from_file_location("mhrp_graph_contracts", path)
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        valid = {
+            "evidence": [{"source": "synthetic-test"}],
+            "model_version": "test-0.1",
+            "assumptions": ["synthetic input"],
+            "warnings": [],
+            "validation_status": "screening_only",
+        }
+        self.assertEqual(module.validate_stage_result("test_agent", valid), valid)
+        with self.assertRaisesRegex(ValueError, "missing required fields"):
+            module.validate_stage_result("test_agent", {"evidence": []})
+
+    def test_dataset_intake_requires_explicit_review_and_pinned_sources(self):
+        import importlib.util
+
+        path = ROOT / "research/data/intake.py"
+        spec = importlib.util.spec_from_file_location("mhrp_dataset_intake", path)
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        base = {
+            "provider": "huggingface",
+            "repo_id": "owner/flood-data",
+            "revision": "0123456789abcdef0123456789abcdef01234567",
+            "license": "CC-BY-4.0",
+            "citation": "Example dataset citation",
+            "geographic_coverage": "test basin",
+            "temporal_coverage": "2000-2020",
+            "units": "m, m3/s, EPSG:4326",
+            "approved": True,
+        }
+        module.validate_entry(base)
+        unapproved = dict(base, approved=False)
+        with self.assertRaisesRegex(ValueError, "explicit approved"):
+            module.validate_entry(unapproved)
+        unpinned = dict(base, revision="main")
+        with self.assertRaisesRegex(ValueError, "40-character commit SHA"):
+            module.validate_entry(unpinned)
+
 
 if __name__ == "__main__":
     unittest.main()
