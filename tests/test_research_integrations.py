@@ -89,10 +89,18 @@ class ResearchIntegrationTests(unittest.TestCase):
             module.validate_entry(unpinned)
 
     def test_langgraph_pipeline_requires_human_approval(self):
+        import importlib.util
+
+        path = ROOT / "research/agents/mhrp_graph.py"
+        spec = importlib.util.spec_from_file_location("mhrp_graph_runtime", path)
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
         try:
-            from research.agents.mhrp_graph import STAGES, build_mhrp_graph
+            import langgraph  # noqa: F401
         except ImportError:
             self.skipTest("LangGraph optional dependency is not installed")
+        STAGES = module.STAGES
+        build_mhrp_graph = module.build_mhrp_graph
         result = {
             "evidence": [{"source": "synthetic-test"}],
             "model_version": "test-0.1",
