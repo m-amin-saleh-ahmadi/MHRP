@@ -44,6 +44,7 @@ function NetworkHeader() {
     ]],
     ["MHRP", [
       ["MHRP overview", "https://m-amin-saleh-ahmadi.github.io/MHRP/"],
+      ["Singular PINN + Statistical Risk Engine", "https://m-amin-saleh-ahmadi.github.io/MHRP/singular-risk-engine/"],
       ["Methodology Lab", "https://m-amin-saleh-ahmadi.github.io/MHRP/methodology-lab.html"],
       ["Planning guide", "https://m-amin-saleh-ahmadi.github.io/MHRP/mhrp-planning-guide.html"],
       ["Structural Resilience & Multi-Hazard Fusion", "https://m-amin-saleh-ahmadi.github.io/MHRP/structural-resilience/"],
