@@ -60,14 +60,23 @@ def saint_venant_residual(config: ShallowWaterConfig):
     n = config.manning_n
 
     def pde(x, y):
-        # build_model applies an exponential output transform to keep h positive.
-        h = y[:, 0:1]
-        q = y[:, 1:2]
+        # DeepXDE's JAX reverse-mode API carries (values, pointwise callable)
+        # tuples for higher derivatives; the other backends return values only.
+        is_jax = dde.backend.backend_name == "jax"
+        values = y[0] if is_jax else y
 
-        h_t = dde.grad.jacobian(y, x, i=0, j=1)
-        h_x = dde.grad.jacobian(y, x, i=0, j=0)
-        q_t = dde.grad.jacobian(y, x, i=1, j=1)
-        q_x = dde.grad.jacobian(y, x, i=1, j=0)
+        # build_model applies an exponential output transform to keep h positive.
+        h = values[:, 0:1]
+        q = values[:, 1:2]
+
+        def derivative(component: int, coordinate: int):
+            result = dde.grad.jacobian(y, x, i=component, j=coordinate)
+            return result[0] if is_jax else result
+
+        h_t = derivative(0, 1)
+        h_x = derivative(0, 0)
+        q_t = derivative(1, 1)
+        q_x = derivative(1, 0)
 
         flux_x = (2.0 * q / h) * q_x - (q ** 2 / (h ** 2)) * h_x + g * h * h_x
         friction_slope = n ** 2 * q * dde.backend.abs(q) / (h ** (10.0 / 3.0))
