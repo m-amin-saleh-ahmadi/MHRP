@@ -6,6 +6,7 @@ Run in isolated environments:
   DDE_BACKEND=jax python -m research.pinn.benchmark_backends
 
 This is a backend smoke/performance comparison, NOT dynamic flood validation.
+The CI matrix uses a short run; use the default longer run for local reproducibility.
 The analytical steady solution is h=1 m and q=sqrt(S0*h^(10/3)/n^2).
 Use identical hardware, Python, DeepXDE version, seed and CLI parameters.
 """
