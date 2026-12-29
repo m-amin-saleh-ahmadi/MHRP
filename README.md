@@ -60,6 +60,7 @@ A production-grade editorial pipeline should add source-specific adapters, rate 
 
 - [Central portal](https://m-amin-saleh-ahmadi.github.io/)
 - [Fractal website and repository tree](https://m-amin-saleh-ahmadi.github.io/network/tree.html)
+- [SDE Structural Engineering — integrated MHRP child branch](https://m-amin-saleh-ahmadi.github.io/MHRP/sde/)
 - [Interactive network map](https://m-amin-saleh-ahmadi.github.io/network/)
 - MHRP remains an autonomous specialist branch; shared navigation is for discovery and does not imply shared databases or publication permissions.
 
@@ -87,3 +88,8 @@ The application is configured for static export. The only supported public deplo
 This repository is an autonomous specialist node in the M.A.S.A. fractal federation. Its machine-readable boundary and interfaces are documented in [`data/masa-node.json`](data/masa-node.json). The shared root architecture is [Fractal Federation Architecture](https://github.com/m-amin-saleh-ahmadi/m-amin-saleh-ahmadi.github.io/blob/main/docs/FRACTAL_FEDERATION_ARCHITECTURE.md), with the [network flow model](https://github.com/m-amin-saleh-ahmadi/m-amin-saleh-ahmadi.github.io/blob/main/data/fractal-flow-model.json).
 
 The node keeps its specialist scope, local calculations, tests and deployment independent. Shared navigation is discovery-only; data transfers require an explicit adapter or a reviewed, provenance-preserving hand-off. No navigation link grants write access or publication approval.
+
+
+## Integrated SDE structural engineering branch
+
+SDE is a subordinate specialist branch of MHRP, not a peer site in the M.A.S.A. network. Its static engineering workspace is published at `https://m-amin-saleh-ahmadi.github.io/MHRP/sde/` inside this repository's GitHub Pages deployment. MHRP owns the parent risk-reduction context; SDE supplies structural-system selection, performance-based design, engineering calculations, verification evidence and reviewed residual-risk feedback. The structural-resilience workflow links directly to the integrated SDE tools. Legacy `/SDE/` routes in the central portal are retained temporarily as compatibility entry points during migration.
