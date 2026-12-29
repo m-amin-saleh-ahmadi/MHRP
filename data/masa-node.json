@@ -24,7 +24,8 @@
     "structural resilience screening and performance evidence hand-off with SDE",
     "hazard-specific demand-capacity and fragility evidence synthesis",
     "asset functionality and recovery pathway screening",
-    "GeoJSON site geometry intake with local provenance summary"
+    "GeoJSON site geometry intake with local provenance summary",
+    "integrated structural engineering, performance-based design and verification branch (SDE)"
   ],
   "children": [
     "news-and-events",
@@ -36,7 +37,8 @@
     "research-articles",
     "knowledge-and-impacts",
     "social-intelligence",
-    "structural-resilience-and-recovery"
+    "structural-resilience-and-recovery",
+    "sde-structural-engineering"
   ],
   "inputs": [
     "GDACS and public disaster alerts",
@@ -45,7 +47,7 @@
     "NASA EONET natural events",
     "scholarly metadata and preprints",
     "reviewed R&D and Risk outputs",
-    "reviewed SDE structural-system, load, resistance and performance-based design outputs",
+    "SDE structural-system, load, resistance and performance-based design outputs from the integrated MHRP/SDE branch",
     "site-specific hazard scenarios and geospatial evidence from R&D and Risk"
   ],
   "outputs": [
@@ -56,7 +58,8 @@
     "impact and resilience summaries",
     "multi-hazard structural resilience screening records",
     "hazard-specific demand-capacity and exceedance proxy tables",
-    "asset functionality and recovery planning indicators"
+    "asset functionality and recovery planning indicators",
+    "versioned structural design and verification evidence for multi-hazard risk-reduction decisions"
   ],
   "lateral_routes": [
     {
@@ -78,11 +81,6 @@
       "target": "cee",
       "rationale": "civil engineering learning pathways",
       "mode": "curated-reference-or-reviewed-handoff"
-    },
-    {
-      "target": "sde",
-      "rationale": "structural systems, performance-based design, resistance checks and engineering response",
-      "mode": "versioned-project-evidence-handoff"
     },
     {
       "target": "rd",
@@ -123,5 +121,12 @@
   "validation": {
     "status": "describe-per-module",
     "scientific_validation": "must be documented per method; repository structure tests are not scientific validation"
+  },
+  "integration": {
+    "parent_branch": "mhrp",
+    "child_branch": "sde",
+    "deployment_path": "/MHRP/sde/",
+    "relationship": "SDE is a subordinate specialist engineering branch of MHRP, not a peer website.",
+    "handoff": "versioned structural performance, demand-capacity, fragility, retrofit, lifecycle and verification evidence; reviewed transfer only."
   }
 }
