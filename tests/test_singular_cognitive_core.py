@@ -1,5 +1,7 @@
 import json, tempfile, unittest
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from research.core.singular_cognitive_core import EventLedger, ModuleSpec, ModuleResult, PhysicsGate, SingularCognitiveCore, StatisticalLearner
 
 class CoreTests(unittest.TestCase):
