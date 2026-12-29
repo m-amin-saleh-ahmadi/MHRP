@@ -1,0 +1,30 @@
+name: MHRP research integration checks
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "research/**"
+      - "tests/test_research_integrations.py"
+      - ".github/workflows/research-integration-tests.yml"
+  push:
+    branches: [main]
+    paths:
+      - "research/**"
+      - "tests/test_research_integrations.py"
+      - ".github/workflows/research-integration-tests.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  research-static-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Validate research catalogue and Python syntax
+        run: python -m unittest tests.test_research_integrations -v
