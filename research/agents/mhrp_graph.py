@@ -33,6 +33,26 @@ STAGES = (
     ("portfolio_optimiser", "portfolio_result"),
     ("decision_auditor", "audit_result"),
 )
+REQUIRED_RESULT_FIELDS = ("evidence", "model_version", "assumptions", "warnings", "validation_status")
+VALIDATION_STATES = {"validated", "screening_only", "not_validated"}
+
+
+def validate_stage_result(stage: str, result: dict[str, Any]) -> dict[str, Any]:
+    """Enforce traceable, typed-enough output from every specialist handler."""
+    if not isinstance(result, dict):
+        raise TypeError(f"{stage} must return a dictionary")
+    missing_fields = [key for key in REQUIRED_RESULT_FIELDS if key not in result]
+    if missing_fields:
+        raise ValueError(f"{stage} missing required fields: {', '.join(missing_fields)}")
+    if not isinstance(result["evidence"], list):
+        raise TypeError(f"{stage}.evidence must be a list")
+    if not isinstance(result["assumptions"], list) or not isinstance(result["warnings"], list):
+        raise TypeError(f"{stage}.assumptions and warnings must be lists")
+    if not str(result["model_version"]).strip():
+        raise ValueError(f"{stage}.model_version must not be empty")
+    if result["validation_status"] not in VALIDATION_STATES:
+        raise ValueError(f"{stage}.validation_status is not an allowed state")
+    return result
 
 
 def build_mhrp_graph(handlers: dict[str, Handler]):
@@ -60,9 +80,7 @@ def build_mhrp_graph(handlers: dict[str, Handler]):
         def make_node(name: str, key: str):
             def node(state: MHRPState) -> dict[str, Any]:
                 result = handlers[name](state)
-                if not isinstance(result, dict):
-                    raise TypeError(f"{name} must return a dictionary")
-                return {key: result}
+                return {key: validate_stage_result(name, result)}
             return node
 
         graph.add_node(handler_name, make_node(handler_name, output_key))
