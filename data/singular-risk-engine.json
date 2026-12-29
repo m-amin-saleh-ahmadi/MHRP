@@ -32,7 +32,10 @@
         "calibration and validation",
         "uncertainty decomposition",
         "domain adaptation",
-        "model registry and drift monitoring"
+        "model registry and drift monitoring",
+        "PyTorch 1D Saint-Venant PINN training scaffold",
+        "Bayesian sequential evidence and model averaging utilities",
+        "Brier/log forecast verification scores"
       ]
     },
     {
@@ -145,7 +148,7 @@
     "rd": "https://m-amin-saleh-ahmadi.github.io/R-D/"
   },
   "scientific_boundaries": {
-    "pinn": "The companion fusion and residual functions do not train a PINN. PINN training requires differentiable physical operators, collocation points, boundary/initial conditions, observations, architecture, optimiser, convergence checks and independent validation.",
+    "pinn": "A research PyTorch scaffold for 1D shallow-water continuity/momentum PINN training is included under research/pinn. It is not trained or calibrated. The browser fusion/residual companion does not train a neural network.",
     "simulation": "The browser engine is a transparent screening model; it does not replace event-set hazard simulation, hydraulic/structural solvers or spatially explicit exposure-vulnerability modelling.",
     "uncertainty": "Illustrative uncertainty perturbations are not calibrated unless fitted to project-specific data.",
     "decision": "MCDA rankings are preference-dependent and are not objective truth or automatic approval."
