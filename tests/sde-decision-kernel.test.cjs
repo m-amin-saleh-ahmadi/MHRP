@@ -14,6 +14,8 @@ assert.throws(()=>S.evaluate(rows,[{direction:'up'},{direction:'cost'}],'topsis'
 assert.throws(()=>S.evaluate([{id:'bad',feasible:true,values:[1]}],cs,'topsis'),/one finite value/);
 assert.throws(()=>S.evaluate(rows,cs,'vikor',null,{v:NaN}),/between 0 and 1/);
 assert.throws(()=>S.ahpWeights([[1,2],[.4,1]]),/reciprocal/);
+assert.throws(()=>S.ahpWeights([[1,10],[.1,1]]),/1\/9–9/);
+assert.throws(()=>S.ahpWeights([[1.1,2],[.5,1]]),/diagonal/);
 const a=S.ahpWeights([[1,2,.5],[.5,1,.25],[2,4,1]]);
 assert.ok(Math.abs(a.weights.reduce((x,y)=>x+y,0)-1)<1e-12);
 assert.ok(a.CR<1e-10);
