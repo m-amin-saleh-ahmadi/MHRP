@@ -66,6 +66,8 @@ The demonstrator provides TOPSIS and Pareto screening. Production decision suppo
 ## Current implementation boundary
 
 - `public/assets/js/mhrp-singular-engine.js`: deterministic-seed Monte Carlo screening, scenario probability updating, directed cascade probability propagation, physics/ML fusion, residual diagnostics, Pareto filtering and TOPSIS.
+- `research/pinn/shallow_water_1d.py`: PyTorch 1D Saint-Venant PINN scaffold with continuity/momentum residuals, observation/PDE/initial/boundary losses, Adam training and independent RMSE validation.
+- `research/statistical/probabilistic_scenario.py`: standard-library Bayesian scenario updates, sequential evidence fusion, model averaging, Brier/log scores and ensemble uncertainty summaries.
 - `public/singular-risk-engine/index.html`: interactive browser workbench with editable illustrative multi-hazard, scenario, intervention, budget and uncertainty inputs plus JSON export.
 - `tests/mhrp-singular-engine.test.cjs`: regression tests for core algorithms and invalid-input handling.
 - `data/singular-risk-engine.json`: machine-readable architecture, links, module contracts and scientific boundaries.
@@ -76,7 +78,7 @@ The demonstrator provides TOPSIS and Pareto screening. Production decision suppo
 
 1. Spatially explicit hazard footprints and exposure/vulnerability layers with CRS and resolution control.
 2. Event-set simulation and conditional multi-hazard dependence, including compound and cascading failure pathways.
-3. Calibrated PINN/neural-operator training pipelines for flood, groundwater, heat, slope and infrastructure physics.
+3. Calibrate and validate the included shallow-water PINN scaffold, then extend PINN/neural-operator training pipelines to groundwater, heat, slope and infrastructure physics.
 4. Probabilistic fragility/vulnerability functions and loss exceedance curves, not only screening AAL.
 5. Budget-constrained portfolio optimisation with interactions, sequencing, maintenance, lifecycle costs and distributional impacts.
 6. Scenario ensembles with Bayesian model averaging, hindcasting, forecast skill and out-of-sample validation.
