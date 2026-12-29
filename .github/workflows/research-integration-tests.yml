@@ -26,5 +26,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Validate research catalogue and Python syntax
+      - name: Install agent orchestration test dependency
+        run: python -m pip install "langgraph>=0.2,<2"
+      - name: Validate research catalogue, intake controls and agent graph
         run: python tests/test_research_integrations.py -v
