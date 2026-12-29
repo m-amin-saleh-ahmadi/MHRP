@@ -11,7 +11,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: mhrp-validation-\${{ github.workflow }}-\${{ github.ref }}
+  group: mhrp-validation-${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -32,7 +32,7 @@ jobs:
           GITHUB_PAGES: "true"
 
   pinn-backend-benchmark:
-    name: PINN backend benchmark (\${{ matrix.backend }})
+    name: PINN backend benchmark (${{ matrix.backend }})
     runs-on: ubuntu-latest
     timeout-minutes: 30
     strategy:
@@ -40,7 +40,7 @@ jobs:
       matrix:
         backend: [tensorflow, pytorch, jax]
     env:
-      DDE_BACKEND: \${{ matrix.backend }}
+      DDE_BACKEND: ${{ matrix.backend }}
       TF_CPP_MIN_LOG_LEVEL: "2"
       MPLBACKEND: "Agg"
     steps:
@@ -65,10 +65,10 @@ jobs:
             --iterations 200 \
             --collocation-points 256 \
             --seed 20261229 \
-            --output "benchmark-\${{ matrix.backend }}.json"
+            --output "benchmark-${{ matrix.backend }}.json"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: pinn-benchmark-\${{ matrix.backend }}
-          path: benchmark-\${{ matrix.backend }}.json
+          name: pinn-benchmark-${{ matrix.backend }}
+          path: benchmark-${{ matrix.backend }}.json
           if-no-files-found: ignore
