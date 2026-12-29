@@ -1,5 +1,8 @@
 # MHRP Singular Cognitive Core
 
+**Federation boundary:** MHRP's implementation is the local specialist execution and learning core for multi-hazard and resilience modules. The canonical network-wide control plane is the M.A.S.A. root repository: [central singular cognitive registry](https://m-amin-saleh-ahmadi.github.io/data/singular-cognitive-registry.json), [knowledge graph](https://m-amin-saleh-ahmadi.github.io/data/knowledge-graph.json), and [central core implementation](https://github.com/m-amin-saleh-ahmadi/m-amin-saleh-ahmadi.github.io/blob/main/engine/singular_cognitive_core.py). MHRP does not take ownership of QC, CEE or R&D calculations; it exposes typed specialist results to the central federation under the shared provenance and approval contract. SDE remains a child of MHRP.
+
+
 The Singular Cognitive Core is MHRP's central coordination and learning layer. It borrows functional ideas from nervous systems—shared memory, specialized processing, feedback and executive control—without claiming software consciousness or equivalence to a human brain.
 
 ## Components
