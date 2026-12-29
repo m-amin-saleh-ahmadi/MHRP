@@ -18,7 +18,7 @@ jobs:
   audit:
     runs-on: ubuntu-latest
     env:
-      SITE_BASE_PATH: ${{ vars.SITE_BASE_PATH || '/' }}
+      SITE_BASE_PATH: ${{ vars.SITE_BASE_PATH || '/MHRP/' }}
       REPOSITORY_NAME: ${{ github.event.repository.name }}
     steps:
       - uses: actions/checkout@v4
@@ -99,6 +99,8 @@ jobs:
 
               if target.is_dir():
                   choices = [target / 'index.html', target / 'page.js']
+                  if target == ROOT / 'public' and not choices[0].exists():
+                      choices.append(ROOT / 'app' / 'page.js')
                   target = next((x for x in choices if x.exists()), choices[0])
               elif not target.suffix:
                   choices = [target.with_suffix('.html'), target.with_suffix('.js'), target.with_suffix('.mjs'), target / 'index.html', target / 'page.js']
