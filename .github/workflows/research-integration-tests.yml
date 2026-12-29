@@ -6,12 +6,14 @@ on:
     paths:
       - "research/**"
       - "tests/test_research_integrations.py"
+      - "tests/test_singular_cognitive_core.py"
       - ".github/workflows/research-integration-tests.yml"
   push:
     branches: [main]
     paths:
       - "research/**"
       - "tests/test_research_integrations.py"
+      - "tests/test_singular_cognitive_core.py"
       - ".github/workflows/research-integration-tests.yml"
   workflow_dispatch:
 
@@ -30,3 +32,5 @@ jobs:
         run: python -m pip install "langgraph>=0.2,<2"
       - name: Validate research catalogue, intake controls and agent graph
         run: python tests/test_research_integrations.py -v
+      - name: Test singular cognitive core, scheduler, learning and audit ledger
+        run: python tests/test_singular_cognitive_core.py -v
