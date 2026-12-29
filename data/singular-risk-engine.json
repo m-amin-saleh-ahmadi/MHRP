@@ -1,0 +1,156 @@
+{
+  "schema_version": "1.0.0",
+  "engine_id": "mhrp-singular-risk-engine",
+  "version": "1.0.0",
+  "status": "screening-demonstrator",
+  "canonical_url": "https://m-amin-saleh-ahmadi.github.io/MHRP/singular-risk-engine/",
+  "source_repository": "m-amin-saleh-ahmadi/MHRP",
+  "core": "physics-informed and statistical learning with explicit uncertainty and decision provenance",
+  "layers": [
+    {
+      "id": "evidence-root",
+      "name": "Evidence roots",
+      "modules": [
+        "remote sensing",
+        "GIS and terrain",
+        "hydrometeorology",
+        "seismology",
+        "climate projections",
+        "population and socioeconomic exposure",
+        "critical infrastructure",
+        "field inspection",
+        "historical loss and recovery"
+      ]
+    },
+    {
+      "id": "pinn-statistical-trunk",
+      "name": "PINN and statistical learning trunk",
+      "modules": [
+        "physics-informed residuals",
+        "physics/ML data assimilation",
+        "Bayesian updating",
+        "calibration and validation",
+        "uncertainty decomposition",
+        "domain adaptation",
+        "model registry and drift monitoring",
+        "PyTorch 1D Saint-Venant PINN training scaffold",
+        "Bayesian sequential evidence and model averaging utilities",
+        "Brier/log forecast verification scores"
+      ]
+    },
+    {
+      "id": "hazard-river",
+      "name": "Hazard and cascading river",
+      "modules": [
+        "earthquake",
+        "flood and flash flood",
+        "drought",
+        "extreme heat",
+        "wildfire",
+        "landslide",
+        "wind and cyclone",
+        "coastal surge and erosion",
+        "NaTech and infrastructure failure",
+        "compound and cascading hazard graphs"
+      ]
+    },
+    {
+      "id": "future-branches",
+      "name": "Probabilistic futures branches",
+      "modules": [
+        "climate and environmental pathways",
+        "socioeconomic futures",
+        "governance and institutional capacity",
+        "technology and investment pathways",
+        "scenario ensembles",
+        "Bayesian evidence updates",
+        "adaptive pathways and trigger points"
+      ]
+    },
+    {
+      "id": "decision-branches",
+      "name": "Intervention and decision branches",
+      "modules": [
+        "structural retrofit and performance-based design",
+        "nature-based solutions",
+        "land-use planning and managed retreat",
+        "early warning and anticipatory action",
+        "critical infrastructure redundancy",
+        "social protection and recovery",
+        "ecosystem and watershed management",
+        "risk financing and contingency planning"
+      ]
+    },
+    {
+      "id": "decision-capillaries",
+      "name": "Decision capillaries",
+      "modules": [
+        "multi-criteria and multi-attribute analysis",
+        "multi-objective Pareto optimisation",
+        "budget-constrained portfolio selection",
+        "equity and distributional analysis",
+        "lifecycle cost and benefit",
+        "robustness and regret",
+        "implementation sequencing",
+        "monitoring and evaluation"
+      ]
+    },
+    {
+      "id": "feedback-root",
+      "name": "Feedback and learning",
+      "modules": [
+        "post-event observations",
+        "performance and loss data",
+        "forecast verification",
+        "residual risk",
+        "model recalibration",
+        "policy and investment review"
+      ]
+    }
+  ],
+  "data_contract": {
+    "required_provenance": [
+      "source",
+      "retrieved_at",
+      "spatial_reference_system",
+      "temporal_coverage",
+      "units",
+      "quality_flags",
+      "uncertainty",
+      "license",
+      "version"
+    ],
+    "decision_record": [
+      "study_boundary",
+      "asset_inventory_version",
+      "hazard_model_versions",
+      "scenario_probabilities",
+      "parameter_assumptions",
+      "intervention_portfolio",
+      "budget",
+      "criteria_weights",
+      "random_seed",
+      "simulation_count",
+      "uncertainty_quantiles",
+      "pareto_set",
+      "human_approval",
+      "validation_status"
+    ]
+  },
+  "links": {
+    "future_foresight": "/MHRP/future-foresight/",
+    "structural_resilience": "/MHRP/structural-resilience/",
+    "sde": "/MHRP/sde/",
+    "methodology": "/MHRP/methodology-lab.html",
+    "advanced_lab": "/MHRP/advanced-resilience-lab.html",
+    "planning_guide": "/MHRP/mhrp-planning-guide.html",
+    "risk": "https://m-amin-saleh-ahmadi.github.io/Risk/",
+    "rd": "https://m-amin-saleh-ahmadi.github.io/R-D/"
+  },
+  "scientific_boundaries": {
+    "pinn": "A research PyTorch scaffold for 1D shallow-water continuity/momentum PINN training is included under research/pinn. It is not trained or calibrated. The browser fusion/residual companion does not train a neural network.",
+    "simulation": "The browser engine is a transparent screening model; it does not replace event-set hazard simulation, hydraulic/structural solvers or spatially explicit exposure-vulnerability modelling.",
+    "uncertainty": "Illustrative uncertainty perturbations are not calibrated unless fitted to project-specific data.",
+    "decision": "MCDA rankings are preference-dependent and are not objective truth or automatic approval."
+  }
+}

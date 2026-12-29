@@ -12,7 +12,7 @@ The MHRP Probabilistic Futures & Multi-Criteria Risk Reduction Lab consumes publ
 - Storage: same-origin `localStorage` metadata and IndexedDB GeoJSON store.
 - Required browser context: the M.A.S.A. main site, RiskChanges and MHRP must be opened in the same browser profile. This is not a cloud database or cross-device synchronization.
 
-MHRP loads the canonical bus script if it is not already present, reads `getSnapshot()`, and imports the latest published RiskChanges outputs. Import is read-only. MHRP publishes an optional decision summary using `publish("decision", payload, "MHRP Future Foresight")`.
+MHRP loads the canonical bus script if it is not already present, reads `getSnapshot()`, and imports the latest published RiskChanges outputs. Import is read-only. The Singular Risk Engine exposes a read-only import panel that preserves the study, risk, exposure and uncertainty payloads in the exported decision record. It does not redistribute a transferred aggregate AAL across individual hazards or silently overwrite the hazard-level inputs. MHRP Future Foresight publishes an optional decision summary using `publish("decision", payload, "MHRP Future Foresight")`.
 
 ## Imported evidence
 

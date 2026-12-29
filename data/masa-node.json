@@ -25,7 +25,13 @@
     "hazard-specific demand-capacity and fragility evidence synthesis",
     "asset functionality and recovery pathway screening",
     "GeoJSON site geometry intake with local provenance summary",
-    "integrated structural engineering, performance-based design and verification branch (SDE)"
+    "integrated structural engineering, performance-based design and verification branch (SDE)",
+    "singular PINN and statistical-learning decision kernel for multi-hazard risk reduction",
+    "probabilistic future scenario updating and uncertainty propagation",
+    "compound and cascading hazard network screening",
+    "budget-constrained intervention portfolio enumeration and Pareto/MCDA screening",
+    "physics-constrained prediction fusion and residual diagnostics",
+    "adaptive pathway and implementation feedback architecture"
   ],
   "children": [
     "news-and-events",
@@ -38,7 +44,14 @@
     "knowledge-and-impacts",
     "social-intelligence",
     "structural-resilience-and-recovery",
-    "sde-structural-engineering"
+    "sde-structural-engineering",
+    "singular-risk-engine",
+    "pinn-statistical-learning",
+    "probabilistic-futures",
+    "compound-cascading-risk",
+    "multiobjective-portfolios",
+    "adaptive-pathways",
+    "monitoring-evaluation-feedback"
   ],
   "inputs": [
     "GDACS and public disaster alerts",
@@ -48,7 +61,12 @@
     "scholarly metadata and preprints",
     "reviewed R&D and Risk outputs",
     "SDE structural-system, load, resistance and performance-based design outputs from the integrated MHRP/SDE branch",
-    "site-specific hazard scenarios and geospatial evidence from R&D and Risk"
+    "site-specific hazard scenarios and geospatial evidence from R&D and Risk",
+    "calibrated physics model outputs and boundary/initial conditions",
+    "scenario evidence likelihoods and climate/socioeconomic pathways",
+    "hazard dependency and infrastructure cascade graphs",
+    "intervention costs, effectiveness, equity and ecosystem evidence",
+    "model residuals, hindcast scores and forecast verification records"
   ],
   "outputs": [
     "source-attributed intelligence records",
@@ -59,7 +77,13 @@
     "multi-hazard structural resilience screening records",
     "hazard-specific demand-capacity and exceedance proxy tables",
     "asset functionality and recovery planning indicators",
-    "versioned structural design and verification evidence for multi-hazard risk-reduction decisions"
+    "versioned structural design and verification evidence for multi-hazard risk-reduction decisions",
+    "versioned probabilistic future ensembles and posterior scenario weights",
+    "physics-informed/statistical prediction fusion with residual diagnostics",
+    "compound and cascading risk screening outputs",
+    "feasible mitigation portfolios, Pareto sets and MCDA rankings",
+    "uncertainty intervals, tail-risk and robustness metrics",
+    "adaptive implementation pathways, trigger points and monitoring requirements"
   ],
   "lateral_routes": [
     {
@@ -127,6 +151,14 @@
     "child_branch": "sde",
     "deployment_path": "/MHRP/sde/",
     "relationship": "SDE is a subordinate specialist engineering branch of MHRP, not a peer website.",
-    "handoff": "versioned structural performance, demand-capacity, fragility, retrofit, lifecycle and verification evidence; reviewed transfer only."
+    "handoff": "versioned structural performance, demand-capacity, fragility, retrofit, lifecycle and verification evidence; reviewed transfer only.",
+    "singular_engine": {
+      "url": "https://m-amin-saleh-ahmadi.github.io/MHRP/singular-risk-engine/",
+      "source": "public/assets/js/mhrp-singular-engine.js",
+      "architecture": "docs/SINGULAR_RISK_ENGINE_ARCHITECTURE.md",
+      "registry": "data/singular-risk-engine.json",
+      "status": "screening-demonstrator",
+      "role": "Shared MHRP decision kernel; specialist modules retain canonical ownership and exchange versioned evidence."
+    }
   }
 }
