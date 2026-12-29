@@ -30,6 +30,11 @@ jobs:
           node-version: 20
       - name: Install dependencies
         run: npm install
+      - name: Stage canonical federation descriptor for static export
+        run: |
+          mkdir -p public/data
+          cp data/masa-node.json public/data/masa-node.json
+          python3 -m json.tool public/data/masa-node.json >/dev/null
       - name: Test MHRP singular risk engine
         run: node --test tests/mhrp-singular-engine.test.cjs
       - name: Build static site for GitHub Pages
@@ -90,6 +95,8 @@ jobs:
               raise SystemExit('Missing canonical federation footer: ' + ', '.join(missing))
           print(f'Canonical federation footer verified on {len(set(pages))} standalone pages.')
           PY
+      - name: Verify federation descriptor is present in static export
+        run: python3 scripts/verify-federation-descriptor-export.py
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
