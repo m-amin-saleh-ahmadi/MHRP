@@ -3,6 +3,8 @@ name: MHRP Singular Risk Engine Tests
 on:
   pull_request:
     paths:
+      - "app/layout.js"
+      - "tests/federation-exchange.test.cjs"
       - "public/assets/js/mhrp-singular-engine.js"
       - "public/singular-risk-engine/**"
       - "tests/mhrp-singular-engine.test.cjs"
@@ -36,6 +38,8 @@ jobs:
         run: node --check public/assets/js/mhrp-singular-engine.js
       - name: Run numerical regression tests
         run: node --test tests/mhrp-singular-engine.test.cjs
+      - name: Validate MHRP and SDE federation integration
+        run: node tests/federation-exchange.test.cjs
       - name: Test Bayesian and statistical learning utilities
         run: PYTHONPATH=. python3 tests/test_probabilistic_scenario.py
       - name: Syntax-check research PINN scaffold
