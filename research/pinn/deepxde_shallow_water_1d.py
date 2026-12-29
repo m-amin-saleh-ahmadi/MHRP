@@ -60,19 +60,17 @@ def saint_venant_residual(config: ShallowWaterConfig):
     n = config.manning_n
 
     def pde(x, y):
+        # build_model applies an exponential output transform to keep h positive.
         h = y[:, 0:1]
         q = y[:, 1:2]
-        h_safe = dde.backend.maximum(h, 1.0e-5)
 
         h_t = dde.grad.jacobian(y, x, i=0, j=1)
         h_x = dde.grad.jacobian(y, x, i=0, j=0)
         q_t = dde.grad.jacobian(y, x, i=1, j=1)
         q_x = dde.grad.jacobian(y, x, i=1, j=0)
 
-        flux_x = (2.0 * q / h_safe) * q_x + g * h * h_x
-        friction_slope = n ** 2 * q * dde.backend.abs(q) / (
-            h_safe ** (10.0 / 3.0)
-        )
+        flux_x = (2.0 * q / h) * q_x + g * h * h_x
+        friction_slope = n ** 2 * q * dde.backend.abs(q) / (h ** (10.0 / 3.0))
         continuity = h_t + q_x
         momentum = q_t + flux_x - g * h * (s0 - friction_slope)
         return [continuity, momentum]
@@ -131,6 +129,12 @@ def build_model(
         [2] + [config.hidden_width] * config.hidden_layers + [2],
         "tanh",
         "Glorot normal",
+    )
+    # Represent log-depth internally; physical depth remains strictly positive.
+    net.apply_output_transform(
+        lambda x, y: dde.backend.concat(
+            [dde.backend.exp(y[:, 0:1]), y[:, 1:2]], axis=1
+        )
     )
     model = dde.Model(data, net)
     return model
