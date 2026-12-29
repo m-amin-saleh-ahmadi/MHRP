@@ -18,8 +18,22 @@ DeepXDE supports multiple tensor backends, so the PDE definition and boundary-co
 - `research/pinn/shallow_water_1d.py`: existing direct PyTorch scaffold.
 - `research/pinn/deepxde_shallow_water_1d.py`: backend-selectable DeepXDE Saint-Venant PINN scaffold.
 - `research/pinn/requirements-pinn.txt`: PyTorch environment.
-- `research/pinn/requirements-tensorflow-pinn.txt`: isolated TensorFlow + DeepXDE environment.
+- `research/pinn/requirements-tensorflow-pinn.txt`: isolated, pinned TensorFlow + DeepXDE environment.
+- `research/pinn/requirements-jax-pinn.txt`: isolated JAX + DeepXDE environment.
+- `research/pinn/benchmark_backends.py`: same analytical steady-flow benchmark for TensorFlow, PyTorch and JAX.
+- `research/data/intake.py`: approved-manifest intake for immutable Hugging Face dataset revisions and versioned Kaggle datasets, with SHA-256 provenance.
+- `research/data/dataset-catalog.json`: reviewed candidate sources and explicit geographic/licensing limitations.
 - `research/integrations/catalog.json`: machine-readable source and module registry.
+
+Run the backend benchmark in separate environments (never install all tensor frameworks into the static Pages build):
+
+```bash
+DDE_BACKEND=tensorflow python -m research.pinn.benchmark_backends
+DDE_BACKEND=pytorch python -m research.pinn.benchmark_backends
+DDE_BACKEND=jax python -m research.pinn.benchmark_backends
+```
+
+GitHub Actions runs a CPU backend matrix and stores one JSON benchmark artifact per backend. Compare results only when hardware, Python, DeepXDE version, seed and benchmark parameters match.
 
 Do not install both heavyweight tensor stacks into the GitHub Pages build. They belong in separate research environments or optional backend-specific containers.
 
@@ -52,7 +66,9 @@ Before importing an asset, record:
 7. train/validation/test split strategy and leakage checks;
 8. security scan and dependency pinning.
 
-Kaggle downloads require user-provided account credentials/API access. No credential is embedded in this repository. Large datasets and model weights must not be committed to Git; use a documented external object store or reproducible download manifest.
+The first discovery pass identified concrete flood/hydrology candidates in `research/data/dataset-catalog.json`: RSI-benchmark-hydro (CC-BY-4.0, 10 US catchments), LarNO urban flood data (MIT, simulated depth fields), WorldFloods (CC-BY-NC-4.0, optical flood masks), GPM IMERG India precipitation (CC-BY-4.0), Inunda flood simulation assets (MIT), and Kaggle UrbanFloodBench (competition terms). These are candidates, not downloaded or approved training corpora. Their geography and licensing restrictions are recorded.
+
+Kaggle downloads require user-provided account credentials/API access and explicit dataset-version handles. No credential is embedded in this repository. Large datasets and model weights must not be committed to Git; use a documented external object store or reproducible download manifest. Hugging Face intake requires an immutable 40-character commit SHA, not a moving `main` branch.
 
 ## Agent architecture
 
@@ -65,10 +81,12 @@ Agents are proposed as bounded specialists, not autonomous decision-makers:
 - Evidence analyst: retrieves source passages and attaches citations.
 - Decision auditor: checks thresholds, constraints, approvals and residual risk.
 
+The graph enforces a result contract for every specialist: evidence references, model version, assumptions, warnings and one of `validated`, `screening_only` or `not_validated`. The final node remains blocked pending explicit human approval. LangGraph is exercised in CI with synthetic handlers; no external LLM provider or API credential is hard-coded.
+
 Every agent must emit a typed result, source references, model/version identifiers, assumptions, warnings and validation status. Human approval is required before external actions or policy recommendations are operationalised.
 
 ## Validation boundary
 
-The new DeepXDE module is a configurable scaffold. It has not been trained on the user's river observations, calibrated against HEC-RAS or gauging data, or validated out of sample. Its default upstream-discharge/downstream-depth boundary template must be adapted to each reach. TensorFlow support is implemented at source level, but successful training on a supported TensorFlow runtime remains a separate validation gate.
+The new DeepXDE module is a configurable scaffold. It has not been trained on the user's river observations, calibrated against HEC-RAS or gauging data, or validated out of sample. Its default upstream-discharge/downstream-depth boundary template must be adapted to each reach. TensorFlow, PyTorch and JAX are exercised through the same DeepXDE steady uniform-flow benchmark in CI. This checks backend loading, training execution, finite loss, positive depth and numerical error on a simple analytical state; it does not rank production performance and is not dynamic flood validation. The full PINN remains untrained on the user's own river observations and uncalibrated against HEC-RAS or gauge records.
 
 See the main architecture at [MHRP singular risk engine](https://m-amin-saleh-ahmadi.github.io/MHRP/singular-risk-engine/).
