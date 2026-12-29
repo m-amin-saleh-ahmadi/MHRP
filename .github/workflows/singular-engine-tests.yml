@@ -6,6 +6,8 @@ on:
       - "app/layout.js"
       - "tests/federation-exchange.test.cjs"
       - "public/assets/js/mhrp-singular-engine.js"
+      - "public/sde/assets/js/sde-decision-kernel.js"
+      - "tests/sde-decision-kernel.test.cjs"
       - "public/singular-risk-engine/**"
       - "tests/mhrp-singular-engine.test.cjs"
       - "scripts/validate-singular-engine.mjs"
@@ -34,8 +36,12 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Syntax-check reusable engine
-        run: node --check public/assets/js/mhrp-singular-engine.js
+      - name: Syntax-check reusable engines
+        run: |
+          node --check public/assets/js/mhrp-singular-engine.js
+          node --check public/sde/assets/js/sde-decision-kernel.js
+      - name: Run SDE decision-kernel MCDA regressions
+        run: node tests/sde-decision-kernel.test.cjs
       - name: Run numerical regression tests
         run: node --test tests/mhrp-singular-engine.test.cjs
       - name: Validate MHRP and SDE federation integration
