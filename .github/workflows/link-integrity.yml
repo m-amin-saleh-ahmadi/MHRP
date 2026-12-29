@@ -56,19 +56,52 @@ jobs:
               if u.scheme or u.netloc or not raw.strip() or raw.strip().startswith(('data:', 'blob:', 'javascript:', 'mailto:', 'tel:')): return None, u.fragment
               path = unquote(u.path)
               if not path: return source, u.fragment
-              if path.startswith('/'):
-                  if REPO == 'm-amin-saleh-ahmadi.github.io' and any(part in {'QC','CEE','MHRP','Risk','R-D'} for part in path.split('/')): return None, u.fragment
-                  if BASE != '/' and (path == BASE.rstrip('/') or path.startswith(BASE)): path = path[len(BASE):]
-                  else: path = path.lstrip('/')
-                  target = ROOT / path
+
+              # Next.js exports app routes while standalone static pages live in public/.
+              # Resolve public/ files using their deployed URL path, not their source-tree path.
+              try:
+                  web_source = source.relative_to(ROOT / 'public')
+                  is_public = True
+              except ValueError:
+                  web_source = source.relative_to(ROOT)
+                  is_public = False
+
+              if is_public:
+                  if path.startswith('/'):
+                      if BASE != '/' and (path == BASE.rstrip('/') or path.startswith(BASE)):
+                          path = path[len(BASE):]
+                      path = path.lstrip('/')
+                      virtual = Path(path)
+                  else:
+                      virtual = (web_source.parent / path)
+                  virtual = Path(os.path.normpath(str(virtual)))
+                  if str(virtual).startswith('..'): return None, u.fragment
+                  candidates = [ROOT / 'public' / virtual]
+                  # Next static export routes are generated from app/**/page.js.
+                  route = virtual.as_posix().strip('/')
+                  if route in ('', 'index.html'):
+                      candidates.append(ROOT / 'app' / 'page.js')
+                  else:
+                      if route.endswith('/index.html'): route = route[:-11]
+                      if route.endswith('.html'):
+                          candidates.append(ROOT / 'public' / route)
+                      candidates.append(ROOT / 'app' / route / 'page.js')
+                  target = next((x for x in candidates if x.exists()), candidates[0])
               else:
-                  if REPO == 'm-amin-saleh-ahmadi.github.io' and any(part in {'QC','CEE','MHRP','Risk','R-D'} for part in path.split('/')): return None, u.fragment
-                  target = (source.parent / path).resolve()
-              try: target.relative_to(ROOT)
-              except ValueError: return None, u.fragment
-              if target.is_dir(): target = target / 'index.html'
-              elif not target.suffix: 
-                  choices = [target.with_suffix('.html'), target / 'index.html']
+                  if path.startswith('/'):
+                      if BASE != '/' and (path == BASE.rstrip('/') or path.startswith(BASE)): path = path[len(BASE):]
+                      else: path = path.lstrip('/')
+                      target = ROOT / path
+                  else:
+                      target = (source.parent / path).resolve()
+                  try: target.relative_to(ROOT)
+                  except ValueError: return None, u.fragment
+
+              if target.is_dir():
+                  choices = [target / 'index.html', target / 'page.js']
+                  target = next((x for x in choices if x.exists()), choices[0])
+              elif not target.suffix:
+                  choices = [target.with_suffix('.html'), target.with_suffix('.js'), target.with_suffix('.mjs'), target / 'index.html', target / 'page.js']
                   target = next((x for x in choices if x.exists()), target)
               return target, u.fragment
 
