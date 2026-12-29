@@ -22,7 +22,7 @@ function simulate(input){
  const budget=Number(input.budget);if(!Number.isFinite(budget)||budget<0)throw new Error("Budget must be a non-negative number.");
  const iterations=Math.max(500,Math.min(50000,Math.floor(input.iterations||5000))),random=rng(input.seed||20261229);
  const scenarioMultiplier=s=>Number(s.lossMultiplier??1);
- const scenarioHazard=(s,h)=>Number(s.hazardMultipliers?.[h.id]??1);
+ const scenarioHazard=(s,h)=>Number(h.exposureMultiplier??1)*Number(s.hazardMultipliers?.[h.id]??1);
  const candidates=[];
  for(let mask=0;mask<(1<<options.length);mask++){
   const chosen=options.filter((_,i)=>mask&(1<<i)),cost=sum(chosen.map(o=>Number(o.cost)||0));
