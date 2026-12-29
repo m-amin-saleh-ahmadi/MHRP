@@ -5,6 +5,7 @@ const page=fs.readFileSync('app/page.js','utf8');
 const layout=fs.readFileSync('app/layout.js','utf8');
 assert.match(layout,/masa-federation-bridge\.js/,'MHRP root layout does not load federation bridge');
 assert.match(layout,/masa-cognitive-core\.js/,'MHRP root layout does not load central cognitive registry client');
+assert.match(layout,/masa-federated-site\.js/,'MHRP and SDE must load the canonical federated-site adapter');
 assert.match(page,/Share knowledge feed locally/,'MHRP knowledge-feed share control missing');
 assert.match(page,/masa:result-ready/,'MHRP result-ready event missing');
 assert.match(page,/source_site: "mhrp"/,'MHRP source identity missing');
