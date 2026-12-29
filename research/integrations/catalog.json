@@ -57,7 +57,7 @@
       "role": "Versioned datasets, model cards, dataset cards and streaming adapters",
       "source": "https://huggingface.co/docs/hub/index",
       "client": "https://github.com/huggingface/datasets",
-      "status": "catalogued_not_downloaded",
+      "status": "adapter_implemented_candidate_assets_not_downloaded",
       "requirements": [
         "dataset license",
         "geographic and temporal coverage",
@@ -72,7 +72,7 @@
       "role": "Discover and download selected public benchmark datasets through Kaggle API or kagglehub",
       "source": "https://www.kaggle.com/docs/api",
       "client": "https://github.com/Kaggle/kagglehub",
-      "status": "catalogued_not_downloaded",
+      "status": "adapter_implemented_credentials_and_asset_review_required",
       "requirements": [
         "account/API credentials supplied by user",
         "dataset terms",
@@ -180,8 +180,9 @@
       "module": "Research agents / workflow orchestration",
       "role": "Stateful, inspectable multi-step agent graphs with human approval gates",
       "source": "https://github.com/langchain-ai/langgraph",
-      "status": "candidate",
-      "license_review": "MIT; review hosted-provider terms separately"
+      "status": "orchestrator_implemented_contract_tests_pending",
+      "license_review": "MIT; review hosted-provider terms separately",
+      "implementation": "research/agents/mhrp_graph.py"
     },
     {
       "id": "agents.smolagents",
@@ -206,6 +207,15 @@
       "source": "https://github.com/deepset-ai/haystack",
       "status": "candidate",
       "license_review": "Apache-2.0; review model and corpus licenses"
+    },
+    {
+      "id": "pinn.backend_benchmark",
+      "module": "PINN / backend selection",
+      "role": "Reproducible steady-flow benchmark across TensorFlow, PyTorch and JAX",
+      "source": "https://deepxde.readthedocs.io/en/stable/user/installation.html",
+      "status": "implemented_ci_matrix",
+      "implementation": "research/pinn/benchmark_backends.py",
+      "validation": "CI benchmark artefacts report runtime, loss, depth/discharge RMSE and positivity; not dynamic-flood validation"
     }
   ]
 }
