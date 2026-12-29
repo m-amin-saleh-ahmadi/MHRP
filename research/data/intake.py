@@ -78,7 +78,7 @@ def download_entry(entry: dict[str, Any], root: Path) -> dict[str, Any]:
         # Official Kaggle CLI accepts owner/dataset/version as the dataset handle.
         command = [
             "kaggle", "datasets", "download", "-d", entry["dataset_id"],
-            "-p", str(target), "--unzip",
+            "-p", str(target),
         ]
         subprocess.run(command, check=True, text=True)
         local_path = target
