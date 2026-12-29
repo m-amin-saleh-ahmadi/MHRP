@@ -53,7 +53,8 @@ test('portfolio rejects negative probabilities, costs, and intervention effects'
  assert.throws(()=>E.simulate({...base,interventions:[{id:'i',name:'I',cost:-1,effects:{flood:.2}}]}),/non-negative/);
  assert.throws(()=>E.simulate({...base,interventions:[{id:'i',name:'I',cost:1,effects:{flood:1.2}}]}),/between 0 and 1/);
 });
-\ntest('invalid hazard probabilities, budgets and cascade references fail closed',()=>{
+
+test('invalid hazard probabilities, budgets and cascade references fail closed',()=>{
  assert.throws(()=>E.simulate({hazards:[{id:'x',annualProbability:2,annualLoss:1}],scenarios:[{id:'s',probability:1}],interventions:[{id:'i',cost:1,effects:{}}],budget:1}),/probabilities/);
  assert.throws(()=>E.simulate({hazards:[{id:'x',annualProbability:.1,annualLoss:1}],scenarios:[{id:'s',probability:1}],interventions:[{id:'i',cost:1,effects:{}}],budget:-1}),/Budget/);
 });
