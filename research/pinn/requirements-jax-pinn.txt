@@ -1,0 +1,5 @@
+deepxde==1.15.1
+jax[cpu]==0.4.35
+flax==0.10.2
+optax==0.2.4
+numpy>=1.26,<2

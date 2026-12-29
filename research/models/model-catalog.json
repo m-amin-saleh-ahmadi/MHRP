@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0.0",
+  "purpose": "Candidate pretrained flood/EO models for evaluation; no checkpoint is downloaded or executed by this registry.",
+  "assets": [
+    {
+      "id": "hf.ibm-prithvi-sen1floods11",
+      "provider": "huggingface",
+      "model_id": "ibm-nasa-geospatial/Prithvi-EO-1.0-100M-sen1floods11",
+      "license": "Apache-2.0",
+      "url": "https://huggingface.co/ibm-nasa-geospatial/Prithvi-EO-1.0-100M-sen1floods11",
+      "task": "Sentinel-2 flood extent segmentation",
+      "training_data": "Sen1Floods11: 446 labelled 512x512 chips, 11 flood events, 6 continents, 14 biomes",
+      "mhrp_branch": "remote_sensing/flood_extent",
+      "status": "candidate_requires_checkpoint_security_review",
+      "constraints": [
+        "verify input bands, temporal dimension and normalization",
+        "assess sensor/domain shift for Iran and local flood types",
+        "test spatially held-out regions, not random pixel splits"
+      ]
+    },
+    {
+      "id": "hf.blue-marble-flood",
+      "provider": "huggingface",
+      "model_id": "Civimatica/blue-marble-flood",
+      "license": "Apache-2.0",
+      "url": "https://huggingface.co/Civimatica/blue-marble-flood",
+      "task": "Lightweight Sentinel-2 flood and surface-water segmentation",
+      "mhrp_branch": "remote_sensing/edge_inference",
+      "status": "candidate_requires_checkpoint_security_review",
+      "constraints": [
+        "model-family variants differ in size and accuracy",
+        "validate cloud/shadow and permanent-water false positives",
+        "verify exported ONNX artifact hashes and runtime compatibility"
+      ]
+    },
+    {
+      "id": "hf.chrimer-prithvi-100m",
+      "provider": "huggingface",
+      "model_id": "chrimerss/flood-foundation-prithvi-100m",
+      "license": "MIT",
+      "url": "https://huggingface.co/chrimerss/flood-foundation-prithvi-100m",
+      "task": "DEM and precipitation based flood-depth category segmentation",
+      "mhrp_branch": "flood_hazard/surrogate",
+      "status": "candidate_blocked_pending_pickle_security_review",
+      "constraints": [
+        "trained primarily on US county simulation data",
+        "checkpoint page reports pickle imports; never load untrusted checkpoint without isolated review",
+        "requires exact preprocessing and independent international validation"
+      ]
+    },
+    {
+      "id": "hf.chrimer-resnet50-flood",
+      "provider": "huggingface",
+      "model_id": "chrimerss/flood-foundation-resnet50-unet",
+      "license": "MIT",
+      "url": "https://huggingface.co/chrimerss/flood-foundation-resnet50-unet",
+      "task": "DEM and precipitation based flood-depth category segmentation",
+      "mhrp_branch": "flood_hazard/surrogate",
+      "status": "candidate_requires_checkpoint_security_review",
+      "constraints": [
+        "trained primarily on US county simulation data",
+        "requires TerraTorch-compatible preprocessing",
+        "independent Iran-region validation required"
+      ]
+    },
+    {
+      "id": "hf.floodduo",
+      "provider": "huggingface",
+      "model_id": "Sk-21/FloodDuo",
+      "license": "MIT",
+      "url": "https://huggingface.co/Sk-21/FloodDuo",
+      "task": "High-resolution PlanetScope post-flood open-water segmentation",
+      "mhrp_branch": "remote_sensing/flood_extent",
+      "status": "candidate_requires_code_and_checkpoint_review",
+      "constraints": [
+        "PlanetScope 3 m four-band input domain",
+        "open-water segmentation is not equivalent to flood-depth estimation",
+        "paper reports region-held-out metrics; reproduce before relying on them"
+      ]
+    }
+  ],
+  "governance": [
+    "Model code, weights and tokenizer/config files have separate provenance and licensing checks.",
+    "No trust_remote_code, pickle execution or arbitrary model code in production intake.",
+    "Prefer safetensors or ONNX when available; verify hashes and scan all artifacts.",
+    "Model predictions are evidence layers, not authoritative hazard truth; quantify uncertainty and validate by event and geography."
+  ]
+}
