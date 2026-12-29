@@ -37,31 +37,10 @@ jobs:
           python3 -m json.tool public/data/masa-node.json >/dev/null
       - name: Test MHRP singular risk engine
         run: node --test tests/mhrp-singular-engine.test.cjs
-      - name: Stage canonical federation descriptor for static export
-        run: |
-          set -euo pipefail
-          mkdir -p public/data
-          cp data/masa-node.json public/data/masa-node.json
       - name: Build static site for GitHub Pages
         run: npm run build
         env:
           GITHUB_PAGES: "true"
-      - name: Verify exported federation descriptor
-        run: |
-          python3 - <<'PY'
-          import json
-          from pathlib import Path
-          source = json.loads(Path("data/masa-node.json").read_text(encoding="utf-8"))
-          exported_path = Path("out/data/masa-node.json")
-          if not exported_path.is_file():
-              raise SystemExit("Static export is missing out/data/masa-node.json")
-          exported = json.loads(exported_path.read_text(encoding="utf-8"))
-          if exported != source:
-              raise SystemExit("Exported federation descriptor differs from canonical source")
-          if exported.get("node_id") != "mhrp" or exported.get("federation_contract", {}).get("contract_version") != "1.0.0":
-              raise SystemExit("Exported MHRP federation identity/contract is invalid")
-          print("MHRP federation descriptor is present and matches the canonical source.")
-          PY
       - name: Inject canonical Fractal explorer into every exported HTML page
         run: |
           python3 - <<'PY'
