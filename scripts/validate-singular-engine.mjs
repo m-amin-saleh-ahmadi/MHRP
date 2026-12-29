@@ -14,5 +14,7 @@ assert.equal(registry.engine_id,"mhrp-singular-risk-engine");
 assert.equal(registry.status,"screening-demonstrator");
 assert.ok(node.children.includes("singular-risk-engine"));
 assert.ok(node.children.includes("pinn-statistical-learning"));
+assert.ok(fs.existsSync("research/pinn/shallow_water_1d.py"));
+assert.ok(fs.existsSync("research/statistical/probabilistic_scenario.py"));
 assert.ok(registry.links.sde==="/MHRP/sde/");
 console.log("MHRP singular engine validation passed: seven core methods, nine hazard branches, RiskChanges read-only handoff, cascade UI, export, registry and node integration.");
