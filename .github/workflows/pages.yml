@@ -54,6 +54,42 @@ jobs:
               changed += 1
           print(f'Fractal explorer injected into {changed} exported HTML pages.')
           PY
+      - name: Inject canonical federation footer into standalone MHRP pages
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          tag = '<script src="https://m-amin-saleh-ahmadi.github.io/assets/js/masa-global-footer.js" defer></script>'
+          roots = [Path('out/sde'), Path('out/control'), Path('out/singular-risk-engine'), Path('out/articles')]
+          pages = list(Path('out').glob('*.html'))
+          for root in roots:
+              if root.exists():
+                  pages.extend(root.rglob('*.html'))
+          changed = 0
+          for page in sorted(set(pages)):
+              source = page.read_text(encoding='utf-8')
+              if 'masa-global-footer.js' in source:
+                  continue
+              if '</body>' in source:
+                  source = source.replace('</body>', tag + '\\n</body>', 1)
+              else:
+                  source += '\\n' + tag + '\\n'
+              page.write_text(source, encoding='utf-8')
+              changed += 1
+          print(f'Canonical federation footer injected into {changed} standalone MHRP HTML pages.')
+          PY
+      - name: Verify standalone MHRP pages load the canonical federation footer
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          pages = list(Path('out').glob('*.html'))
+          for root in [Path('out/sde'), Path('out/control'), Path('out/singular-risk-engine'), Path('out/articles')]:
+              if root.exists():
+                  pages.extend(root.rglob('*.html'))
+          missing = [str(p) for p in sorted(set(pages)) if 'masa-global-footer.js' not in p.read_text(encoding='utf-8')]
+          if missing:
+              raise SystemExit('Missing canonical federation footer: ' + ', '.join(missing))
+          print(f'Canonical federation footer verified on {len(set(pages))} standalone pages.')
+          PY
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
