@@ -1,0 +1,211 @@
+{
+  "schema_version": "1.0.0",
+  "purpose": "Curated integration candidates and implementation status for MHRP research modules.",
+  "policy": {
+    "pin_versions": true,
+    "inspect_license_and_model_card": true,
+    "require_provenance_and_citation": true,
+    "scan_dependencies_and_artifacts": true,
+    "no_unreviewed_remote_code": true,
+    "no_automatic_dataset_training": true,
+    "require_domain_validation_before_operational_use": true,
+    "secrets_from_environment_or_secret_manager_only": true
+  },
+  "integrations": [
+    {
+      "id": "pinn.deepxde",
+      "module": "PINN / PDE solvers",
+      "role": "Backend-neutral PINN and inverse PDE framework",
+      "source": "https://github.com/lululxvi/deepxde",
+      "docs": "https://deepxde.readthedocs.io/en/stable/",
+      "frameworks": [
+        "TensorFlow 2",
+        "PyTorch",
+        "JAX",
+        "PaddlePaddle"
+      ],
+      "status": "implemented_scaffold",
+      "implementation": "research/pinn/deepxde_shallow_water_1d.py",
+      "validation": "syntax/import and manufactured-solution tests required before scientific use",
+      "license_review": "MIT; verify upstream version at lock time"
+    },
+    {
+      "id": "pinn.physicsnemo",
+      "module": "Physics-AI / operator learning",
+      "role": "Advanced physics-ML components and training recipes",
+      "source": "https://github.com/NVIDIA/physicsnemo",
+      "frameworks": [
+        "PyTorch"
+      ],
+      "status": "candidate",
+      "license_review": "review repository and model-specific licenses before adoption"
+    },
+    {
+      "id": "pinn.torch_baseline",
+      "module": "PINN / PDE solvers",
+      "role": "Existing direct PyTorch Saint-Venant research baseline",
+      "source": "https://pytorch.org/",
+      "frameworks": [
+        "PyTorch"
+      ],
+      "status": "existing_scaffold",
+      "implementation": "research/pinn/shallow_water_1d.py"
+    },
+    {
+      "id": "data.huggingface",
+      "module": "Data ingestion / model registry",
+      "role": "Versioned datasets, model cards, dataset cards and streaming adapters",
+      "source": "https://huggingface.co/docs/hub/index",
+      "client": "https://github.com/huggingface/datasets",
+      "status": "catalogued_not_downloaded",
+      "requirements": [
+        "dataset license",
+        "geographic and temporal coverage",
+        "units/schema",
+        "provenance",
+        "train/validation/test leakage checks"
+      ]
+    },
+    {
+      "id": "data.kaggle",
+      "module": "Data ingestion / benchmark datasets",
+      "role": "Discover and download selected public benchmark datasets through Kaggle API or kagglehub",
+      "source": "https://www.kaggle.com/docs/api",
+      "client": "https://github.com/Kaggle/kagglehub",
+      "status": "catalogued_not_downloaded",
+      "requirements": [
+        "account/API credentials supplied by user",
+        "dataset terms",
+        "license",
+        "source citation",
+        "checksum",
+        "schema and quality validation"
+      ]
+    },
+    {
+      "id": "data.github",
+      "module": "Reproducible research assets",
+      "role": "Versioned code, benchmark definitions, issue tracking and release provenance",
+      "source": "https://docs.github.com/en/repositories",
+      "status": "existing_connector_available",
+      "requirements": [
+        "commit SHA pinning",
+        "license review",
+        "security scan",
+        "reproducible environment"
+      ]
+    },
+    {
+      "id": "stats.scikit-learn",
+      "module": "Statistical learning",
+      "role": "Classical ML, preprocessing, model selection and calibration baselines",
+      "source": "https://scikit-learn.org/stable/",
+      "status": "candidate",
+      "license_review": "BSD-3-Clause; verify installed release"
+    },
+    {
+      "id": "stats.pymc",
+      "module": "Bayesian inference",
+      "role": "Hierarchical Bayesian models, posterior inference and uncertainty",
+      "source": "https://www.pymc.io/",
+      "status": "candidate",
+      "license_review": "Apache-2.0; verify installed release"
+    },
+    {
+      "id": "stats.arviz",
+      "module": "Probabilistic validation",
+      "role": "Posterior diagnostics, calibration and uncertainty visualisation",
+      "source": "https://python.arviz.org/",
+      "status": "candidate",
+      "license_review": "Apache-2.0; verify installed release"
+    },
+    {
+      "id": "geo.geopandas",
+      "module": "GIS / exposure / vulnerability",
+      "role": "Vector geospatial processing and spatial joins",
+      "source": "https://geopandas.org/",
+      "status": "candidate",
+      "license_review": "BSD-3-Clause; verify dependencies"
+    },
+    {
+      "id": "geo.rasterio",
+      "module": "Remote sensing / raster",
+      "role": "Raster I/O, reprojection and zonal preprocessing",
+      "source": "https://rasterio.readthedocs.io/",
+      "status": "candidate",
+      "license_review": "BSD-3-Clause; verify native GDAL stack"
+    },
+    {
+      "id": "geo.xarray",
+      "module": "Climate / hydrology grids",
+      "role": "N-dimensional labelled climate and geophysical data",
+      "source": "https://docs.xarray.dev/",
+      "status": "candidate",
+      "license_review": "Apache-2.0"
+    },
+    {
+      "id": "hydro.pysheds",
+      "module": "Hydrology / watershed",
+      "role": "DEM conditioning, flow direction, accumulation and catchment preprocessing",
+      "source": "https://github.com/mdbartos/pysheds",
+      "status": "candidate",
+      "license_review": "GPL-3.0; assess compatibility before distribution"
+    },
+    {
+      "id": "hazard.climada",
+      "module": "Multi-hazard / impact",
+      "role": "Probabilistic hazard, exposure and impact modelling",
+      "source": "https://github.com/CLIMADA-project/climada_python",
+      "status": "candidate",
+      "license_review": "GPL-3.0; assess compatibility before distribution"
+    },
+    {
+      "id": "network.networkx",
+      "module": "Cascading hazards / infrastructure",
+      "role": "Dependency graphs, connectivity and network metrics",
+      "source": "https://networkx.org/",
+      "status": "candidate",
+      "license_review": "BSD-3-Clause"
+    },
+    {
+      "id": "optimization.pymoo",
+      "module": "Multi-objective optimisation",
+      "role": "Pareto optimisation, evolutionary algorithms and constrained portfolios",
+      "source": "https://pymoo.org/",
+      "status": "candidate",
+      "license_review": "Apache-2.0"
+    },
+    {
+      "id": "agents.langgraph",
+      "module": "Research agents / workflow orchestration",
+      "role": "Stateful, inspectable multi-step agent graphs with human approval gates",
+      "source": "https://github.com/langchain-ai/langgraph",
+      "status": "candidate",
+      "license_review": "MIT; review hosted-provider terms separately"
+    },
+    {
+      "id": "agents.smolagents",
+      "module": "Research agents / tool use",
+      "role": "Lightweight tool-using agents and Hugging Face model integration",
+      "source": "https://github.com/huggingface/smolagents",
+      "status": "candidate",
+      "license_review": "Apache-2.0; review model-specific licenses separately"
+    },
+    {
+      "id": "vision.sam2",
+      "module": "Remote sensing / damage imagery",
+      "role": "Promptable image segmentation baseline; not a damage classifier without task validation",
+      "source": "https://github.com/facebookresearch/sam2",
+      "status": "candidate",
+      "license_review": "Check code and checkpoint licenses independently"
+    },
+    {
+      "id": "rag.haystack",
+      "module": "Evidence / standards / technical library",
+      "role": "Retrieval-augmented search over standards, papers and project documents",
+      "source": "https://github.com/deepset-ai/haystack",
+      "status": "candidate",
+      "license_review": "Apache-2.0; review model and corpus licenses"
+    }
+  ]
+}
