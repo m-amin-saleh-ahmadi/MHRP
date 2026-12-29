@@ -31,7 +31,7 @@ class CoreTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             p=Path(d)/"events.jsonl"; l=EventLedger(p); l.append("test",{"x":1})
             self.assertEqual(EventLedger(p).head,l.head)
-            row=json.loads(p.read_text().splitlines()[0]); row["payload"]["x"]=2; p.write_text(json.dumps(row)+"\\n")
+            row=json.loads(p.read_text().splitlines()[0]); row["payload"]["x"]=2; p.write_text(json.dumps(row)+"\n")
             with self.assertRaisesRegex(ValueError,"integrity"): EventLedger(p)
     def test_ingestion_requires_provenance(self):
         c=self.make()
