@@ -80,7 +80,7 @@ def main() -> int:
     )
 
     started = time.perf_counter()
-    history, _ = model.train(iterations=args.iterations, display_every=0)
+    history, _ = model.train(iterations=args.iterations, display_every=max(1, args.iterations))
     elapsed = time.perf_counter() - started
 
     x = np.linspace(0.0, config.length_m, 101)
