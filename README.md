@@ -6,6 +6,10 @@ Knowledge. Science. Systems. Impacts.
 
 MHRP is an international knowledge and intelligence portal connecting multi-hazard risk reduction, disaster resilience, environmental science, systems thinking, technology, research and academic/professional opportunities.
 
+## Singular PINN + statistical multi-hazard decision engine
+
+The canonical interactive workbench is [MHRP Singular Risk Engine](https://m-amin-saleh-ahmadi.github.io/MHRP/singular-risk-engine/). It connects physics-informed/statistical evidence, probabilistic scenario updating, compound/cascading hazard pathways, uncertainty propagation, multi-objective portfolio screening, Pareto analysis and MCDA. The architecture and scientific boundary are documented in [SINGULAR_RISK_ENGINE_ARCHITECTURE.md](docs/SINGULAR_RISK_ENGINE_ARCHITECTURE.md); its machine-readable module registry is [singular-risk-engine.json](data/singular-risk-engine.json). This release is a transparent screening demonstrator, not a trained PINN or a validated hazard solver.
+
 ## Knowledge domains
 
 - News & Events
