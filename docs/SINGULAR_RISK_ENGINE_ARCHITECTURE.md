@@ -17,6 +17,26 @@ Unify multi-hazard risk reduction, probabilistic futures, physics-informed/stati
 
 ## Fractal / river architecture
 
+```mermaid
+flowchart TD
+  A[Evidence roots: EO · GIS · sensors · assets · losses] --> B[Singular trunk: PINN + statistical learning]
+  B --> C[Hazard river: physical models · exposure · vulnerability]
+  C --> D1[Probabilistic futures tributaries]
+  C --> D2[Compound and cascading networks]
+  D1 --> E[Multi-objective intervention portfolios]
+  D2 --> E
+  E --> F1[Structural · SDE]
+  E --> F2[Nature-based · watershed]
+  E --> F3[Land use · relocation]
+  E --> F4[Warning · lifelines · social protection]
+  F1 --> G[Implementation capillaries: budgets · actors · triggers · KPIs]
+  F2 --> G
+  F3 --> G
+  F4 --> G
+  G --> H[Monitoring · forecast verification · residual risk]
+  H --> B
+```
+
 1. **Roots — evidence acquisition:** satellite and aerial observations, GIS, terrain, hydrometeorology, seismic catalogues, climate projections, population, assets, infrastructure networks, field surveys, historical losses and recovery records.
 2. **Trunk — PINN + statistical learning:** physics-informed operators, constrained data assimilation, statistical learning, Bayesian updating, uncertainty decomposition, calibration, validation, drift monitoring and model registry.
 3. **Main river — hazard and system dynamics:** hazard intensity/frequency, exposure and vulnerability, compound events, conditional dependence, cascading infrastructure failures, temporal evolution and spatial propagation.
