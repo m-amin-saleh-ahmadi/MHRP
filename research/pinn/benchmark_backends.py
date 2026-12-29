@@ -79,6 +79,7 @@ def main() -> int:
         downstream_depth=constant(h_exact),
     )
 
+    model.compile("adam", lr=1.0e-3)
     started = time.perf_counter()
     history, _ = model.train(iterations=args.iterations, display_every=max(1, args.iterations))
     elapsed = time.perf_counter() - started
