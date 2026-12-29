@@ -1,5 +1,5 @@
 # Install in an isolated Python environment; GPU/CUDA packages are platform-specific.
-deepxde>=1.15,<2
-tensorflow>=2.15,<3
-tensorflow-probability>=0.23,<0.26
-numpy>=1.26
+deepxde==1.15.1
+tensorflow==2.15.1
+tensorflow-probability==0.23.0
+numpy>=1.26,<2
