@@ -26,6 +26,8 @@ jobs:
         run: npm install
       - name: Validate local Singularity result exchange
         run: node tests/federation-exchange.test.cjs
+      - name: Validate static and application federation integration
+        run: node tests/mhrp-federation-integration.test.cjs
       - name: Build static export
         run: npm run build
         env:
