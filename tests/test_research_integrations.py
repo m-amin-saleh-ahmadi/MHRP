@@ -40,6 +40,8 @@ class ResearchIntegrationTests(unittest.TestCase):
         path = ROOT / "research/agents/mhrp_graph.py"
         spec = importlib.util.spec_from_file_location("mhrp_graph", path)
         module = importlib.util.module_from_spec(spec)
+        import sys
+        sys.modules[spec.name] = module
         spec.loader.exec_module(module)
         with self.assertRaisesRegex(ValueError, "Missing required MHRP handlers"):
             module.build_mhrp_graph({})
@@ -50,6 +52,8 @@ class ResearchIntegrationTests(unittest.TestCase):
         path = ROOT / "research/agents/mhrp_graph.py"
         spec = importlib.util.spec_from_file_location("mhrp_graph_contracts", path)
         module = importlib.util.module_from_spec(spec)
+        import sys
+        sys.modules[spec.name] = module
         spec.loader.exec_module(module)
         valid = {
             "evidence": [{"source": "synthetic-test"}],
@@ -68,6 +72,8 @@ class ResearchIntegrationTests(unittest.TestCase):
         path = ROOT / "research/data/intake.py"
         spec = importlib.util.spec_from_file_location("mhrp_dataset_intake", path)
         module = importlib.util.module_from_spec(spec)
+        import sys
+        sys.modules[spec.name] = module
         spec.loader.exec_module(module)
         base = {
             "provider": "huggingface",
@@ -94,6 +100,8 @@ class ResearchIntegrationTests(unittest.TestCase):
         path = ROOT / "research/agents/mhrp_graph.py"
         spec = importlib.util.spec_from_file_location("mhrp_graph_runtime", path)
         module = importlib.util.module_from_spec(spec)
+        import sys
+        sys.modules[spec.name] = module
         spec.loader.exec_module(module)
         try:
             import langgraph  # noqa: F401
