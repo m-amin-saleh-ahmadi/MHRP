@@ -70,9 +70,9 @@ jobs:
               if 'masa-global-footer.js' in source:
                   continue
               if '</body>' in source:
-                  source = source.replace('</body>', tag + '\\n</body>', 1)
+                  source = source.replace('</body>', tag + '\n</body>', 1)
               else:
-                  source += '\\n' + tag + '\\n'
+                  source += '\n' + tag + '\n'
               page.write_text(source, encoding='utf-8')
               changed += 1
           print(f'Canonical federation footer injected into {changed} standalone MHRP HTML pages.')
