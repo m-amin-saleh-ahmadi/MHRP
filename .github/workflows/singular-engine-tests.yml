@@ -1,0 +1,40 @@
+name: MHRP Singular Risk Engine Tests
+
+on:
+  pull_request:
+    paths:
+      - "public/assets/js/mhrp-singular-engine.js"
+      - "public/singular-risk-engine/**"
+      - "tests/mhrp-singular-engine.test.cjs"
+      - "scripts/validate-singular-engine.mjs"
+      - "data/singular-risk-engine.json"
+      - "data/masa-node.json"
+      - ".github/workflows/singular-engine-tests.yml"
+  push:
+    branches: [main]
+    paths:
+      - "public/assets/js/mhrp-singular-engine.js"
+      - "public/singular-risk-engine/**"
+      - "tests/mhrp-singular-engine.test.cjs"
+      - "scripts/validate-singular-engine.mjs"
+      - "data/singular-risk-engine.json"
+      - "data/masa-node.json"
+      - ".github/workflows/singular-engine-tests.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  engine-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Syntax-check reusable engine
+        run: node --check public/assets/js/mhrp-singular-engine.js
+      - name: Run numerical regression tests
+        run: node --test tests/mhrp-singular-engine.test.cjs
+      - name: Validate HTML, routes and fractal registry
+        run: node scripts/validate-singular-engine.mjs
