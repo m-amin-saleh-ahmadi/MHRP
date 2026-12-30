@@ -11,6 +11,8 @@ on:
       - "public/singular-risk-engine/**"
       - "tests/mhrp-singular-engine.test.cjs"
       - "tests/test_probabilistic_scenario.py"
+      - "tests/test_shallow_water_pinn.py"
+      - "research/pinn/shallow_water_1d.py"
       - "research/statistical/probabilistic_scenario.py"
       - "scripts/validate-singular-engine.mjs"
       - "data/singular-risk-engine.json"
@@ -22,6 +24,8 @@ on:
       - "public/assets/js/mhrp-singular-engine.js"
       - "public/singular-risk-engine/**"
       - "tests/mhrp-singular-engine.test.cjs"
+      - "tests/test_shallow_water_pinn.py"
+      - "research/pinn/shallow_water_1d.py"
       - "scripts/validate-singular-engine.mjs"
       - "data/singular-risk-engine.json"
       - "data/masa-node.json"
@@ -35,6 +39,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
       - uses: actions/setup-node@v4
         with:
           node-version: 20
@@ -50,7 +57,13 @@ jobs:
         run: node tests/federation-exchange.test.cjs
       - name: Test Bayesian and statistical learning utilities
         run: PYTHONPATH=. python3 tests/test_probabilistic_scenario.py
-      - name: Syntax-check research PINN scaffold
-        run: python3 -m py_compile research/pinn/shallow_water_1d.py research/statistical/probabilistic_scenario.py
+      - name: Install pinned NumPy and CPU PyTorch for manufactured-solution validation
+        run: |
+          python -m pip install "numpy==1.26.4"
+          python -m pip install "torch==2.5.1" --index-url https://download.pytorch.org/whl/cpu
+      - name: Test 1D Saint-Venant PINN manufactured solutions and autograd
+        run: python -m unittest discover -s tests -p 'test_shallow_water_pinn.py' -v
+      - name: Syntax-check research PINN and statistical scaffolds
+        run: python -m py_compile research/pinn/shallow_water_1d.py research/statistical/probabilistic_scenario.py
       - name: Validate HTML, routes and fractal registry
         run: node scripts/validate-singular-engine.mjs
