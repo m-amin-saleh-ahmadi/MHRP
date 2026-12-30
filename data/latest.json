@@ -1,30 +1,198 @@
 {
-  "generatedAt": "2026-12-29T06:36:25.085Z",
-  "itemCount": 62,
+  "generatedAt": "2026-12-30T05:59:49.654Z",
+  "itemCount": 93,
   "items": [
     {
-      "title": "M 5.0 - southern Mid-Atlantic Ridge",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u94w",
+      "title": "M 5.1 - 88 km S of Lata, Solomon Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ay",
       "source": "USGS Earthquake Hazards Program",
       "category": "Earthquake",
-      "publishedAt": "2026-12-29T04:46:17.367Z",
-      "summary": "southern Mid-Atlantic Ridge · Magnitude 5 · Status: reviewed"
+      "publishedAt": "2026-12-30T04:22:47.732Z",
+      "summary": "88 km S of Lata, Solomon Islands · Magnitude 5.1 · Status: reviewed"
     },
     {
-      "title": "M 4.7 - Southwest Indian Ridge",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u93a",
+      "title": "M 5.0 - West Chile Rise",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9an",
       "source": "USGS Earthquake Hazards Program",
       "category": "Earthquake",
-      "publishedAt": "2026-12-29T01:08:14.392Z",
-      "summary": "Southwest Indian Ridge · Magnitude 4.7 · Status: reviewed"
+      "publishedAt": "2026-12-30T03:48:10.847Z",
+      "summary": "West Chile Rise · Magnitude 5 · Status: reviewed"
+    },
+    {
+      "title": "M 5.1 - 13 km SSE of Aomori, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ah",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-30T02:14:09.215Z",
+      "summary": "13 km SSE of Aomori, Japan · Magnitude 5.1 · Status: reviewed"
     },
     {
       "source": "GDACS",
       "category": "Disaster alert",
       "title": "Green forest fire notification in Australia",
       "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034763",
-      "publishedAt": "Tue, 29 Dec 2026 00:01:38 GMT",
+      "publishedAt": "Wed, 30 Dec 2026 00:10:22 GMT",
       "summary": "On 25/12/2026, a forest fire started in Australia, until 27/12/2026."
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in South Sudan",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034787",
+      "publishedAt": "Wed, 30 Dec 2026 00:09:38 GMT",
+      "summary": "On 26/12/2026, a forest fire started in South Sudan, until 29/12/2026."
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in Australia",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034770",
+      "publishedAt": "Wed, 30 Dec 2026 00:09:26 GMT",
+      "summary": "On 26/12/2026, a forest fire started in Australia, until 28/12/2026."
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in South Sudan, Central African Republic",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034788",
+      "publishedAt": "Wed, 30 Dec 2026 00:09:12 GMT",
+      "summary": "On 26/12/2026, a forest fire started in South Sudan, Central African Republic, until 29/12/2026."
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in South Sudan",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034785",
+      "publishedAt": "Wed, 30 Dec 2026 00:08:29 GMT",
+      "summary": "On 27/12/2026, a forest fire started in South Sudan, until 29/12/2026."
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in South Sudan",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034786",
+      "publishedAt": "Wed, 30 Dec 2026 00:07:01 GMT",
+      "summary": "On 27/12/2026, a forest fire started in South Sudan, until 29/12/2026."
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in Central African Republic",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034794",
+      "publishedAt": "Wed, 30 Dec 2026 00:03:51 GMT",
+      "summary": "On 28/12/2026, a forest fire started in Central African Republic, until 29/12/2026."
+    },
+    {
+      "title": "M 4.9 - South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u99t",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-29T23:12:44.433Z",
+      "summary": "South Sandwich Islands region · Magnitude 4.9 · Status: reviewed"
+    },
+    {
+      "title": "M 5.0 - 103 km W of Lata, Solomon Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u983",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-29T17:01:53.715Z",
+      "summary": "103 km W of Lata, Solomon Islands · Magnitude 5 · Status: reviewed"
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in Australia",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034784",
+      "publishedAt": "Tue, 29 Dec 2026 16:05:12 GMT",
+      "summary": "On 25/12/2026, a forest fire started in Australia, until 29/12/2026."
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in Central African Republic",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034789",
+      "publishedAt": "Tue, 29 Dec 2026 16:04:42 GMT",
+      "summary": "On 26/12/2026, a forest fire started in Central African Republic, until 29/12/2026."
+    },
+    {
+      "title": "M 4.5 - Bonin Islands, Japan region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u97x",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-29T16:03:36.896Z",
+      "summary": "Bonin Islands, Japan region · Magnitude 4.5 · Status: reviewed"
+    },
+    {
+      "title": "From Queries to Missions: Learning When and What to Assess in Disaster Agents",
+      "url": "https://arxiv.org/abs/2612.46636v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-29T14:00:22Z",
+      "summary": "Existing geospatial-agent benchmarks largely evaluate how agents solve expert-specified problems. Yet the query has already determined which disaster impact warrants investigation. This leaves an upstream capability largely untested: whether an agent can identify assessments worth initiating when new observations arrive without a task-specific request. We formalize mission-driven disaster assessment, in which an agent selects a possibly empty set of assessments under a standing mission before gathering evidence and reporting findings. We introduce MiDA-Bench, a benchmark covering six assessment types, 1,359 training scenes, and 500 evaluation scenes. It provides expert-verified initiation labels, replayable geospatial tools, and stage-wise evaluation of assessment selection, evidence acquisition, and evidence-supported reporting. Experiments on 13 general-purpose models reveal substantial challenges, with the strongest achieving 45.51% strict supported completion. We additionally present MATER, a decision-first reference agent that achieves 88.09% selection micro-F1 and 65.97% strict supported completion. By extending evaluation beyond predefined problems to autonomous assessment initiation and completion, MiDA-Bench provides a foundation for developing geospatial agents that support timely, evidence-grounded disaster response."
+    },
+    {
+      "title": "M 5.3 - 48 km E of ‘Ohonua, Tonga",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u97g",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-29T13:17:41.976Z",
+      "summary": "48 km E of ‘Ohonua, Tonga · Magnitude 5.3 · Status: reviewed"
+    },
+    {
+      "title": "Temperature-Mortality Association: Portuguese Extreme Weather Event Early Warning System",
+      "url": "https://arxiv.org/abs/2612.46489v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-29T12:17:49Z",
+      "summary": "Portugal is one of the European countries with the highest excess mortality during winter, even though winters are considered relatively mild. There is also excess mortality during the summer. This is associated with a larger vulnerability of the Portuguese population to non-optimal temperature exposure caused by poor housing conditions and an ageing population. More frequent heat waves and cold spells due to climate change could result in excess deaths. An update of the heat and cold health early warning systems is proposed for Mainland Portugal. The aim was to develop a risk indicator, active throughout the whole year and easily understood by the entire population, with the highest possible spatial resolution. Daily data on all-cause mortality and maximum, minimum and mean temperatures were gathered for the 1995-2020 period. District-specific temperature-mortality associations were estimated using quasi-Poisson regressions. Linear threshold Distributed Lag Models (DLM) were estimated for cold and warm semesters, using minimum temperatures in the cold semester and maximum temperatures in the warm semester to capture worst-case exposure scenarios. Influenza incidence was also included in the models to improve predictive performance. Model specification was selected independently per district based on goodness-of-fit criteria. Differences between the optimum district-specific mo"
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in Central African Republic",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034776",
+      "publishedAt": "Tue, 29 Dec 2026 12:00:56 GMT",
+      "summary": "On 26/12/2026, a forest fire started in Central African Republic, until 29/12/2026."
+    },
+    {
+      "title": "M 4.6 - 167 km SSW of Severo-Kuril’sk, Russia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u96k",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-29T08:59:11.106Z",
+      "summary": "167 km SSW of Severo-Kuril’sk, Russia · Magnitude 4.6 · Status: reviewed"
+    },
+    {
+      "title": "M 4.6 - 6 km NNW of Cepitá, Colombia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u96g",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-29T08:50:21.234Z",
+      "summary": "6 km NNW of Cepitá, Colombia · Magnitude 4.6 · Status: reviewed"
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green flood alert in Türkiye",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104340",
+      "publishedAt": "Tue, 29 Dec 2026 08:26:48 GMT",
+      "summary": "On 27/12/2026, a flood started in Türkiye, lasting until 29/12/2026 (last update). The flood caused 0 deaths and 0 displaced ."
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in Australia",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034782",
+      "publishedAt": "Tue, 29 Dec 2026 08:01:24 GMT",
+      "summary": "On 25/12/2026, a forest fire started in Australia, until 28/12/2026."
+    },
+    {
+      "title": "Why Silicon Sampling Fails",
+      "url": "https://arxiv.org/abs/2612.45751v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-29T01:35:24Z",
+      "summary": "In silicon sampling, a language model answers a survey hundreds of times, each time as a different simulated person, or persona. We show that personas fail to capture how a person's answers go together, for example, whether residents who expect a flood are more likely to evacuate. Across ten surveys and six language models, regression effects estimated from personas are less accurate than simply assuming that every effect is zero. Yet when asked for the effects directly, the same models are about as accurate as a sample of 200 real respondents. Why, then, do personas perform so poorly? Personas give their demographic group's most common answer far more often than real respondents do. We prove that, given only demographics, a model maximises individual accuracy by making the same prediction for everyone with the same profile. In doing so, however, it erases the very differences that account for most of the covariance between answers in real surveys. We therefore recommend asking a model for the statistic and not for people."
     },
     {
       "source": "GDACS",
@@ -32,63 +200,31 @@
       "title": "Green forest fire notification in Côte d'Ivoire",
       "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034777",
       "publishedAt": "Tue, 29 Dec 2026 00:01:29 GMT",
-      "summary": "On 25/12/2026, a forest fire started in Côte d'Ivoire, until 28/12/2026."
+      "summary": "On 25/12/2026, a forest fire started in Côte d'Ivoire, until 29/12/2026."
     },
     {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green forest fire notification in Australia",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034782",
-      "publishedAt": "Tue, 29 Dec 2026 00:01:20 GMT",
-      "summary": "On 25/12/2026, a forest fire started in Australia, until 28/12/2026."
+      "title": "Who idles at the charger? Concentration of idle time, transitions into idling and what transfers across electric vehicle charging settings",
+      "url": "https://arxiv.org/abs/2612.45619v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-28T22:22:27Z",
+      "summary": "At workplace charging sites, vehicles often stay connected long after charging stops, occupying ports that other drivers need. We ask who idles, how drivers move into idling, and which findings carry over to other settings. From 60,965 public Adaptive Charging Network sessions, we built 656 profiles of identifiable, regular users and analyzed them with Mapper, a topological method that represents behavior as a graph of overlapping local clusters, testing every quantitative claim against a simpler control. Idle time accounted for 44.8% of connected port-hours and was concentrated among few users (Gini coefficient 0.69). Selected from data before July 2019, a long-dwell archetype captured 62% of the potential busy-time relief of a universal idle limit over the next eight months, matching a ranking by past idle time (63%) and more than twice a random group (27%). Short stays that began earlier in the day, rather than afternoon top-ups, were the most common origin of moves into long-dwell idling, also on a graph built from earlier data, after matching transitions on distance from long-dwell behavior, and without clustering. Simpler tools matched Mapper for prediction, early warning, targeting and ranking users between groups. In public charging in Palo Alto (2,921 profiles) and at a South Korean operator (956 profiles), the workplace archetypes did not transfer, whereas idle concen"
     },
     {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green forest fire notification in Australia",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034770",
-      "publishedAt": "Tue, 29 Dec 2026 00:01:00 GMT",
-      "summary": "On 26/12/2026, a forest fire started in Australia, until 28/12/2026."
+      "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
+      "url": "https://arxiv.org/abs/2612.45578v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-28T21:28:45Z",
+      "summary": "Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot reach a named destination without first scanning the place. A vision-language model (VLM) that calls tools can steer such a robot, but the map is never the world: it is simplified, out of scale, or out of date. We present MapNavBench, a benchmark that makes this map-to-world gap measurable. We formalize the gap as two ladders: a Map Ladder M1-M5, from a to-scale top view down to a sketch of landmarks and their links, and a World Ladder W1-W5, in which one fixed map meets the same building at successive stages of its construction. We construct 75 ladder maps, 68 worlds and nine robot embodiments to cover diverse terrain and application tasks. We propose an agentic harness using the Model Context Protocol (MCP) to give every model the same atomic tools for looking and moving. Across 1,120 episodes, the success rate (SR) falls from 90% on M1 to 52% on M5; once told its position on the map, SR on M5 returns to 98%, indicating that frontier models lack grounding rather than navigation itself, and stale maps cause backtracking detours even when localized. Code, data and run records: https://muxin-zhou.github.io/MapNavBench"
     },
     {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green forest fire notification in Central African Republic",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034776",
-      "publishedAt": "Tue, 29 Dec 2026 00:00:27 GMT",
-      "summary": "On 26/12/2026, a forest fire started in Central African Republic, until 28/12/2026."
-    },
-    {
-      "title": "M 5.3 - 86 km SSW of Acajutla, El Salvador",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u928",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-28T19:48:14.766Z",
-      "summary": "86 km SSW of Acajutla, El Salvador · Magnitude 5.3 · Status: reviewed"
-    },
-    {
-      "title": "M 4.7 - 153 km NNW of Caluula, Somalia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u921",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-28T19:28:21.711Z",
-      "summary": "153 km NNW of Caluula, Somalia · Magnitude 4.7 · Status: reviewed"
-    },
-    {
-      "title": "M 5.1 - 61 km WSW of Ternate, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u91t",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-28T18:45:33.494Z",
-      "summary": "61 km WSW of Ternate, Indonesia · Magnitude 5.1 · Status: reviewed"
-    },
-    {
-      "title": "M 4.5 - 18 km ESE of Jurm, Afghanistan",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u91j",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-28T17:47:07.498Z",
-      "summary": "18 km ESE of Jurm, Afghanistan · Magnitude 4.5 · Status: reviewed"
+      "title": "Sampling Restoration Decisions in Electric Power Distribution Systems",
+      "url": "https://arxiv.org/abs/2612.45536v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-28T20:33:42Z",
+      "summary": "The distribution restoration problem is a multi-stage, mixed-integer program that must be solved under critical regimes to minimize load shedding after a disaster which disconnects a distribution feeder's customers from its energy sources. To alleviate the computational challenges of solving this problem, and provide a means of representing and assimilating uncertainty in both load/generation but most importantly in operating conditions, we apply Sampling Decisions, a recently developed Bayesian sampling paradigm, to generate restoration patterns consistent with an optimization-aligned probability distribution. We show on an exemplary feeder that Sampling Decisions provides multiple viable and cost-efficient integer decisions to the distribution system operator while improving solve time."
     },
     {
       "source": "GDACS",
@@ -96,7 +232,7 @@
       "title": "Green forest fire notification in Ethiopia, South Sudan",
       "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034773",
       "publishedAt": "Mon, 28 Dec 2026 16:00:39 GMT",
-      "summary": "On 25/12/2026, a forest fire started in Ethiopia, South Sudan, until 28/12/2026."
+      "summary": "On 25/12/2026, a forest fire started in Ethiopia, South Sudan, until 29/12/2026."
     },
     {
       "source": "GDACS",
@@ -104,15 +240,15 @@
       "title": "Green forest fire notification in Central African Republic",
       "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034772",
       "publishedAt": "Mon, 28 Dec 2026 16:00:16 GMT",
-      "summary": "On 26/12/2026, a forest fire started in Central African Republic, until 28/12/2026."
+      "summary": "On 26/12/2026, a forest fire started in Central African Republic, until 29/12/2026."
     },
     {
-      "title": "M 4.9 - Fiji region",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u90m",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-28T14:25:23.613Z",
-      "summary": "Fiji region · Magnitude 4.9 · Status: reviewed"
+      "title": "Geospatial Observability for GeoAIOps: Integrating Time-Series Monitoring Infrastructure into Spatial Informatics",
+      "url": "https://arxiv.org/abs/2612.44949v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-28T14:47:40Z",
+      "summary": "Geospatial artificial intelligence for operations (GeoAIOps) aims to detect, investigate and respond to events whose meaning depends on where they happen, such as smoke reaching a city or a ship entering a closed zone. What a monitor can later establish depends on where spatial aggregation happens and which evidence is kept. We define geospatial observability, the capacity to establish how spatial observations, reference data and executed evaluations produced a geographic decision, and build it into Prometheus, an open-source monitoring system. Spatial results enter its query engine as virtual series, so one rule can combine time-series, geometry and reference stores. The geometry store durably acknowledged 1.19 million positions per second, 2.72 times the rate of TimescaleDB with PostGIS, and a version-correct index cut 99th-percentile latency for moving-point queries from 627 to 9 ms. In a replay of June 2023 wildfire smoke over 48 US air-quality sites, rules combining readings, smoke polygons and satellite fire detections matched a separate reconstruction in all 25,200 alert states and 257 notifications. Across timing settings, the smoke alert started 24-43 times if one polygon could outlast the hold and at most seven otherwise. In a road-network replay, four retained evaluations verified all 920 alert transitions but dated only 8 of 451 episode onsets. In a harbour replay, "
     },
     {
       "source": "GDACS",
@@ -121,14 +257,6 @@
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104336",
       "publishedAt": "Mon, 28 Dec 2026 13:37:18 GMT",
       "summary": "On 25/12/2026, a flood started in Honduras, lasting until 27/12/2026 (last update). The flood caused 0 deaths and 6 displaced ."
-    },
-    {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green flood alert in Canada",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104335",
-      "publishedAt": "Mon, 28 Dec 2026 13:37:06 GMT",
-      "summary": "On 24/12/2026, a flood started in Canada, lasting until 26/12/2026 (last update). The flood caused 0 deaths and 91 displaced ."
     },
     {
       "source": "GDACS",
@@ -155,52 +283,20 @@
       "summary": "On 27/12/2026, a flood started in Brazil, lasting until 29/12/2026 (last update). The flood caused 0 deaths and 0 displaced ."
     },
     {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green flood alert in Malaysia",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104331",
-      "publishedAt": "Mon, 28 Dec 2026 12:38:00 GMT",
-      "summary": "On 23/12/2026, a flood started in Malaysia, lasting until 28/12/2026 (last update). The flood caused 0 deaths and 3638 displaced ."
+      "title": "EvoFX: Evolving Effects for Streaming Video Editing",
+      "url": "https://arxiv.org/abs/2612.44709v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-28T11:48:09Z",
+      "summary": "Effects such as water flooding a room or armor assembling around a moving person require video edits to depict gradual transformations and preserve established changes. We study evolving-effect streaming editing, in which a model generates outputs incrementally as the source scene changes. We introduce EvoBench, a benchmark with 419 source-target pairs across 16 effect families. It captures evolving effect trajectories, subject-environment interaction, and camera-viewpoint diversity. The paired targets show how each effect begins, develops, and persists as the viewpoint changes and nearby objects respond. Across effect families, the median edited-area transition spans 34.41% of clip duration, compared with approximately 1.15% in the public comparison data. We further present EvoFX, a streaming video-to-video (V2V) model that combines trajectory supervision with geometry-guided memory. Paired trajectories supervise effect progression, recent outputs provide context for temporal continuity, and memory preserves previously generated effect states. Retrieval uses spatial correspondence and temporal recency to recover relevant states when edited regions return to view. With memory enabled, EvoFX ranks first among six streaming V2V models on VEFX-Reward (10.02/12) and in human evaluation (51.46/60). Its widest lead among the four process criteria is on ordered progression, which meas"
     },
     {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green forest fire notification in Central African Republic",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034769",
-      "publishedAt": "Mon, 28 Dec 2026 12:01:11 GMT",
-      "summary": "On 24/12/2026, a forest fire started in Central African Republic, until 28/12/2026."
-    },
-    {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green forest fire notification in South Sudan",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034768",
-      "publishedAt": "Mon, 28 Dec 2026 12:00:56 GMT",
-      "summary": "On 25/12/2026, a forest fire started in South Sudan, until 28/12/2026."
-    },
-    {
-      "title": "M 5.0 - 29 km W of Fry, Greece",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8zz",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-28T11:26:32.865Z",
-      "summary": "29 km W of Fry, Greece · Magnitude 5 · Status: reviewed"
-    },
-    {
-      "title": "M 4.5 - 289 km ESE of Attu Station, Alaska",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8zy",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-28T11:03:54.130Z",
-      "summary": "289 km ESE of Attu Station, Alaska · Magnitude 4.5 · Status: reviewed"
-    },
-    {
-      "title": "M 5.0 - 37 km WNW of Fry, Greece",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8zv",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-28T10:27:14.919Z",
-      "summary": "37 km WNW of Fry, Greece · Magnitude 5 · Status: reviewed"
+      "title": "Semantics Without Borders: Dual-Timescale Knowledge Consolidation for Bidirectional Cross-Domain Class-Incremental Segmentation",
+      "url": "https://arxiv.org/abs/2612.44499v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-28T08:45:00Z",
+      "summary": "Real-world multimodal remote sensing segmentation must accommodate both an expanding set of land-cover classes and regional domain shifts. Although substantial progress has been made in addressing these challenges separately, new-class annotations often become available sequentially across different regions, requiring models to jointly acquire new classes, retain historical knowledge, and generalize across regions. This motivates bidirectional cross-domain class-incremental segmentation, where old classes must be recognized in new regions and newly learned classes in earlier regions. To address this challenge, we propose Dual-Timescale Bidirectional Cross-Domain (DTBC), a replay-free framework that couples rapid class acquisition with gradual semantic consolidation. DTBC consists of Bidirectional Semantic Consolidation (BSC), which consolidates short-term predictions in a long-term network under complementary and joint feature masking while preserving historical knowledge, and Progressive Class Differentiation (PCD), which progressively differentiates the unknown representation into new-class queries while protecting historical queries and reducing interference from incomplete annotations. Experiments on the AUGS2BER and KHA2KIP benchmarks demonstrate state-of-the-art performance in bidirectional cross-domain class-incremental segmentation, supporting cross-region class recogni"
     },
     {
       "source": "GDACS",
@@ -211,20 +307,28 @@
       "summary": "On 12/28/2026 7:08:44 AM, an earthquake occurred in Fiji potentially affecting 2 thousand in 100km. The earthquake had Magnitude 5.6M, Depth:618.708km."
     },
     {
-      "title": "M 4.5 - 27 km NNW of Coquimbo, Chile",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8z2",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-28T07:21:05.135Z",
-      "summary": "27 km NNW of Coquimbo, Chile · Magnitude 4.5 · Status: reviewed"
+      "title": "Task-Driven Collaborative Inference for Remote Sensing Foundation Models in LEO Satellite Networks",
+      "url": "https://arxiv.org/abs/2612.44357v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-28T06:56:47Z",
+      "summary": "Remote sensing foundation models offer new opportunities for intelligent Earth observation, yet their substantial computing and communication demands pose challenges to timely inference in low-Earth-orbit(LEO) satellite networks. In this article, we present a task-driven collaborative inference(TDCI) framework that exploits distributed computing resources across multiple satellites. By exploiting redundancy in intermediate representations, the framework adapts the degree of token merging to task-specific accuracy requirements, thereby reducing computational workloads and intermediate feature sizes. To leverage this flexibility, we further develop a distributed hierarchical reinforcement learning approach that jointly determines model partitioning and routing according to task-dependent resource demands and time-varying network conditions. A case study using SatMAE demonstrates that reducing the patch-token count by 50% incurs a classification accuracy loss of approximately one percentage point. At the highest evaluated task generation rate, the proposed approach improves task success rates by 9%-33% and reduces average inference latency by 22%-34% relative to three representative baselines. These results highlight the benefits of coordinating information reduction, model execution, and network resource allocation according to task requirements."
     },
     {
-      "title": "M 5.6 - 295 km E of Levuka, Fiji",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8z1",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-28T07:08:44.591Z",
-      "summary": "295 km E of Levuka, Fiji · Magnitude 5.6 · Status: reviewed"
+      "title": "AeroEVA: Unified World Modeling and VLM Policy Learning for Embodied Aerial Search",
+      "url": "https://arxiv.org/abs/2612.44292v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-28T05:48:28Z",
+      "summary": "Efficient aerial search for human-specified goals requires anticipating what each move will reveal. Content next to the current view is often predictable even when distant regions are not, yet existing agents remain limited in turning such local foresight into better actions. We introduce AeroEVA (Envision, Verify, and Act), a vision-language model (VLM) agent that uses transition prediction in two roles: as a training signal, and as evidence checked before each move. To envision, its vision tower learns to predict features of the nearest patches in the neighboring region under each action, and textual transition targets supervise the decoder alongside actions. To verify, AeroEVA reuses this predictor to score each candidate move against an aerial-image goal. To act, the policy judges when these one-step scores are relevant and combines them with observations and history. Imitation learning alone surpasses prior search agents, and multi-turn reinforcement learning widens the margin to nearly 20 points in success rate. Without retraining, AeroEVA also leads prior methods in unseen regions, with ground-photo and text goals, under disaster-induced appearance change, and on finer grids. We further introduce AeroTask, 696 search tasks across 13 application scenarios whose language goals state task requirements rather than target appearance. Code, model weights, and the dataset are r"
+    },
+    {
+      "title": "Faster community notes responses to conspiracy-related claims in Japan",
+      "url": "https://arxiv.org/abs/2612.44206v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-28T04:09:25Z",
+      "summary": "Community Notes provides a collaborative approach to addressing misinformation, yet its responsiveness to conspiracy-related claims remains insufficiently understood. Using 169,909 Japanese-language Community Notes, we investigate response times to conspiracy-related claims about earthquakes and vaccines. Among posts receiving their first note within 30 days, the median time from post publication to first-note creation is 3.73 hours for earthquake-related claims and 7.20 hours for vaccine-related claims, compared with 14.40 hours for other topics. Among posts with complete 30-day follow-up, the proportions with an observed initial Helpful event are also higher in both groups. Furthermore, posting and note-writing activities are more concentrated, and previously cited information sources are more frequently reused. Repeated poster--note author relationships are associated with shorter first-note creation delays, with stronger associations for earthquake- and vaccine-related claims than for other topics. These findings suggest that rapid responses to conspiracy-related claims may be accompanied by recurrent patterns of corrective activity, offering insights into improving the timeliness of community-based fact-checking."
     },
     {
       "source": "GDACS",
@@ -251,6 +355,22 @@
       "summary": "On 26/12/2026, a forest fire started in Australia, until 28/12/2026."
     },
     {
+      "title": "Strategic Deployment of Mobile Power Sources for Power System Resilience: Chance-Constrained Optimization with Decision-Dependent Probabilities",
+      "url": "https://arxiv.org/abs/2612.43250v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-27T05:15:30Z",
+      "summary": "Mobile power sources (MPSs) are an effective means to improve the resilience of power distribution systems following high-impact, low-probability events. Existing optimization models, however, generally assume that post-disaster outage probabilities are independent of pre-disaster prepositioning decisions, even though these decisions directly affect restoration times and the resulting distribution of energy not served (ENS). MPS prepositioning strategies are thus designed under a probability model inconsistent with the one induced by the selected decisions. To address this limitation, we develop new chance-constrained optimization models with decision-dependent probabilities, in which MPS prepositioning decisions affect post-disaster deployment times and, consequently, the probability distribution of ENS. The models capture differences in deployment efficiency arising from heterogeneous rural and urban transportation conditions. To solve the resulting stochastic optimization problems, we extend the Boolean reformulation method to decision-dependent chance constraints, for which the $p$-sufficiency classification underlying standard Boolean reformulations becomes endogenous, and derive exact mixed-integer linear reformulations. Computational experiments demonstrate that modeling decision-dependent probabilities yields more resilient MPS prepositioning strategies than decision-in"
+    },
+    {
+      "title": "FreqRoute: Frequency-Guided Low-Rank Adaptation for Fine-Grained Remote Sensing Vision-Language Understanding",
+      "url": "https://arxiv.org/abs/2612.43116v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-27T01:52:54Z",
+      "summary": "Remote sensing visual question answering (VQA) requires models to integrate global structure and fine-grained visual evidence across spatial locations and scales according to the question. Models trained on general-purpose multimodal pretraining and instruction-tuning datasets commonly emphasize high-level semantics in natural images. When these models are adapted to remote sensing with standard LoRA, the shared, static low-rank updates do not explicitly distinguish modality-specific requirements or spatial variations in frequency content. Our analysis of a remote sensing VQA failure traces layerwise frequency responses and answer support and relates answer attention to spatial frequency responses. It shows similar frequency trajectories in Base and LoRA, together with incomplete target-region coverage. We present FreqRoute (Frequency-Guided Unified Routing for Low-Rank Adaptation), a parameter-efficient method for fine-grained remote sensing vision-language understanding. FreqRoute separates textual and visual adaptation within the decoder Q/K/V projections. For visual tokens, Haar wavelet decomposition constructs low- and high-frequency reconstructions alongside the original representation. Spatial, Low, and High experts process these complementary inputs. A token-wise router combines their updates according to local visual content, while image-conditioned layer scaling adjus"
+    },
+    {
       "source": "GDACS",
       "category": "Disaster alert",
       "title": "Green earthquake (Magnitude 5.5M, Depth:639.433km) in Indonesia 26/12/2026 21:08 UTC, Few people affected in 100km.",
@@ -259,12 +379,28 @@
       "summary": "On 12/26/2026 9:08:37 PM, an earthquake occurred in Indonesia potentially affecting Few people affected in 100km. The earthquake had Magnitude 5.5M, Depth:639.433km."
     },
     {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green forest fire notification in Australia",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034754",
-      "publishedAt": "Sat, 26 Dec 2026 16:00:43 GMT",
-      "summary": "On 24/12/2026, a forest fire started in Australia, until 27/12/2026."
+      "title": "Spatio-Temporal Transformers For Long Term NDVI Prediction",
+      "url": "https://arxiv.org/abs/2612.43013v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-26T20:07:58Z",
+      "summary": "Satellite Image Time Series (SITS) analysis is essential for understanding environmental dynamics and forecasting future trends. This study introduces a novel spatio-temporal transformer-based model for long-term Normalized Difference Vegetation Index (NDVI) prediction, leveraging Landsat data to address the challenges of modeling complex spatial and temporal dependencies in remote sensing. The proposed framework integrates spatial, temporal, and location-specific embeddings with a transformer architecture, enabling accurate predictions across diverse temporal horizons and spatial scales. By combining a scalable embedding framework with self-supervised learning using both spatial and temporal masking, the model effectively learns robust representations without the need for extensive labeled datasets. A comprehensive evaluation on Mediterranean landscapes demonstrates the model's ability to capture intricate spatio-temporal dependencies and predict NDVI trends effectively. This work bridges a critical gap in remote sensing by offering a unified approach for capturing intricate spatio-temporal and long-term dependencies, providing valuable insights into environmental change, and improving the analysis of dynamic ecosystems."
+    },
+    {
+      "title": "Machine Learning-Based Damage Probability Assessment of Structures in Wildland-Urban Interface Fires",
+      "url": "https://arxiv.org/abs/2612.42960v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-26T17:53:23Z",
+      "summary": "Wildland-urban interface (WUI) fires pose growing threats to communities, creating a need for reliable estimates of structure-level damage probability to support pre-fire risk assessment and mitigation planning. Few published data-driven studies report both discrimination and probability calibration, and key challenges remain in representing physical fire exposure pathways and evaluating generalizability across independent incidents. This study develops an interpretable, physics-guided machine learning framework for assessing the damage probability of structures in WUI fires. The framework uses CAL FIRE Damage Inspection (DINS) records, which cover structures inside or within 300 ft of a wildfire perimeter, and integrates building attributes, weather conditions, and geospatial characteristics. A central contribution is a set of physics-informed features that characterize potential flame contact, radiative heating, and ember exposure from vegetation and other structures. Performance and generalizability are evaluated using within-incident testing, three held-out California incidents, and damaged structures from the 2021 Marshall Fire in Colorado. The model achieves ROC-AUC values of 0.883 on the within-incident test subset and 0.784 across the three held-out incidents. Calibration using leave-one-incident-out predictions improves pooled probability estimates, though its effectiv"
+    },
+    {
+      "title": "Building a Sustainable Research Data Management Infrastructure: Lessons Learned from a Large Interdisciplinary Materials Science Consortium",
+      "url": "https://arxiv.org/abs/2612.42873v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-26T15:11:03Z",
+      "summary": "This article summarises eight years of experience in the Collaborative Research Centre CRC/TRR 247 \"Heterogeneous Oxidation Catalysis in the Liquid Phase\", which comprises 24 projects from six institutions. We describe the transition from the original RDMS of the first funding period, which became unavailable after a cyberattack in 2022, to a dedicated, self-operated infrastructure based on the open-source system MatInf. We discuss infrastructure resilience and backup, a scientific data model based on typed objects and links, the deep integration of 15 experimental data types in 37 formats, and the embedding of RDM into researchers' daily work. Our main observation is that technical capabilities, and even embedding into workflows, do not guarantee systematic use; the system is adopted most strongly where working with data is an operationally necessary step, for example when samples are registered and handed over between groups. We distinguish three levels of success of a data science infrastructure (INF) project - technical capability of the platform, its configuration and embedding into research workflows, and organisational adoption - and show that each level rests on the levels below but does not guarantee the next one. We formulate lessons and mistakes to avoid as a practical guide for leaders of INF projects and laboratories, and show that structured and linked data are th"
     },
     {
       "source": "GDACS",
@@ -275,28 +411,12 @@
       "summary": "On 12/26/2026 8:58:07 AM, an earthquake occurred in China potentially affecting 20 million in 100km. The earthquake had Magnitude 5.1M, Depth:10km."
     },
     {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green forest fire notification in Australia",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034752",
-      "publishedAt": "Sat, 26 Dec 2026 08:00:35 GMT",
-      "summary": "On 23/12/2026, a forest fire started in Australia, until 28/12/2026."
-    },
-    {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green forest fire notification in Australia",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034751",
-      "publishedAt": "Sat, 26 Dec 2026 08:00:23 GMT",
-      "summary": "On 24/12/2026, a forest fire started in Australia, until 28/12/2026."
-    },
-    {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green earthquake (Magnitude 5.5M, Depth:35km) in Indonesia 25/12/2026 21:52 UTC, 260 thousand in MMI IV.",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584383",
-      "publishedAt": "Fri, 25 Dec 2026 22:06:14 GMT",
-      "summary": "On 12/25/2026 9:52:23 PM, an earthquake occurred in Indonesia potentially affecting 260 thousand in MMI IV. The earthquake had Magnitude 5.5M, Depth:35km."
+      "title": "Automated virtual forest reconstruction from terrestrial lidar for radiative transfer simulation and synthetic data generation",
+      "url": "https://arxiv.org/abs/2612.42481v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-26T02:29:35Z",
+      "summary": "Realistic virtual forests combined with 3D radiative transfer (RT) simulation offer a powerful instrument for remote sensing validation, sensitivity analysis, and synthetic data generation. However, detailed reconstruction of virtual forests from terrestrial laser scanning (TLS) data remains labour-intensive. We present a near-automated workflow for reconstructing explicit mesh-based virtual forest replicas from TLS point clouds using open-source tools, combining RayExtract for terrain extraction, individual tree segmentation, and quantitative structure model fitting, with LeafGen for foliage mesh generation. We demonstrate the workflow by reconstructing six 70x70 m leaf-on temperate deciduous forest plots from Patagonia National Park, Chile, and use the virtual forest scenes in two RT experiments: TLS simulation with Helios++ and Sentinel-2 multispectral top-of-atmosphere (TOA) bidirectional reflectance factor (BRF) simulation with Eradiate. Automated tree segmentation substantially reduced reconstruction effort with limited impact on vertical plant area density distributions (relative mean absolute differences on vertical wood and leaf area density profiles of 10.1 % and 11.8 %) and Sentinel-2 TOA BRF simulations (< 1 % mean difference for all spectral bands). Simulated TLS scans showed strong visual agreement with the real data, and Sentinel-2 simulations captured spectral a"
     },
     {
       "title": "Tropical Cyclone 08P",
@@ -305,6 +425,102 @@
       "category": "Natural event",
       "publishedAt": "2026-12-25T06:00:00Z",
       "summary": "Severe Storms"
+    },
+    {
+      "title": "PHIDet: Profile-Guided Head Intervention for Few-Shot Remote Sensing Object Detection",
+      "url": "https://arxiv.org/abs/2612.41675v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-25T02:39:42Z",
+      "summary": "Few-shot remote sensing object detection requires a pretrained detector to use visual cues that may remain latent under limited supervision. In GroundingDINO, masking a single attention head can either improve or degrade detection, raising the question of how to use this variation during adaptation. We propose PHIDet, which uses the change in detection accuracy after masking each head to guide both fine-tuning and inference. Interventional Head Profiling (IHP) measures the signed change in mean average precision (mAP) for each of 240 heads on a validation set. Profile-Guided Stochastic Regularization (PGSR) masks heads less often when their removal hurts detection and more often when it improves detection. Profile-Guided Deter- ministic Masking (PGDM) reuses the same scores at inference to suppress heads whose removal improved mAP beyond a fixed threshold. On the held-out test sets, PHIDet improves over the GroundingDINO baseline by 3.4 to 4.8 mAP points on DIOR and 3.5 to 8.1 points on NWPU-VHR-10 across the evaluated shot settings."
+    },
+    {
+      "title": "Advancing cross-sector early warning and climate resilience in Brazil with self-improving S2SHazardAgent",
+      "url": "https://arxiv.org/abs/2612.41673v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-25T02:36:52Z",
+      "summary": "Subseasonal-to-seasonal forecasts provide vital lead time before hazards strike, yet translating them into sectoral preparedness remains slow and fragmented. Here we present S2SHazardAgent, uniting Stage-Gated Service Orchestration, a Hierarchical Skills Hub, HazardDB, Data-Driven Evidence Discovery and an Autonomous Self-Improving Agent. By decoupling quantitative verification from briefing, grounding forecasts in local impact records and advancing portable agent skills through Pareto-governed self-improvement, S2SHazardAgent compounds capability without code edits or model retraining. Across four Brazilian sectors---civil defence, river hydrology, solar--storage continuity and coffee agribusiness---self-improved S2SHazardAgent raised expert-curated decision-criterion coverage by 61.2% over a skill-free baseline (37.8% to 60.9%; 35.7--97.8% per sector), expanded fully satisfied criteria 4.1-fold (17 to 70), passed all 84 independent safety reviews via seven agent skill edits and generated parallel briefings in roughly ten minutes. Keeping final responsibility with humans, S2SHazardAgent enables faster, more rational and more comprehensive preparedness across hazard-exposed industries."
+    },
+    {
+      "title": "Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery",
+      "url": "https://arxiv.org/abs/2612.40864v2",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-24T12:05:47Z",
+      "summary": "Near real-time semantic TDOM (True Digital Orthophoto Map) generation from UAV imagery is crucial for disaster response, demanding active, low-latency processing during image acquisition. We present Semantic-ATDOM, a novel framework that actively generates semantic 2D panoramic maps via integrating online SfM, incremental 3D Gaussian Splatting (3DGS) optimization, and 2D open-vocabulary segmentation. Specifically, we enhance incremental 3D Gaussian optimization with a hierarchical structure, propagating pixel-wise semantic labels from foundation models to 3D Gaussians via reliability-weighted mapping. To address inconsistent cross-view semantic labels, we introduce a multi-view fusion mechanism that incrementally updates semantic states of Gaussians using historical and incoming image contexts. For robust orthographic output, a heuristic strategy eliminates Gaussians with excessive scale and insufficient viewing-direction support. Experiments show that our framework achieves competitive performance compared to state-of-the-art methods on indoor scenes, and consistently outperforms existing approaches in semantic accuracy and per-image latency on large-scale UAV scenes. Project page: https://semantic-atdom.pages.dev/"
+    },
+    {
+      "title": "Which b-value estimator works best? A guide to incomplete and tapered seismic catalogues",
+      "url": "https://arxiv.org/abs/2612.40835v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-24T11:46:06Z",
+      "summary": "The slope of the Gutenberg-Richter law, referred to as the b-value, is central to earthquake forecasting and fault mechanics. Works on its estimation have focused mostly on catalogue incompleteness, but little is known about how estimators behave when the magnitude distribution tapers above a corner magnitude, a condition detected in induced seismicity and during some sequences. Here, we compare five estimators using simulated data where the b-value is known. In complete catalogues, b-positive and b-more-positive, designed for incompleteness, overestimate b more than Aki-Utsu. In incomplete catalogues, however, Aki-Utsu severely underestimates b-value, whereas b-positive and b-more-positive remain more robust. Fitting b and the corner magnitude together (b-tapered) removes the bias in complete catalogues. Adding a detection function (b-tapered incomplete, introduced here) extends this to incomplete catalogues, provided enough events sample both ends of the distribution, but it can underestimate the b-value when detection changes rapidly. Our results suggest that no universal estimator exists and its choice should be based on the completeness and tapering of the catalogue."
+    },
+    {
+      "title": "Maps as Claims: OpenMapTrust for Verifying Open Vector Maps Against Earth Observation Evidence",
+      "url": "https://arxiv.org/abs/2612.40468v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-24T07:19:20Z",
+      "summary": "Disaster response, urban planning, climate risk modeling, and geospatial AI rely on structured vector maps alongside Earth observation imagery. Because authoritative cadastres are costly and unevenly maintained, open vector maps exemplified by OpenStreetMap serve as primary spatial infrastructure for field operations and foundation-model training. Yet collaborative maps offer no object-level guarantees of completeness, alignment, or currency, and treating raw vectors as clean ground truth distorts both representation learning and downstream decisions. We introduce OpenMapTrust, a benchmark and framework that reformulates open-map quality assessment as object-level verification of geographic claims against co-registered overhead imagery, decoupling visible physical agreement from unobservable change timing. Across 19 regions in nine countries, OpenMapTrust pairs 49,786 human-audited OpenStreetMap claims in 2,576 scenes (buildings, omissions, road segments, and junctions) with national aerial and sub-decimeter drone orthophotos, recording verdicts, 30 physical failure causes, certainty, and review effort. Benchmarking 13 frozen foundation models across five paradigms via parameter-free spatial probing over each object and its 12-meter neighborhood reveals a clear cross-domain reversal: fine-stride aerial reconstruction and dense map supervision lead on matched national aerial ima"
+    },
+    {
+      "title": "LLM-Assisted Adaptive MILP for Load Restoration with Heterogeneous Operational Information",
+      "url": "https://arxiv.org/abs/2612.40459v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-24T07:13:09Z",
+      "summary": "Post-disaster load restoration requires adapting optimization models as system conditions and operational requirements evolve. This paper proposes a large language model (LLM)-assisted framework for incorporating heterogeneous operational information into load restoration decision-making without requiring operators to manually modify the underlying optimization model. The framework interprets natural-language operational messages and translates actionable requirements into structured rules selected from a catalog of 16 predefined rule types. Candidate rules undergo multi-stage validation, including statement-level verification, equipment grounding, conflict detection, and operational feasibility checks, with operator supervision before incorporation into the restoration model. Validated and approved rules are translated into mathematical model modifications through predefined procedures, while operator corrections provide reusable guidance to improve subsequent interpretations without retraining the LLM. Evaluated on 425 test cases across ten evaluation tiers, the full framework achieves overall rule-generation accuracies of 98.3%, 97.7%, and 84.6% with Gemma~4~31B, Qwen3.8-27B, and gpt-oss-120b, respectively, compared with 37.4--47.5% without the framework."
+    },
+    {
+      "title": "InstructCD: A Unified Instruction-Following Frameworkfor Remote Sensing Change Detection",
+      "url": "https://arxiv.org/abs/2612.40454v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-24T07:07:42Z",
+      "summary": "Remote-sensing change detection has diverged into four paradigms: binary, semantic, referring, and reasoning, each addressed by specialized models and increasingly driven by natural-language instructions. Existing unified models cover only part of this spectrum, merging binary and semantic detection or coupling detection with question answering, yet none handles all four paradigms in one model. We present InstructCD, an instruction-following framework that recasts every paradigm as one interface and extends referring change detection to simultaneous multi-category queries. A language query produces a set of tokens, and each token decodes to a mask, so the number and meaning of the outputs follow the instruction. A multimodal large language model generates the queries, a Temporal Scale Adapter encodes pre-change, post-change, and difference evidence, and a Flexible Mask Decoder outputs a variable number of masks. To evaluate these tasks, we build directional semantic queries, the multi-category referring set SECOND-Ref, and InstructCD-29K, a four-level reasoning benchmark whose supervision is recomputed deterministically from ground truth. Under a protocol where every baseline uses the same or a larger image encoder, InstructCD achieves the best primary metric on all four paradigms, and one jointly trained model rivals per-task specialists. Per-target evaluation and shuffled que"
+    },
+    {
+      "title": "REGISTRAR: Multimodal Remote Sensing Image Registration in the Agentic Era",
+      "url": "https://arxiv.org/abs/2612.40364v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-24T05:41:25Z",
+      "summary": "Registering sub-meter optical and synthetic aperture radar (SAR) imagery remains a persistent challenge due to fundamental differences in sensor physics and viewing geometry, compounded by spatially varying misalignment from terrain relief. Conventional pipelines lock in tile sizes, feature matchers, and geometric models ahead of time, forcing outputs even when a scene violates those assumptions and leaving human analysts to diagnose failures through close visual inspection and manual revision. To automate this adaptive judgment, we introduce Registrar (REGIStration Through Reasoning, Acting, and Revising), a training-free framework that delegates image registration to large language model (LLM) agents capable of writing code, executing tools, and inspecting imagery. Equipped with interchangeable matchers, a dense displacement field tool, and a full-resolution visual memory, an agent registers each scene dynamically without a prescribed workflow. Evaluated across 15 full sub-meter scenes from BRIGHT and SpaceNet-9 (0.31-0.96 m resolution, up to 33,000 pixels along the longer edge), LLM agents from four vendors improve every scene over delivered georeferencing, reducing mean error at hidden tie points from 49.4 to 10.6-15.8 pixels at a cost of US$2-5 and 50-98 minutes per scene, with the top two agents outperforming tie-point interpolation. Whereas fixed pipelines assembled from"
+    },
+    {
+      "title": "Mission-Time-Constrained SC3 Co-Design for the Internet of Embodied AI Agents",
+      "url": "https://arxiv.org/abs/2612.40344v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-24T05:23:16Z",
+      "summary": "In future emergency-response scenarios, embodied artificial intelligence (AI) agents are envisioned to perform rescue tasks. Given their limited individual capabilities, these agents need to form an Internet of Embodied AI Agents (IoA) to exchange information and cooperate. To establish such an IoA, an edge information hub (EIH) integrating communication and computing modules can connect the agents and perform mission-oriented inference, with an autonomous aerial vehicle (AAV) serving as a viable deployment platform in disaster areas. The agents and the EIH work synergistically to accomplish complex tasks, which can typically be modeled as the orchestration of multiple coupled sensing-communication-computing-control (SC3) closed loops. In practice, the limited time available for rescue imposes a finite control horizon, while the loops must share limited communication and computing resources. We therefore propose a mission-time-constrained SC3 co-design framework for the IoA. Specifically, we jointly optimize the cycle-time allocation, bandwidth allocation, EIH transmit power, computing frequency, and control estimation error covariances to minimize the mean finite-horizon linear quadratic regulator (LQR) cost. For fixed resource allocations, we derive a closed-form expression for the optimal cycle-time allocation and adopt a deterministic approximation of the ergodic rate. The "
+    },
+    {
+      "title": "Non-Equilibrium Generative Mechanics of Earthquake Networks",
+      "url": "https://arxiv.org/abs/2612.40323v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-24T05:12:28Z",
+      "summary": "Earthquake networks exhibit scale-free and small-world topologies, yet standard continuous-time seismological models remain analytically intractable for deriving exact macroscopic topological bounds. To bridge this gap, we introduce the $AS(N,α)$ model, a discrete non-equilibrium generative network that captures the stochastic mechanism of tectonic stress into a single tuning parameter $α$ that represents the ratio of spontaneous uniform mainshocks to history-dependent preferential aftershocks. Using mean-field continuum approximations, we show that $α$ continuously interpolates the system between uniform randomness and pure preferential attachment, thereby guaranteeing a stationary scale-free state. By evaluating the generative sequence under an adiabatic limit, we show that the system operates as a quasi-stationary Markov chain and identify an asymptotic regime shift at the critical threshold $α_c=0.5$. As preferential aftershocks dominate ($α< 0.5$), the network undergoes a structural rupture from standard small-world logarithmic scaling into an ultra-small-world regime characterized by sub-logarithmic path lengths and elevated global clustering."
+    },
+    {
+      "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+      "url": "https://arxiv.org/abs/2612.40160v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-24T01:45:32Z",
+      "summary": "Ground radar networks supply near-real-time precipitation observations over large areas, providing essential decision support to transportation managers, aviators, hydrologists, and meteorologists across the contiguous United States (CONUS). For practical reasons, raw radar observations are processed into gridded datasets that enable additional applications to hydrologic modeling, water balance studies, and forecast validation. However, these products are known to degrade substantially in regions with coverage gaps and complex mountainous terrain, including large swaths of California and the Pacific Northwest. While machine learning methods have been proposed for deterministic bias correction, prior studies have been limited to regional or local scales and focus on daily rather than hourly precipitation. In practice, stakeholders need hourly estimates of both product bias and uncertainty across the U.S. to make informed decisions and support probabilistic modeling applications. To address this gap, we propose a deep learning framework that generates probabilistic bias corrections of the Multi-Radar Multi-Sensor (MRMS) radar QPE across CONUS at hourly-to-daily timescales. Our proposed product error networks learn to correct diverse and event-specific error sources (overshooting, beam blockage, radar outages) by mapping from auxiliary variables to surface observations. Evaluated "
+    },
+    {
+      "title": "VegBench: Evaluating the Ecological Resolution of Geospatial Models with Expert Field Surveys",
+      "url": "https://arxiv.org/abs/2612.40122v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-24T00:51:28Z",
+      "summary": "Categorizing ecosystems is an important component of both ecological modeling and conservation decision-making. We introduce VegBench, the first geospatial benchmark to focus on how well models recover hierarchical categorization of ecosystems, from coarse groupings (i.e. forest vs. desert) down to fine-scale vegetation types useful for diverse ecological tasks like protecting threatened species and mitigating wildfire. VegBench standardizes decades of expert-collected vegetation classification and accuracy assessment field surveys across the state of California for the purposes of geospatial model benchmarking, spanning 43,227 surveys of 359 vegetation alliances. We utilize VegBench to compare modern geoFMs against remote sensing and environmental covariate baselines, and find that even the best current models can capture broad ecological structure but fall short as ecological resolution approaches the fine-grained distinctions required for conservation decision-making. VegBench offers the geospatial AI community a much needed testbed to assess whether and when models capture ecologically-meaningful variation. The benchmark and codebase are available at https://vegbench.csail.mit.edu"
     },
     {
       "title": "Iceberg A84",
@@ -321,6 +537,46 @@
       "category": "Natural event",
       "publishedAt": "2026-12-24T00:00:00Z",
       "summary": "Sea and Lake Ice"
+    },
+    {
+      "title": "Approximating Wildfires with Graph Burning",
+      "url": "https://arxiv.org/abs/2612.39958v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-23T20:47:29Z",
+      "summary": "Wildfires are an increasingly devastating natural disaster worldwide, posing significant threats to ecosystems, infrastructure, and human life. One key attribute in determining a forest's susceptibility to wildfire is its dryness. In this paper, we propose a new information diffusion framework, the Wildfire Burning Model. This model combines approaches from the graph-burning and linear-threshold models. In Wildfire Burning, each vertex is initially assigned a dryness attribute between 0 and 1. The ignition threshold for a vertex depends on the fraction of its burning neighbours in comparison to its dryness. We define the fire-spreading number of a graph to be the number of timesteps it takes to completely burn the graph. When dryness is assigned randomly, this parameter is a random variable. We study the parameter in both random and deterministic settings, providing theoretical upper and lower bounds in the deterministic case. Through random simulations, we evaluate this model on Watts-Strogatz, $G(n,p)$, Preferential Attachment, and Duplication Divergence graphs to assess the impact of network topology on the time it takes to fully burn the graph."
+    },
+    {
+      "title": "Effects of Density Changes on a Novel Graph Burning Algorithm",
+      "url": "https://arxiv.org/abs/2612.39905v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-23T19:54:43Z",
+      "summary": "Wildfires are an increasingly devastating natural disaster worldwide, posing significant threats to ecosystems, infrastructure, and human life. In this extended abstract, we propose a new information diffusion framework, \\textit{the Wildfire Burning Model}, combining approaches from Graph Burning and Linear Threshold Models. We evaluate the model on four well-studied graph models to assess how network topology affects the $wf(G)$ parameter, measured as the time to fully burn the graph. This model provides interesting future questions in both theoretical graph theory and applied wildfire modelling."
+    },
+    {
+      "title": "Calibration Without a Calibration Set: Analytic Leave-One-Out Temperature Scaling for Ridge Classifiers",
+      "url": "https://arxiv.org/abs/2612.39656v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-23T18:15:10Z",
+      "summary": "Ridge classifiers provide an analytic approach to adapting pretrained models to downstream classification tasks by learning a linear prediction head through regularized least squares on frozen feature representations. However, applying softmax directly to their class scores can produce substantially underconfident predictions, even when classification accuracy is high. To address this problem, we propose an analytic calibration framework that requires no separate calibration set. The framework recovers exact leave-one-out predictions from a single ridge fit by analytically removing each training sample's influence on its own fitted scores. These predictions are used to jointly select the regularization strength and a positive score scale, equivalent to inverse temperature, by minimizing the leave-one-out negative log-likelihood. The computational formulation relies on Cholesky factorization and triangular solves, avoiding both the construction of the full hat matrix and repeated classifier fitting. Experiments on two remote sensing imagery datasets, AIDERv2 and EuroSAT, across four pretrained backbones demonstrate substantial improvements in probabilistic prediction quality, with calibration performance generally comparable to held-out temperature scaling. We further examine the statistical and computational advantages of the proposed framework through comparisons with in-sampl"
+    },
+    {
+      "title": "Endogenous amplification on TikTok during a crisis event",
+      "url": "https://arxiv.org/abs/2612.39556v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-23T17:22:40Z",
+      "summary": "Crisis episodes produce sudden bursts of activity on social media followed by persistent attention. Whether these patterns can be explained by external events alone or also involve endogenous amplification remains an open question. This distinction is particularly challenging on TikTok, where relationships between videos are not directly observable and content visibility is strongly shaped by algorithmic recommendation. We investigate exogenous and endogenous contributions to TikTok video publication dynamics during the October 2024 DANA floods in Valencia. We analyze three distinct narratives: general flood-related activity (DANA), misinformation surrounding the Bonaire parking garage (Bonaire), and protests calling for the resignation of the regional president (Mazón). Using a Bayesian Hawkes framework, we compare models with and without self-excitation to assess whether endogenous temporal dependencies improve the explanation of observed publication patterns. Predictive model comparison favors the inclusion of self-excitation across all three narratives. The inferred Hawkes decay times were approximately 0.52 hours for DANA, 1.22 hours for Bonaire and 1.17 hours for Mazón, with corresponding branching ratios of 0.82, 0.66 and 0.69. These estimates indicate subcritical self-exciting dynamics, with differences in the strength and timescale of amplification across narratives. W"
+    },
+    {
+      "title": "AttEv-DE: A dataset on the attention to climate-related events abroad in German news from 2000 to 2024",
+      "url": "https://arxiv.org/abs/2612.39006v1",
+      "source": "arXiv",
+      "category": "Research preprint",
+      "publishedAt": "2026-12-23T12:39:57Z",
+      "summary": "This paper releases AttEv-DE, a novel dataset of attention to worldwide climate-related events in German news. It comprises time series of daily observations from 250+ news outlets for (wild)fires, floods and landslides in 209 countries from 2000 to 2024, grouped into more than 23k news events and various attention measures. With this contribution, we offer the community a ready-to-use resource that does not require the creation or replication of elaborate text processing pipelines. The paper describes the dataset construction procedure, which can be generalised to other news databases and hazards, and presents a multi-hazard descriptive analysis of the main properties of attention measures. AttEv-DE is a valuable resource to support studies on the relationship between media attention and international aid, political decision making and public discourse in Germany, a major player in the response to climate events worldwide. AttEv-DE can yield global, longitudinal studies on how attention patterns vary or evolve by hazard, period, region and groups of news outlets, as well as on the interaction between countries' features (e.g.~susceptibility to a hazard and socio-economic indicators) and coverage."
     },
     {
       "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
@@ -483,14 +739,6 @@
       "summary": "Wildfires"
     },
     {
-      "title": "Yasur Volcano, Vanuatu",
-      "url": "https://volcano.si.edu/volcano.cfm?vn=257100",
-      "source": "NASA EONET",
-      "category": "Natural event",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "summary": "Volcanoes"
-    },
-    {
       "source": "WMO SWIC · Iran Meteorological Organization",
       "category": "Official weather warning",
       "title": "Yellow Marine Weather Warning NO.79",
@@ -503,8 +751,8 @@
     {
       "source": "USGS Earthquake Hazards Program",
       "status": "ok",
-      "received": 12,
-      "added": 12
+      "received": 9,
+      "added": 9
     },
     {
       "source": "WMO SWIC · Iran Meteorological Organization",
@@ -515,28 +763,23 @@
     {
       "source": "NASA EONET",
       "status": "ok",
-      "received": 33,
-      "added": 33
+      "received": 32,
+      "added": 32
     },
     {
       "source": "GDACS",
       "status": "ok",
-      "received": 117,
+      "received": 118,
       "added": 25
     },
     {
       "source": "arXiv",
-      "status": "error",
-      "error": "The operation was aborted due to timeout",
-      "filteredOut": 0,
-      "added": null
+      "status": "ok",
+      "received": 80,
+      "added": 35,
+      "filteredOut": 5
     }
   ],
-  "sourceErrors": [
-    {
-      "source": "arXiv",
-      "error": "The operation was aborted due to timeout"
-    }
-  ],
+  "sourceErrors": [],
   "retainedPreviousItems": false
 }
