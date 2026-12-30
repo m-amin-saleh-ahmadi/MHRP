@@ -100,7 +100,7 @@ jobs:
       - name: Verify federation descriptor is present in static export
         run: python3 scripts/verify-federation-descriptor-export.py
       - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: out
   deploy:
