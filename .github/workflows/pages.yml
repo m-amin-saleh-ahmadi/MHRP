@@ -34,7 +34,9 @@ jobs:
         run: |
           mkdir -p public/data
           cp data/masa-node.json public/data/masa-node.json
+          cp data/masa-node.json public/data/federation-node.json
           python3 -m json.tool public/data/masa-node.json >/dev/null
+          python3 -m json.tool public/data/federation-node.json >/dev/null
       - name: Test MHRP singular risk engine
         run: node --test tests/mhrp-singular-engine.test.cjs
       - name: Build static site for GitHub Pages
