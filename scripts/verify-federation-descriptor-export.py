@@ -3,9 +3,9 @@
 import json
 from pathlib import Path
 
-path = Path("out/data/masa-node.json")
+path = Path("out/data/federation-node.json")
 if not path.is_file():
-    raise SystemExit(f"Missing static federation descriptor: {path}")
+    raise SystemExit(f"Missing static federation descriptor alias: {path}")
 descriptor = json.loads(path.read_text(encoding="utf-8"))
 assert descriptor.get("node_id") == "mhrp"
 assert descriptor.get("repository") == "m-amin-saleh-ahmadi/MHRP"

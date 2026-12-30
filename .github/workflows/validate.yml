@@ -28,10 +28,30 @@ jobs:
         run: node tests/federation-exchange.test.cjs
       - name: Validate static and application federation integration
         run: node tests/mhrp-federation-integration.test.cjs
+      - name: Stage public federation descriptor alias
+        run: |
+          mkdir -p public/data
+          cp data/masa-node.json public/data/federation-node.json
+          python3 -m json.tool public/data/federation-node.json >/dev/null
       - name: Build static export
         run: npm run build
         env:
           GITHUB_PAGES: "true"
+      - name: Verify exported federation descriptor alias
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          path = Path("out/data/federation-node.json")
+          if not path.is_file():
+              raise SystemExit(f"Missing exported federation descriptor: {path}")
+          descriptor = json.loads(path.read_text(encoding="utf-8"))
+          if descriptor.get("node_id") != "mhrp" or descriptor.get("repository") != "m-amin-saleh-ahmadi/MHRP":
+              raise SystemExit("Exported federation descriptor identity mismatch")
+          if descriptor.get("federation_contract", {}).get("contract_version") != "1.0.0":
+              raise SystemExit("Exported federation contract version mismatch")
+          print("Public federation descriptor alias exported and validated.")
+          PY
 
   pinn-backend-benchmark:
     name: PINN backend benchmark (${{ matrix.backend }})
