@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#091522">
+<meta name="description" content="SDE integration gateway for Nodal parametric modelling, finite-element structural analysis, visualisation and calculation reporting.">
+<title>SDE · Nodal Structural Analysis Gateway</title>
+<style>
+:root{color-scheme:dark;--bg:#081522;--p:#10283a;--line:#294b60;--ink:#e8f2f7;--muted:#b2c4ce;--cyan:#6bd0d5;--teal:#53c4a8;--gold:#e8bd70;font-family:Inter,system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% 0,#19465a,transparent 35%),var(--bg);color:var(--ink);font-size:17px;line-height:1.75}a{color:var(--cyan);text-decoration:none}a:hover{text-decoration:underline}.top,main,footer{max-width:1220px;margin:auto;padding:18px clamp(16px,4vw,42px)}.top{display:flex;justify-content:space-between;gap:14px;align-items:center;border-bottom:1px solid var(--line)}.brand{font-weight:850;letter-spacing:.08em}.topnav{display:flex;gap:12px;flex-wrap:wrap;font-size:14px}.hero,.panel,.card{border:1px solid var(--line);border-radius:16px;background:linear-gradient(145deg,#10283a,#0c1d2b);padding:clamp(18px,3vw,30px);margin:18px 0}.eyebrow,.tag{font:700 12px ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--cyan)}h1{font-size:clamp(34px,5vw,54px);line-height:1.1;margin:12px 0}h2{font-size:clamp(23px,3vw,30px);margin:4px 0 14px}h3{font-size:20px;margin:6px 0 8px}p,li{color:var(--muted)}.lead{font-size:19px;max-width:900px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}.btn{display:inline-flex;padding:12px 17px;border-radius:9px;border:1px solid #47788a;background:#12384b;color:#e8f7f8;font-weight:750}.btn.primary{background:#1b5962;border-color:#69c7bd}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{margin:0;padding:18px}.formula{font:15px ui-monospace,monospace;background:#081b29;border:1px solid var(--line);border-radius:10px;padding:14px;overflow:auto;color:#e1f3f5}.notice{border-left:4px solid var(--gold);padding:14px 16px;background:#332c1d55;color:#e6d8b7;border-radius:6px}.small{font-size:14px}.list{padding-left:22px}.foot{border-top:1px solid var(--line);color:var(--muted);font-size:14px;margin-top:36px}@media(max-width:720px){.grid{grid-template-columns:1fr}.top{align-items:flex-start;flex-direction:column}.lead{font-size:17px}}
+</style>
+</head>
+<body>
+<header class="top"><a class="brand" href="./">SDE · STRUCTURAL ENGINEERING</a><nav class="topnav"><a href="./index.html">SDE home</a><a href="./mechanics-lab.html">Mechanics lab</a><a href="./performance-based-design.html">PBD</a><a href="/MHRP/">MHRP</a></nav></header>
+<main>
+<section class="hero">
+<div class="eyebrow">EXTERNAL ANALYSIS ENGINE · CONTROLLED INTEGRATION</div>
+<h1>Nodal Structural Analysis Gateway</h1>
+<p class="lead">Use Nodal as the advanced parametric modelling, finite-element analysis and structural visualisation workspace connected to SDE. Build and inspect a model in Nodal; retain project objectives, hazard context, performance criteria, uncertainty, lifecycle and review governance in SDE/MHRP.</p>
+<div class="actions"><a class="btn primary" href="https://hse95.github.io/nodal/" target="_blank" rel="noopener noreferrer">Launch full Nodal application ↗</a><a class="btn" href="https://github.com/hse95/nodal" target="_blank" rel="noopener noreferrer">Source code · MIT ↗</a><a class="btn" href="https://github.com/hse95/nodal/blob/main/docs/user-guide.md" target="_blank" rel="noopener noreferrer">User guide ↗</a><a class="btn" href="https://github.com/hse95/nodal/blob/main/docs/theory-manual.md" target="_blank" rel="noopener noreferrer">Theory manual ↗</a></div>
+</section>
+<section class="panel">
+<div class="eyebrow">01 / CAPABILITY MAP</div><h2>Capabilities available in the upstream Nodal application</h2>
+<div class="grid">
+<article class="card"><h3>Parametric modelling & geometry</h3><ul class="list"><li>Component-based visual modelling and data trees.</li><li>Parametric geometry, meshes, transforms, form-finding and optimisation.</li><li>3D frames, trusses, cables, shells, solids and structural assemblies.</li><li>Interactive model changes with linked geometry and results.</li></ul></article>
+<article class="card"><h3>Finite-element analysis</h3><ul class="list"><li>Linear static and second-order analysis.</li><li>Member and system buckling; modal and dynamic analysis.</li><li>Large-displacement response, pushover and nonlinear time history.</li><li>Response spectra, influence lines and staged construction with creep.</li><li>Springs, point masses, cables, dampers and isolators.</li></ul></article>
+<article class="card"><h3>Building, bridge & member design</h3><ul class="list"><li>Rigid-floor building models, seismic/wind load workflows and story-drift outputs.</li><li>Bridge moving-load workflows including AASHTO HL-93 and prestressing tendons.</li><li>Steel member checks based on AISC 360-22 and selected concrete beam/column checks based on ACI 318-19.</li><li>Research/teaching models with fiber sections and yielding members.</li></ul></article>
+<article class="card"><h3>Visualisation, reporting & portability</h3><ul class="list"><li>3D model and mesh views, deformed shapes, forces, reactions and analysis plots.</li><li>Calculation-report PDF with model, loads, results, diagrams and code-check steps.</li><li>Shareable model links, project files and documented embed mode.</li><li>Responsive phone workflow and installable offline application; large models are better handled on desktop.</li></ul></article>
+</div>
+<p class="small">The list describes upstream application capabilities, not a claim that every function has been reimplemented inside SDE. Launch the upstream app for its complete interface and current feature set.</p>
+</section>
+<section class="panel">
+<div class="eyebrow">02 / ENGINEERING MATHEMATICS</div><h2>Core formulations and result interpretation</h2>
+<div class="grid">
+<article class="card"><h3>Finite-element equilibrium</h3><div class="formula">K u = F</div><p>Global stiffness assembly, boundary conditions, displacement solution and recovery of member actions. Nodal's beam formulation includes Timoshenko shear-deformation effects when enabled.</p></article>
+<article class="card"><h3>Structural dynamics</h3><div class="formula">M ü + C u̇ + K u = F(t)</div><p>Mass, damping, stiffness and time-varying excitation form the basis for modal and time-history workflows.</p></article>
+<article class="card"><h3>Modal analysis</h3><div class="formula">K φ = ω² M φ</div><p>Eigenvalues provide natural circular frequencies; eigenvectors describe mode shapes. Mass participation and modal combination assumptions must be checked.</p></article>
+<article class="card"><h3>Elastic stability</h3><div class="formula">(K + λ K₉) φ = 0</div><p>Linearised eigenvalue buckling is a stability indicator, not by itself a complete design resistance or imperfection-sensitive nonlinear assessment.</p></article>
+<article class="card"><h3>Beam screening baseline</h3><div class="formula">δmax = 5wL⁴/(384EI) + PL³/(48EI)</div><p>Closed-form simply supported beam response for full-span UDL plus a central point load; use only for the stated idealisation.</p></article>
+<article class="card"><h3>Euler column baseline</h3><div class="formula">Pcr = π²EImin/(KL)²</div><p>Ideal elastic critical load. It does not replace code column strength, local buckling, imperfections, residual stress or interaction checks.</p></article>
+</div>
+</section>
+<section class="panel">
+<div class="eyebrow">03 / SDE + M.A.S.A. HAND-OFF</div><h2>Where Nodal fits in the wider engineering network</h2>
+<div class="grid">
+<article class="card"><h3>SDE · primary structural analysis</h3><p>Concept models, structural alternatives, FEM response, stability, dynamics, member screening, visualisation and calculation evidence. SDE retains design criteria, code edition, load combinations, assumptions and independent review status.</p></article>
+<article class="card"><h3>R&D · scientific computing</h3><p>Use parameter sweeps, sensitivity studies, optimisation, model verification, benchmark comparisons and reproducible research. Separate exploratory models from validated research results.</p></article>
+<article class="card"><h3>Risk + MHRP · structural risk context</h3><p>Use reviewed structural response indicators as evidence for exposure/vulnerability, fragility and consequence workflows. Do not equate an analysis output directly with probability of failure or loss without calibration.</p></article>
+<article class="card"><h3>QC · construction and asset assurance</h3><p>Use geometry, member schedules and model views as context for inspection planning, coating scope, thickness mapping, material traceability and QA/QC records. Nodal does not replace coating or inspection-specific calculators.</p></article>
+<article class="card"><h3>CEE · teaching and exam preparation</h3><p>Use visual models to explain load paths, reactions, deflection, stability and dynamic behaviour. Exam solutions and code interpretation must still follow the applicable Iranian مقررات ملی ساختمان and official references.</p></article>
+<article class="card"><h3>Data contract and traceability</h3><p>For reviewed exchange, record model file/version, units, coordinate convention, material/section properties, loads, combinations, solver options, warnings, results, source version and reviewer. No automatic cross-site data transfer is enabled by this gateway.</p></article>
+</div>
+</section>
+<section class="panel">
+<div class="eyebrow">04 / LIMITATIONS & GOVERNANCE</div><h2>Verification gates before engineering use</h2>
+<ul class="list">
+<li>Nodal's own documentation positions the software for exploration, teaching and early-stage design; it is not a substitute for a licensed engineer or independent verification.</li>
+<li>Member checks are not a complete design program: connections, detailing and all seismic provisions are not covered. The upstream documentation identifies limits in torsional/flexural-torsional and lateral-torsional buckling analysis.</li>
+<li>Nonlinear analysis is limited; shells and solids remain linear in the documented scope, and pushover/nonlinear time history are not an ASCE 41 evaluation.</li>
+<li>Verify model topology, supports, releases, local axes, units, load paths, combinations, mesh sensitivity, equilibrium, stability, solver warnings and independent benchmark cases.</li>
+<li>Check the jurisdiction's adopted code edition and project-specific amendments. AISC/ACI/ASCE/AASHTO references in Nodal do not automatically satisfy Iranian code requirements or other jurisdictions.</li>
+<li>AI-assisted model generation is optional and may misread sketches. Confirm every generated component and assumption. Never submit confidential project data to external AI services without authorisation.</li>
+</ul>
+<div class="notice"><strong>Engineering release rule:</strong> Nodal output is evidence for engineering review, not an automatic design approval. SDE/MHRP acceptance requires traceable assumptions, applicable code checks, independent verification where required and competent professional sign-off.</div>
+</section>
+<section class="panel">
+<div class="eyebrow">05 / UPSTREAM REFERENCES & LICENCE</div><h2>Documentation and attribution</h2>
+<ul class="list">
+<li><a href="https://github.com/hse95/nodal/blob/main/docs/component-reference.md" target="_blank" rel="noopener noreferrer">Component reference</a> · modelling, data, geometry, analysis and plotting components.</li>
+<li><a href="https://github.com/hse95/nodal/blob/main/docs/verification-report.md" target="_blank" rel="noopener noreferrer">Verification report</a> · benchmarks, references, errors and tolerances.</li>
+<li><a href="https://github.com/hse95/nodal/blob/main/docs/known-issues.md" target="_blank" rel="noopener noreferrer">Known issues</a> · current documented limitations and corrections.</li>
+<li><a href="https://github.com/hse95/nodal/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT licence</a> · retain the upstream copyright and licence notice if source code or substantial portions are redistributed.</li>
+</ul>
+<p class="small">Nodal is an independent open-source project by Dr. Sam Smith. This SDE page is an integration guide, not an official Nodal product page and not an endorsement by its author.</p>
+</section>
+<footer class="foot">SDE · Structural Design & Engineering Intelligence · Nodal gateway. Upstream capabilities and documentation may change; verify the version used for each project and preserve a copy of the exact model and calculation report.</footer>
+</main>
+</body></html>

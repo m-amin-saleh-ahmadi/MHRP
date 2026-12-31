@@ -27,6 +27,12 @@ The first release is a static, browser-side concept and decision-support prototy
 9. Lifecycle cost, embodied carbon, durability and resilience.
 10. BIM/GIS/data interoperability, QA/QC, independent review and release control.
 
+## Nodal structural analysis integration
+
+The SDE gateway at [nodal-workbench.html](nodal-workbench.html) connects users to the upstream [Nodal](https://github.com/hse95/nodal) browser application for parametric modelling, finite-element analysis, structural visualisation and calculation reports. The gateway documents capability boundaries, core equations, upstream verification references, licence attribution and review gates.
+
+This is an external application launch and engineering hand-off guide; it does not claim that Nodal source code has been vendored or that automatic cross-site model transfer is active. For each reviewed project, preserve the native model file, upstream version, SI units, assumptions, loads, solver settings, warnings, results and independent-check evidence.
+
 ## Governance
 Use only applicable, verified code editions and project specifications. All engineering outputs require competent professional review, independent checking where required, and jurisdiction-specific approval.
 
