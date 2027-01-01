@@ -361,7 +361,7 @@ body :where(pre,code,.formula,.equation,.table-wrap,.table-responsive){max-width
  .hero-visual{max-width:520px;width:100%;margin-inline:auto}
 }
 @media(max-width:640px){
- .wrap{width:min(100% - 28px,1160px)}
+ .wrap{width:min(1160px,calc(100% - 28px))}
  .topline{padding-inline:14px;letter-spacing:.8px}
  .header{height:auto;min-height:72px;padding-block:12px}
  .nav{width:100%;overflow-x:auto;flex-wrap:nowrap;white-space:nowrap;padding-block:6px}
