@@ -48,6 +48,7 @@ function NetworkHeader() {
       ["Methodology Lab", "https://m-amin-saleh-ahmadi.github.io/MHRP/methodology-lab.html"],
       ["Planning guide", "https://m-amin-saleh-ahmadi.github.io/MHRP/mhrp-planning-guide.html"],
       ["Structural Resilience & Multi-Hazard Fusion", "https://m-amin-saleh-ahmadi.github.io/MHRP/structural-resilience/"],
+      ["SDE · Data Fusion & Quantum ML", "https://m-amin-saleh-ahmadi.github.io/MHRP/sde/data-fusion-quantum-ml.html"],
       ["SDE Structural Engineering", "https://m-amin-saleh-ahmadi.github.io/MHRP/sde/"]
     ]],
     ["Intelligence", [
