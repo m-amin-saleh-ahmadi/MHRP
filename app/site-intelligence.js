@@ -40,7 +40,8 @@ export default function SiteIntelligence() {
           title, url, description,
           date: record.publishedAt || record.published || record.date || record.updated || "",
           type: record.type || record.source_type || record.category || "Research & technology",
-          source: record.source || record.publisher || "Primary source"
+          source: record.source || record.publisher || "Primary source",
+          verification: record.verified === true || record.review_status === "approved" || record.verification_status === "verified" || record.status === "verified" ? "Reviewed feed record" : "Editorial digest · not independently verified"
         });
       };
       const results = await Promise.allSettled([
@@ -65,6 +66,7 @@ export default function SiteIntelligence() {
             date: entry.querySelector("published")?.textContent || entry.querySelector("updated")?.textContent,
             type: "Editorial research digest",
             source: "M.A.S.A. Research Brief",
+            verification: "Editorial digest · not independently verified",
             tags: Array.from(entry.querySelectorAll("category")).map((node) => node.getAttribute("term")).join(" ")
           });
         }
@@ -72,7 +74,8 @@ export default function SiteIntelligence() {
       records.sort((a, b) => Date.parse(b.date || 0) - Date.parse(a.date || 0));
       if (!active) return;
       setItems(records.slice(0, 4));
-      setStatus(records.length ? `MHRP specialist scope · ${Math.min(records.length, 4)} verified item(s)` : "MHRP specialist scope · no qualifying item in the current feed");
+      const reviewedCount = records.filter((record) => record.verification === "Reviewed feed record").length;
+      setStatus(records.length ? `MHRP specialist scope · ${Math.min(records.length, 4)} relevant item(s), ${reviewedCount} reviewed feed record(s)` : "MHRP specialist scope · no qualifying item in the current feed");
     }
     load().catch(() => {
       if (active) setStatus("The intelligence feed is temporarily unavailable.");
@@ -93,7 +96,7 @@ export default function SiteIntelligence() {
             <div className="mhrp-intelligence-meta"><span>{item.type}</span><time>{formatDate(item.date)}</time></div>
             <h3><a href={item.url} target="_blank" rel="noopener noreferrer">{item.title} ↗</a></h3>
             {item.description ? <p>{item.description}</p> : null}
-            <small>{item.source}</small>
+            <small>{item.source} · {item.verification}</small>
           </article>
         )) : <p className="mhrp-intelligence-empty">No newly verified items currently match MHRP’s specialist scope. The section will populate as eligible, source-checked records enter the central research feed; unrelated items are not substituted.</p>}
       </div>
