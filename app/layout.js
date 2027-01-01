@@ -56,6 +56,7 @@ function NetworkHeader() {
       ["Relations Explorer", "https://m-amin-saleh-ahmadi.github.io/network/relations.html"],
       ["Site Search", "https://m-amin-saleh-ahmadi.github.io/hub/#search"],
       ["Data & API Hub", "https://m-amin-saleh-ahmadi.github.io/data-hub.html"],
+      ["Data Fusion & Quantum ML", "https://m-amin-saleh-ahmadi.github.io/MHRP/data-fusion-quantum-ml.html"],
       ["Site Admin", "/MHRP/control/"],
       ["Network Intelligence", "/MHRP/network-intelligence/"]
     ]],
