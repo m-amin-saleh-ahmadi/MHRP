@@ -1,14 +1,126 @@
 {
-  "generatedAt": "2026-12-31T06:00:46.777Z",
-  "itemCount": 59,
+  "generatedAt": "2027-01-01T06:05:36.380Z",
+  "itemCount": 50,
   "items": [
     {
       "source": "GDACS",
       "category": "Disaster alert",
+      "title": "Green forest fire notification in Nigeria",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034823",
+      "publishedAt": "Fri, 01 Jan 2027 00:06:52 GMT",
+      "summary": "On 27/12/2026, a forest fire started in Nigeria, until 31/12/2026."
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
       "title": "Green forest fire notification in South Sudan",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034787",
-      "publishedAt": "Thu, 31 Dec 2026 04:06:04 GMT",
-      "summary": "On 26/12/2026, a forest fire started in South Sudan, until 29/12/2026."
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034819",
+      "publishedAt": "Fri, 01 Jan 2027 00:06:40 GMT",
+      "summary": "On 27/12/2026, a forest fire started in South Sudan, until 31/12/2026."
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in Australia",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034814",
+      "publishedAt": "Fri, 01 Jan 2027 00:05:34 GMT",
+      "summary": "On 27/12/2026, a forest fire started in Australia, until 31/12/2026."
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in South Sudan",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034822",
+      "publishedAt": "Fri, 01 Jan 2027 00:05:04 GMT",
+      "summary": "On 28/12/2026, a forest fire started in South Sudan, until 31/12/2026."
+    },
+    {
+      "title": "M 4.8 - 92 km SSE of Lakatoro, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9p8",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-31T22:47:42.370Z",
+      "summary": "92 km SSE of Lakatoro, Vanuatu · Magnitude 4.8 · Status: reviewed"
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in Argentina",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034810",
+      "publishedAt": "Thu, 31 Dec 2026 20:03:56 GMT",
+      "summary": "On 28/12/2026, a forest fire started in Argentina, until 31/12/2026."
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in Australia",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034821",
+      "publishedAt": "Thu, 31 Dec 2026 20:03:44 GMT",
+      "summary": "On 28/12/2026, a forest fire started in Australia, until 31/12/2026."
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in Central African Republic",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034818",
+      "publishedAt": "Thu, 31 Dec 2026 17:03:25 GMT",
+      "summary": "On 27/12/2026, a forest fire started in Central African Republic, until 31/12/2026."
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in Australia",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034815",
+      "publishedAt": "Thu, 31 Dec 2026 17:03:15 GMT",
+      "summary": "On 28/12/2026, a forest fire started in Australia, until 31/12/2026."
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in Nigeria",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034812",
+      "publishedAt": "Thu, 31 Dec 2026 17:02:33 GMT",
+      "summary": "On 30/12/2026, a forest fire started in Nigeria, until 31/12/2026."
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in South Sudan, Central African Republic",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034817",
+      "publishedAt": "Thu, 31 Dec 2026 17:01:56 GMT",
+      "summary": "On 30/12/2026, a forest fire started in South Sudan, Central African Republic, until 31/12/2026."
+    },
+    {
+      "title": "M 4.7 - 73 km SW of Lixoúri, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9l8",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-31T13:02:45.928Z",
+      "summary": "73 km SW of Lixoúri, Greece · Magnitude 4.7 · Status: reviewed"
+    },
+    {
+      "title": "M 5.1 - 248 km ESE of Biak, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9kz",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-31T11:37:04.620Z",
+      "summary": "248 km ESE of Biak, Indonesia · Magnitude 5.1 · Status: reviewed"
+    },
+    {
+      "source": "GDACS",
+      "category": "Disaster alert",
+      "title": "Green forest fire notification in Australia",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034813",
+      "publishedAt": "Thu, 31 Dec 2026 08:03:09 GMT",
+      "summary": "On 29/12/2026, a forest fire started in Australia, until 31/12/2026."
+    },
+    {
+      "title": "M 4.7 - 23 km ESE of Flor de Cacao, Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9k0",
+      "source": "USGS Earthquake Hazards Program",
+      "category": "Earthquake",
+      "publishedAt": "2026-12-31T06:44:19.787Z",
+      "summary": "23 km ESE of Flor de Cacao, Mexico · Magnitude 4.7 · Status: reviewed"
     },
     {
       "source": "GDACS",
@@ -21,18 +133,10 @@
     {
       "source": "GDACS",
       "category": "Disaster alert",
-      "title": "Green forest fire notification in Argentina",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034810",
-      "publishedAt": "Thu, 31 Dec 2026 04:03:59 GMT",
-      "summary": "On 28/12/2026, a forest fire started in Argentina, until 30/12/2026."
-    },
-    {
-      "source": "GDACS",
-      "category": "Disaster alert",
       "title": "Green forest fire notification in Australia",
       "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034796",
       "publishedAt": "Thu, 31 Dec 2026 04:03:39 GMT",
-      "summary": "On 29/12/2026, a forest fire started in Australia, until 30/12/2026."
+      "summary": "On 29/12/2026, a forest fire started in Australia, until 31/12/2026."
     },
     {
       "source": "GDACS",
@@ -40,7 +144,7 @@
       "title": "Green forest fire notification in Australia",
       "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034804",
       "publishedAt": "Thu, 31 Dec 2026 04:03:04 GMT",
-      "summary": "On 29/12/2026, a forest fire started in Australia, until 30/12/2026."
+      "summary": "On 29/12/2026, a forest fire started in Australia, until 31/12/2026."
     },
     {
       "source": "GDACS",
@@ -51,100 +155,12 @@
       "summary": "On 12/31/2026 2:17:00 AM, an earthquake occurred in South Of Java, Indonesia potentially affecting [unknown]. The earthquake had Magnitude 6M, Depth:67km."
     },
     {
-      "title": "M 6.0 - 144 km S of Boyolangu, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-31T02:17:00.127Z",
-      "summary": "144 km S of Boyolangu, Indonesia · Magnitude 6 · Status: reviewed"
-    },
-    {
-      "title": "M 4.5 - Southwest Indian Ridge",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hu",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-31T02:06:04.773Z",
-      "summary": "Southwest Indian Ridge · Magnitude 4.5 · Status: reviewed"
-    },
-    {
-      "title": "M 4.6 - 273 km E of Levuka, Fiji",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hn",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-31T00:36:12.002Z",
-      "summary": "273 km E of Levuka, Fiji · Magnitude 4.6 · Status: reviewed"
-    },
-    {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green forest fire notification in Central African Republic",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034805",
-      "publishedAt": "Thu, 31 Dec 2026 00:06:13 GMT",
-      "summary": "On 26/12/2026, a forest fire started in Central African Republic, until 31/12/2026."
-    },
-    {
-      "title": "M 4.6 - central Mid-Atlantic Ridge",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9fv",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-30T21:24:59.949Z",
-      "summary": "central Mid-Atlantic Ridge · Magnitude 4.6 · Status: reviewed"
-    },
-    {
       "source": "GDACS",
       "category": "Disaster alert",
       "title": "Green forest fire notification in Australia",
       "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034797",
       "publishedAt": "Wed, 30 Dec 2026 21:04:15 GMT",
-      "summary": "On 27/12/2026, a forest fire started in Australia, until 30/12/2026."
-    },
-    {
-      "title": "M 4.5 - 5 km N of Ahuehuepan, Mexico",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9fb",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-30T20:41:46.170Z",
-      "summary": "5 km N of Ahuehuepan, Mexico · Magnitude 4.5 · Status: reviewed"
-    },
-    {
-      "title": "M 5.4 - 62 km NNE of Hihifo, Tonga",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9f6",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-30T20:25:18.091Z",
-      "summary": "62 km NNE of Hihifo, Tonga · Magnitude 5.4 · Status: reviewed"
-    },
-    {
-      "title": "M 5.1 - South Indian Ocean",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ey",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-30T19:56:50.098Z",
-      "summary": "South Indian Ocean · Magnitude 5.1 · Status: reviewed"
-    },
-    {
-      "title": "M 4.8 - 232 km ENE of Neiafu, Tonga",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ec",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-30T18:23:02.959Z",
-      "summary": "232 km ENE of Neiafu, Tonga · Magnitude 4.8 · Status: reviewed"
-    },
-    {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green forest fire notification in South Sudan, Central African Republic",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034800",
-      "publishedAt": "Wed, 30 Dec 2026 16:03:42 GMT",
-      "summary": "On 27/12/2026, a forest fire started in South Sudan, Central African Republic, until 30/12/2026."
-    },
-    {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green forest fire notification in Central African Republic, South Sudan",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034799",
-      "publishedAt": "Wed, 30 Dec 2026 16:03:23 GMT",
-      "summary": "On 27/12/2026, a forest fire started in Central African Republic, South Sudan, until 31/12/2026."
+      "summary": "On 27/12/2026, a forest fire started in Australia, until 31/12/2026."
     },
     {
       "source": "GDACS",
@@ -155,44 +171,12 @@
       "summary": "On 28/12/2026, a forest fire started in Central African Republic, until 30/12/2026."
     },
     {
-      "title": "M 4.6 - 28 km S of Palaióchora, Greece",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9df",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-30T15:26:58.186Z",
-      "summary": "28 km S of Palaióchora, Greece · Magnitude 4.6 · Status: reviewed"
-    },
-    {
-      "title": "M 4.6 - 11 km N of Cortes, Philippines",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d9",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-30T14:11:07.320Z",
-      "summary": "11 km N of Cortes, Philippines · Magnitude 4.6 · Status: reviewed"
-    },
-    {
       "source": "GDACS",
       "category": "Disaster alert",
       "title": "Green earthquake (Magnitude 6M, Depth:186.875km) in Argentina 30/12/2026 13:08 UTC, Few people affected in MMI IV.",
       "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1585181",
       "publishedAt": "Wed, 30 Dec 2026 13:27:41 GMT",
       "summary": "On 12/30/2026 1:08:41 PM, an earthquake occurred in Argentina potentially affecting Few people affected in MMI IV. The earthquake had Magnitude 6M, Depth:186.875km."
-    },
-    {
-      "title": "M 6.0 - 50 km WNW of San Antonio de los Cobres, Argentina",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2",
-      "source": "USGS Earthquake Hazards Program",
-      "category": "Earthquake",
-      "publishedAt": "2026-12-30T13:08:41.538Z",
-      "summary": "50 km WNW of San Antonio de los Cobres, Argentina · Magnitude 6 · Status: reviewed"
-    },
-    {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green forest fire notification in South Sudan, Central African Republic",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034788",
-      "publishedAt": "Wed, 30 Dec 2026 12:03:56 GMT",
-      "summary": "On 26/12/2026, a forest fire started in South Sudan, Central African Republic, until 31/12/2026."
     },
     {
       "source": "GDACS",
@@ -229,22 +213,6 @@
     {
       "source": "GDACS",
       "category": "Disaster alert",
-      "title": "Green forest fire notification in Central African Republic",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034789",
-      "publishedAt": "Tue, 29 Dec 2026 16:04:42 GMT",
-      "summary": "On 26/12/2026, a forest fire started in Central African Republic, until 30/12/2026."
-    },
-    {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green forest fire notification in Central African Republic",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034776",
-      "publishedAt": "Tue, 29 Dec 2026 12:00:56 GMT",
-      "summary": "On 26/12/2026, a forest fire started in Central African Republic, until 30/12/2026."
-    },
-    {
-      "source": "GDACS",
-      "category": "Disaster alert",
       "title": "Green flood alert in Türkiye",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104340",
       "publishedAt": "Tue, 29 Dec 2026 08:26:48 GMT",
@@ -265,30 +233,6 @@
       "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584752",
       "publishedAt": "Mon, 28 Dec 2026 07:25:32 GMT",
       "summary": "On 12/28/2026 7:08:44 AM, an earthquake occurred in Fiji potentially affecting 2 thousand in 100km. The earthquake had Magnitude 5.6M, Depth:618.708km."
-    },
-    {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Papua New Guinea 27/12/2026 21:43 UTC, Few people affected in MMI III.",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584679",
-      "publishedAt": "Sun, 27 Dec 2026 22:04:19 GMT",
-      "summary": "On 12/27/2026 9:43:33 PM, an earthquake occurred in Papua New Guinea potentially affecting Few people affected in MMI III. The earthquake had Magnitude 5.7M, Depth:10km."
-    },
-    {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green earthquake (Magnitude 5.8M, Depth:10km) in Bismarck Sea 27/12/2026 21:29 UTC, [unknown].",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584676",
-      "publishedAt": "Sun, 27 Dec 2026 21:48:05 GMT",
-      "summary": "On 12/27/2026 9:29:19 PM, an earthquake occurred in Bismarck Sea potentially affecting [unknown]. The earthquake had Magnitude 5.8M, Depth:10km."
-    },
-    {
-      "source": "GDACS",
-      "category": "Disaster alert",
-      "title": "Green forest fire notification in Australia",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034762",
-      "publishedAt": "Sun, 27 Dec 2026 16:00:37 GMT",
-      "summary": "On 26/12/2026, a forest fire started in Australia, until 28/12/2026."
     },
     {
       "title": "Iceberg A84",
@@ -451,22 +395,6 @@
       "summary": "Wildfires"
     },
     {
-      "title": "Prescribed Fire Ruby Springs RX, Harney, Oregon",
-      "url": "https://irwin.doi.gov/observer/incidents/2026-ORBUD-002761",
-      "source": "NASA EONET",
-      "category": "Natural event",
-      "publishedAt": "2026-12-01T10:16:00Z",
-      "summary": "Wildfires"
-    },
-    {
-      "title": "Prescribed Fire BRR FY27 Bermuda Triangle RX, Brazoria, Texas",
-      "url": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000438",
-      "source": "NASA EONET",
-      "category": "Natural event",
-      "publishedAt": "2026-12-01T08:58:00Z",
-      "summary": "Wildfires"
-    },
-    {
       "source": "WMO SWIC · Iran Meteorological Organization",
       "category": "Official weather warning",
       "title": "Yellow Marine Weather Warning NO.79",
@@ -479,8 +407,8 @@
     {
       "source": "USGS Earthquake Hazards Program",
       "status": "ok",
-      "received": 11,
-      "added": 11
+      "received": 4,
+      "added": 4
     },
     {
       "source": "WMO SWIC · Iran Meteorological Organization",
@@ -489,16 +417,16 @@
       "added": 1
     },
     {
-      "source": "GDACS",
-      "status": "ok",
-      "received": 117,
-      "added": 25
-    },
-    {
       "source": "NASA EONET",
       "status": "ok",
-      "received": 31,
-      "added": 31
+      "received": 29,
+      "added": 29
+    },
+    {
+      "source": "GDACS",
+      "status": "ok",
+      "received": 110,
+      "added": 25
     },
     {
       "source": "arXiv",
